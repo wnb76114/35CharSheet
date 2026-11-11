@@ -33,7 +33,7 @@ var spellsObj = {
         "Description": [
             "Your blood becomes suffused with the same energy type that powers your breath weapon. (You must have a breath weapon that deals acid, cold, electricity, or fire damage to cast this spell). Whenever you take damage from a natural or manufactured weapon, a spurt of blood erupts in a 5- footradius burst from the wound, dealing energy damage to creatures in its area. The energy-charged blood deals a number of points of damage equal to your caster level. When you use this spell to produce acid, cold, electricity, or fire energy, it is a spell of that type. For example, burning blood is an acid spell when you cast it to suffuse your blood with acid.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -370,7 +370,7 @@ var spellsObj = {
             "<br>",
             "You can t push a creature into a space that it couldn t legally occupy (such as a wall). If no legal space exists to push the creature, it is unaffected.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -397,7 +397,7 @@ var spellsObj = {
             "<br>",
             "Spell resistance cannot prevent this damage, but a successful Reflex save reduces it to half. Your body is disintegrated, so you cannot be raised with a raise dead spell. Spells that do not require an intact body, such as true resurrection, can be used to bring you back to life as normal.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 4
         },
@@ -713,7 +713,7 @@ var spellsObj = {
             "<br>",
             "An attacker must be able to see the images to be fooled. If you are invisible or an attacker shuts his or her eyes, the spell has no effect. (Being unable to see carries the same penalties as being blinded.)<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Bard": 2
@@ -1345,7 +1345,7 @@ var spellsObj = {
         "Description": [
             "You can comprehend and communicate with animals. You are able to ask questions of and receive answers from animals, although the spell doesn't make them any more friendly or cooperative than normal. Furthermore, wary and cunning animals are likely to be terse and evasive, while the more stupid ones make inane comments. If an animal is friendly toward you, it may do some favor or service for you.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Bard": 3,
@@ -2253,7 +2253,7 @@ var spellsObj = {
             "<br>",
             "As an immediate action while the spell lasts, you can choose to redirect a deflected attack back at the attacker. You can wait to make this decision until after you know an attack has been deflected, but you must do so before you know which creature is the target of the deflected attack. Using this ability ends the spell s duration.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 8,
             "Wizard": 8
@@ -2685,7 +2685,7 @@ var spellsObj = {
             "Each round on your turn, starting when you cast the spell, the blades deal 1d6 points of damage +1 point per caster level (maximum +10) to all creatures in the affected area. The blades conjured by a lawful-aligned cleric are cold iron, those conjured by a chaotic-aligned cleric are silver, and those conjured by a cleric who is neither lawful nor chaotic are steel.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3,
             "Warmage": 3
@@ -2777,7 +2777,7 @@ var spellsObj = {
             "<br>",
             "Focus: Four strips of ivory (worth 50 gp each) formed into a rectangle.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6,
             "Bard": 4,
@@ -3063,7 +3063,7 @@ var spellsObj = {
             "<br>",
             "Casting the spell requires a standard action, which includes using your breath weapon. When you use your breath weapon, it immediately takes animate form and attacks. It does not form as a cone or a line, and does not deal damage when it is used to cast this spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 7
         },
@@ -3137,7 +3137,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A chip of stone or brick.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "City": 7
         },
@@ -3200,7 +3200,7 @@ var spellsObj = {
             "In addition, any creature that hits you with a natural weapon or unarmed strike (including all successful grapple checks) takes 5 points of piercing damage.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 3,
             "Druid": 3
@@ -3258,7 +3258,7 @@ var spellsObj = {
             "<br>",
             "You align your own energy with that of the magic items around you. You gain a +4 insight bonus on Use Magic Device checks. If you have 10 or more ranks in Use Magic Device, you can take 10 on Use Magic Device checks, even if the situation wouldn t normally allow you to do so.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 2
         },
@@ -3465,7 +3465,7 @@ var spellsObj = {
             "<br>",
             "This spell doesn't grant you the ability to make a sneak attack if you don't already have that ability.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Assassin": 1,
@@ -3558,7 +3558,7 @@ var spellsObj = {
             "<br>",
             "You can't have more than one divine insight effect active on you at the same time.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2,
             "Paladin": 2
@@ -3743,7 +3743,7 @@ var spellsObj = {
             "<br>",
             "Each of the chosen spells has its normal effect, including range, target, area, duration, saving throw, and spell resistance as appropriate to the spell s level. If either spell requires a material component, focus, XP cost, or other special cost, these must be used or paid as part of the casting of arcane fusion.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -3856,7 +3856,7 @@ var spellsObj = {
         "Description": [
             "A magical field appears around you, glowing with a chaotic blast of multicolored hues. This field deflects incoming arrows, rays, and other ranged attacks. Each ranged attack directed at you for which the attacker must make an attack roll has a 20% miss chance (similar to the effects of concealment). Other attacks that simply work at a distance are not affected.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1,
             "Luck": 1
@@ -3987,7 +3987,7 @@ var spellsObj = {
             "<br>",
             "Focus: A set of marked sticks, bones, or similar tokens of at least 25 gp value.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1,
             "Destiny": 1,
@@ -4331,7 +4331,7 @@ var spellsObj = {
             "<br>",
             "For example, an 8th-level paladin can cast this spell with a duration of 4 rounds. If she sacrifices 10 hit points a round and hits in every round, she can spend up to 40 hit points and deal up to +5d6 points of additional damage all 4 rounds.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 1,
             "Paladin": 1
@@ -4588,7 +4588,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A potion of water breathing and three teeth from a shark of at least Large size.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Seafolk": 7,
             "Druid": 8
@@ -4826,7 +4826,7 @@ var spellsObj = {
             "<br>",
             "Special: if you are of the dragonblood subtype (see page 4), you cast this spell at +1 caster level.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 4,
             "Wizard": 3
@@ -4972,7 +4972,7 @@ var spellsObj = {
         "Description": [
             "This spell functions like a fly spell, except you can fly at a speed of 40 feet (30 feet if wearing medium or heavy armor, or if carrying a medium or heavy load) with average maneuverability. When using this spell for long-distance movement, you can hustle without taking nonlethal damage (a forced march still requires Constitution checks). This means you can cover 64 miles in an eight-hour period of flight (or 48 miles at a speed of 30 feet).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -5085,7 +5085,7 @@ var spellsObj = {
         "Description": [
             "Shield creates an invisible, tower shield-sized mobile disk of force that hovers in front of you. It negates magic missile attacks directed at you. The disk also provides a +4 shield bonus to AC. This bonus applies against incorporeal touch attacks, since it is a force effect. The shield has no armor check penalty or arcane spell failure chance. Unlike with a normal tower shield, you can't use the shield spell for cover.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -5348,7 +5348,7 @@ var spellsObj = {
             "Material Component: the feather of a bird, which you must burn when you cast the spell.<br>",
             "Focus: A golden amulet shaped like a phoenix.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 3,
             "Druid": 3
@@ -5519,7 +5519,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A dead cockroach.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Wizard": 1,
@@ -5992,7 +5992,7 @@ var spellsObj = {
             "<br>",
             "The spell s duration does not begin until you finish casting the spell. You do not need to declare ahead of time how long you want to spend casting the spell. When you begin casting this spell, you decide that you are finished casting after the appropriate time has passed.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3
         },
@@ -6118,7 +6118,7 @@ var spellsObj = {
             "All your equipment changes size with you, allowing you to use weapons or magic items effectively in your smaller form. See Table 2'3: Decreasing Weapon Damage by Size, page 28 of the Dungeon Master's Guide, to determine the damage dealt by any weapons carried when you cast minute form.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 8
         },
@@ -6309,7 +6309,7 @@ var spellsObj = {
             "<br>",
             "This explosion entirely destroys your body, preventing any form of raising or resurrection that requires part of the corpse. A wish,miracle, or true resurrection spell can restore life.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5,
             "Wizard": 5
@@ -6469,7 +6469,7 @@ var spellsObj = {
             "<br>",
             "Special: A character who learns this spell gains a +1 competence bonus on Spot checks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3,
             "Wizard": 3,
@@ -7141,7 +7141,7 @@ var spellsObj = {
             "<br>",
             "The spell does not function underwater.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 5
         },
@@ -7233,7 +7233,7 @@ var spellsObj = {
             "<br>",
             "Special: If you are of the dragonblood subtype (see page 4), you can cast this spell as a swift action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Wizard": 2,
@@ -7627,7 +7627,7 @@ var spellsObj = {
             "<br>",
             "You can t obtain directions to a specific location, such as the shop of Rufus the blacksmith. Additionally, the location s purpose must be publicly known. If the thieves guild secretly operates out of a warehouse, you can t obtain directions to the  headquarters of the thieves guild , because that is not publicly available information.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 1
         },
@@ -7865,7 +7865,7 @@ var spellsObj = {
             "<br>",
             "Focus: A magnifying glass lens.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 4
         },
@@ -7967,7 +7967,7 @@ var spellsObj = {
             "<br>",
             "Arcane Material Component: A bit of phosphorus for the warm shield; a live firefly or glowworm or the tail portions of four dead ones for the chill shield.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Fire": 5,
             "Sun": 4,
@@ -8103,7 +8103,7 @@ var spellsObj = {
             "<br>",
             "Minor physical damage to the ice does not harm you, but its partial destruction (to the extent that you no longer fit within it) expels you and deals you 5d6 points of damage. The ice s complete destruction (by damage or thawing) expels you and slays you instantly unless you make a DC 18 Fortitude save. Any time before the duration expires, you can step out of the ice through the surface that you entered. If the spell s duration expires or the effect is dispelled before you voluntarily exit the stone, you are violently expelled and take 5d6 points of damage. The following spells harm you if cast upon the ice that you are occupying: Ice to flesh expels you and deals you 5d6 points of damage. Ice shape deals you 3d6 points of damage but does not expel you. Thaw expels you and then slays you instantly unless you make a DC 18 Fortitude save, in which case you are merely expelled. Finally, pass through ice expels you without damage.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3,
             "Druid": 3
@@ -8136,7 +8136,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A pair of dice.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 5
         },
@@ -8190,7 +8190,7 @@ var spellsObj = {
         "Description": [
             "This spell functions like greater magic fang (see page 250 of the Player's Handbook), except as noted above.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Druid": 2
         },
@@ -8900,7 +8900,7 @@ var spellsObj = {
             "<br>",
             "Suddenly you become aware of some fragment of forbidden lore previously lost to you. You tap into the forbidden knowledge of demons, gaining a +10 profane bonus on any one skill check involving Knowledge (arcana), Knowledge (the planes), or Knowledge (religion). The check must be made immediately, in the same turn as you cast the spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 2,
             "Demonic": 2
@@ -8928,7 +8928,7 @@ var spellsObj = {
             "<br>",
             "You gain darkvision out to 60 feet and can see in magical darkness as if it were normal darkness. In addition, you can see invisible creatures and objects as if affected by a see invisibility spell, and you can use detect good at will.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 7,
             "Wizard": 7,
@@ -9018,7 +9018,7 @@ var spellsObj = {
             "<br>",
             "Special: An evil-aligned dragon capable of casting 5th-level sorcerer spells can cast this spell as a swift action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 2,
             "Cleric": 3
@@ -9048,7 +9048,7 @@ var spellsObj = {
             "<br>",
             "Special: A dragonblooded character, or a character with the dragon type, gains an additional +1 bonus on the Jump check for every two caster levels (maximum +10).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -9205,7 +9205,7 @@ var spellsObj = {
             "<br>",
             "If you are under the effect of this spell and the unicorn horn spell at the same time, you instead bestow temporary hit points equal to twice your caster level (maximum 30).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5,
             "Druid": 5
@@ -9321,7 +9321,7 @@ var spellsObj = {
             "<tr><td>Slush</td><td>1,000 feet</td></tr>",
             "<tr><td>Snow</td><td>2,000 feet</td></tr>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 4,
             "Druid": 4
@@ -9351,7 +9351,7 @@ var spellsObj = {
             "<br>",
             "In outdoor settings, the spell operates in a radius of 1 mile per caster level. In natural underground settings'caves, caverns, and the like'the radius is limited to 100 feet per caster level. The spell does not function where nature has been replaced by construction or settlement, such as in dungeons and towns.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 4,
             "Druid": 5,
@@ -9588,7 +9588,7 @@ var spellsObj = {
             "<br>",
             "Any round that you attack with a melee weapon, you can make a single additional touch attack with that weapon at your normal attack bonus as a free action. This attack deals no damage. Instead, anyone successfully touched by the weapon must succeed on a Will save or be dazed for 1 round. Spell resistance applies to this effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Bard": 2
@@ -9842,7 +9842,7 @@ var spellsObj = {
             "<br>",
             "Special: A dragonblooded character, or a character with the dragon type, adds an additional 10 feet to her fly speed when this spell is cast (total 40-foot bonus to fly speed).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -9892,7 +9892,7 @@ var spellsObj = {
         "Description": [
             "A sheath of energy that reacts to incorporeal touch attacks protects you. Any creature that hits you with an incorporeal touch attack takes 1d6 points of force damage +1 point per caster level (maximum +10). If the attacker has spell resistance, it applies to this effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -10009,7 +10009,7 @@ var spellsObj = {
             "<br>",
             "If the recalled spell requires material components, you must provide them. The recovered spell is not usable until the material components are available.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6
         },
@@ -10259,7 +10259,7 @@ var spellsObj = {
             "<br>",
             "Dragons often use this spell to transport their treasure hoards safely, but it is equally useful to those who would loot such hoards.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -10565,7 +10565,7 @@ var spellsObj = {
             "<br>",
             "The next time you use a class feature or racial ability to channel positive energy (such as turn undead or lay on hands), you also heal a number of points of damage to yourself equal to 2d10+1/caster level (maximum 10). If you are already subject to an ongoing healing effect (such as vigor, or if you receive a cure spell while conduit of life is still in effect, this spell instead heals a number of points of damage equal to 3d8+1/caster level and it is discharged.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2,
             "Paladin": 2
@@ -10612,7 +10612,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "Orb of Force"
     },
-    "Summon Desert Ally Ix": {
+    "Summon Desert Ally IX": {
         "School": "Conjuration",
         "Subschool": null,
         "Description": [
@@ -10637,7 +10637,7 @@ var spellsObj = {
         "Duration": null,
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Summon Desert Ally Ix"
+        "Name": "Summon Desert Ally IX"
     },
     "Undeniable Gravity, Legion's": {
         "School": "Transmutation",
@@ -11115,7 +11115,7 @@ var spellsObj = {
             "<br>",
             "Force effects and abjurations affect you normally. Their effects extend onto the Ethereal Plane from the Material Plane, but not vice versa. An ethereal creature can't attack material creatures, and spells you cast while ethereal affect only other ethereal things. Certain material creatures or objects have attacks or effects that work on the Ethereal Plane. Treat other ethereal creatures and objects as material.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3,
             "Bard": 3
@@ -11852,7 +11852,7 @@ var spellsObj = {
         "Description": [
             "Swirling wisps of darkness obscure your form, granting you concealment. The 20% miss chance is active even if the attacker has darkvision. This spell effect is suppressed in daylight or in the area of a light spell of 3rd level or higher. See invisibility does not counter the veil of shadow's concealment effect, but a true seeing spell does.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 2,
             "Assassin": 2,
@@ -11999,7 +11999,7 @@ var spellsObj = {
             "<br>",
             "Any time before the duration expires, you can step out of the sand (or become physical while still partially or wholly within the sand). If the spell s duration expires or the effect is dispelled before you voluntarily exit, you are violently expelled and take 5d6 points of damage. The following spells affect you if cast upon the sand you are occupying: Control sand and move earth merely move you along with their effects. Transmute sand to glass or transmute sand to stone expels you and slays you instantly unless you make a DC 18 Fortitude save, in which case you are expelled and take 5d6 points of damage.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3,
             "Druid": 3
@@ -12275,7 +12275,7 @@ var spellsObj = {
             "<br>",
             "This spell grants you a +4 deflection bonus to AC. In addition, anyone who successfully hits you with a melee attack takes 1d8 points of sonic damage and must make a Fortitude saving throw or be knocked 5 feet away from you into an unoccupied space of your choice. If no space of sufficient size is available for it to enter, it instead takes an extra 1d8 points of sonic damage.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5,
             "Bard": 3,
@@ -12332,7 +12332,7 @@ var spellsObj = {
         "Description": [
             "Calling upon the divine power of your patron, you imbue yourself with strength and skill in combat. Your base attack bonus becomes equal to your character level (which may give you additional attacks), you gain a +6 enhancement bonus to Strength, and you gain 1 temporary hit point per caster level.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "War": 4
@@ -12454,7 +12454,7 @@ var spellsObj = {
             "<br>",
             "Two additional monstrous heads sprout from your shoulders, and two batlike wings stretch out to the sky. You take the form of a chimera (MM 34); choose the color of your dragon head from the options noted in the monster description when you cast the spell. You gain 30 temporary hit points, which disappear at the end of the spell s duration. See the Polymorph Subschool sidebar on page 91 for more details.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -12841,7 +12841,7 @@ var spellsObj = {
             "<br>",
             "You can dismiss tree shape as a free action (instead of as a standard action).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 3,
             "Druid": 2
@@ -12962,7 +12962,7 @@ var spellsObj = {
         "Description": [
             "You gain a perceptionof the forces of magic and can sense when magic is being manipulated by a spellcaster. You gain a +5 competence bonus on Spellcraft checks made to identify a spell as it is being cast. If you have at least 5 ranks in Spellcraft, you are also able to sense the use of any spell or spell-like ability within 100 feet, so long as you have line of effect to the caster. With a Spellcraft check (DC 15 + spell level) you can even ascertain the spell being cast. This determination happens quickly enough that you can attempt to counter the spell as a free action. Counterspell attempts are otherwise handled normally, and you can counter the spell even if you do not have line of sight to the spellcaster. If you counter a spell in this manner, the battlemagic perception spell ends immediately.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3,
             "Wizard": 3
@@ -13105,7 +13105,7 @@ var spellsObj = {
             "<br>",
             "Tsochar spellcasters sometimes use this spell to quickly exit an inhabited creature without causing damage to the victim. You cannot attack while in this state, but you can perform other actions as your incorporeal nature allows. Casting this spell is an immediate action. You can cast it even when it s not your turn. You can only take one swift, immediate, or quickened action per turn.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -13591,7 +13591,7 @@ var spellsObj = {
         "Description": [
             "Choose one of your natural weapons (your bite, a single claw, a wing, a crush, a tail slap, or a tail sweep). For the duration of the spell, that natural weapon deals damage as though you were one size larger than your actual size. You cannot gain additional attack forms (such as a tail slap) by using this spell; you can only improve attacks you already possess. This spell does not stack with itself. This spell s name derives from a marked preference among dragons for improving their bite attacks with this spell, but it works equally well on claw, wing, tail, and crush attacks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4
         },
@@ -14105,7 +14105,7 @@ var spellsObj = {
         "Description": [
             "You gain a limited ability to discern a successful path for your actions. For the duration of the spell, any time you make an attack roll, skill check, ability check, or saving throw, you may roll twice and select which die roll to use.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Destiny": 9
         },
@@ -14129,7 +14129,7 @@ var spellsObj = {
         "Description": [
             "You instantly know the direction of north from your current position. The spell is effective in any environment in which 'north' exists, but it may not work in extraplanar settings. Your knowledge of north is correct at the moment of casting, but you can get lost again within moments if you don't find some external reference point to help you keep track of direction.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 0,
             "Druid": 0
@@ -14163,7 +14163,7 @@ var spellsObj = {
             "<br>",
             "This action immediately ends the spell s duration.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 7,
             "Wizard": 7
@@ -14369,7 +14369,7 @@ var spellsObj = {
             "<br>",
             "Focus: A pair of dice made from human bones.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Bard": 1,
@@ -14399,7 +14399,7 @@ var spellsObj = {
             "<br>",
             "This spell negates any penalties or other harmful effects imposed by your light blindness or light vulnerability. You also gain a +5 competence bonus on Hide checks made in areas of shadow or darkness. As with any darkness spell, the effect is suppressed if you enter the area of a light spell of 3rd level or higher.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2,
             "Wizard": 2
@@ -14487,7 +14487,7 @@ var spellsObj = {
             "<br>",
             "See the polymorph subschool description on page 91 for more details. As its name suggests, this spell's most common use is to make a quick getaway in a watery environment, but it also allows a clever druid to overcome a flooded corridor or similar obstacle.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Druid": 1
         },
@@ -14518,7 +14518,7 @@ var spellsObj = {
             "<br>",
             "Focus: A small disk of ground glass, hung on a golden chain and worn about the neck while the spell is in effect. This focus is worth 50 gp.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3,
             "Bard": 3
@@ -15283,7 +15283,7 @@ var spellsObj = {
             "<br>",
             "Using this option instantly ends the spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5
         },
@@ -15448,7 +15448,7 @@ var spellsObj = {
             "<br>",
             "You can cast this spell even when it s not your turn; however, you must cast it before your opponent makes his attack roll to gain the benefit<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Duskblade": 1
@@ -15491,7 +15491,7 @@ var spellsObj = {
             "<br>",
             "Focus: A set of marked sticks, bones, or similar tokens of at least 25 gp value.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2
         },
@@ -15675,7 +15675,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A black sapphire worth 1,000 gp.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 8,
             "Wizard": 8
@@ -16106,7 +16106,7 @@ var spellsObj = {
         "Description": [
             "This spell gives you the ability to see accurately at long distances. Your range increment for ranged weapons increases by 50%, and you gain a +5 competence bonus on Spot checks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Druid": 1
@@ -17196,7 +17196,7 @@ var spellsObj = {
         "Description": [
             "This spell functions like expeditious retreat (see page 228 of the Player's Handbook), except as noted above.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Bard": 1
@@ -17573,7 +17573,7 @@ var spellsObj = {
             "<br>",
             "When moving through solid objects, you do not risk materializing inside one unless you actually end your movement there, in which case you materialize and are shunted off to the nearest open space, taking 1d6 points of damage per 5 feet traveled in this manner.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5,
             "Bard": 5
@@ -18486,7 +18486,7 @@ var spellsObj = {
             "<br>",
             "Casting touch of restoration lets you use your lay on hands ability to cure ability damage. While this spell is active, you can cure 1 point of ability damage per caster level by laying on hands, and you can split these points among different creatures if desired. For every point of ability damage you cure in this manner, you must subtract 1 from your effective level when determining how many hit points of damage you can heal with your standard lay on hands ability for the remainder of the day.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 2
         },
@@ -18811,7 +18811,7 @@ var spellsObj = {
         "Description": [
             "This spell causes your eyes to glow with an unnatural fire whose color you determine (from dull red to brilliant yellow), projecting beams of bright light that clearly illuminate a 5-foot-square area to a range of 5 feet. By fixing your sight on one spot within 60 feet as a full- round action, you can cause combustible materials to burst into flames, and though you cannot target living creatures with this effect, creatures carrying or wearing items you ignite take 1d6 points of fire damage and must make a DC 15 Reflex save or catch on fire themselves.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 1
         },
@@ -18840,7 +18840,7 @@ var spellsObj = {
             "<br>",
             "Truename Component: When you cast this spell, you must correctly speak your personal truename.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Paladin": 3
@@ -19116,7 +19116,7 @@ var spellsObj = {
             "<br>",
             "Arcane Material Component: A scale from any fish.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Wizard": 1,
@@ -19234,7 +19234,7 @@ var spellsObj = {
         "Description": [
             "You gain a supernatural gaze attack like that of a ghaele eladrin. Evil creatures with 5 HD or fewer within 60 feet of you must make a successful Will save or die. Even if the save succeeds, the creature is affected as though by a fear spell for 2d10 rounds. Neutral (neither good nor evil) creatures, and evil creatures with more than 5 HD, must succeed on a Will save or suffer the fear effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 7,
             "Wizard": 7
@@ -19701,7 +19701,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A small mint leaf.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Cleric": 2,
@@ -19841,7 +19841,7 @@ var spellsObj = {
             "<br>",
             "Evil: Only evil-aligned characters can cast this spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 8
         },
@@ -19928,7 +19928,7 @@ var spellsObj = {
         "Description": [
             "You blend magic and music seamlessly. While this spell is in effect, starting a bardic music effect requires only a move action. In addition, concentrating on a bardic music effect that requires concentration only requires a move action. For example, this benefit means that you can maintain concentration on a bardic music effect and cast a spell, make an attack, or begin (or maintain) another bardic music effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 4
         },
@@ -20404,7 +20404,7 @@ var spellsObj = {
             "<br>",
             "You also gain a +4 competence bonus on any Charisma check you make to influence a creature that you have enchanted (such as with charm person) or conjured (such as with planar binding).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3,
             "Bard": 2
@@ -20476,7 +20476,7 @@ var spellsObj = {
             "<br>",
             "The winds whipping around you (the equivalent of a windstorm) cause ranged weapon attacks made against you to automatically miss, and even siege weapons take a  4 penalty on attack rolls. Melee attacks made against you by Huge or smaller creatures have a 50% miss chance. Medium or smaller creatures cannot enter your space (such as to bull rush you or tumble through your space). This spell has no effect if cast underwater or in an airless environment.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Sky": 8
         },
@@ -20570,7 +20570,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A pearl worth at least 100 gp.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Wizard": 5,
@@ -21199,7 +21199,7 @@ var spellsObj = {
             "<br>",
             "Focus: A tattoo of a lizard on your skin.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 1
         },
@@ -21454,7 +21454,7 @@ var spellsObj = {
             "<br>",
             "Your slice into a foe with uncanny precision, allowing you to strike a foe s vulnerable points and deal extra damage. This spell grants you the sneak attack ability. You deal an extra 1d6 points of damage per three caster levels. If you already have the sneak attack ability, this damage stacks with it.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 2
         },
@@ -22286,7 +22286,7 @@ var spellsObj = {
             "<br>",
             "Material Component: Incense and a sacrificial offering appropriate to your religion, together worth at least 25 gp.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Knowledge": 4
@@ -22454,7 +22454,7 @@ var spellsObj = {
             "<br>",
             "Special: If you are of the dragonblood subtype (see page 4), your bonus to Armor Class and on Reflex saves improves to +3.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 6,
             "Wizard": 6,
@@ -22612,7 +22612,7 @@ var spellsObj = {
         "Description": [
             "Calling upon the strength and wisdom of a deity, you gain a +1 luck bonus on attack and weapon damage rolls for every three caster levels you have (at least +1, maximum +3). The bonus doesn't apply to spell damage.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1,
             "Paladin": 1
@@ -22737,7 +22737,8 @@ var spellsObj = {
         "Target": null,
         "Level": {
             "Wu": 1,
-            "Warmage": 1
+            "Warmage": 1,
+            "Wizard": 1
         },
         "URL": null,
         "Casting Time": " 1 round",
@@ -22890,7 +22891,7 @@ var spellsObj = {
             "<br>",
             "Special: A chaotic-aligned dragon capable of casting 4th- level sorcerer spells can cast this spell as a swift action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Bard": 2
@@ -22920,7 +22921,7 @@ var spellsObj = {
             "<br>",
             "Special: A red dragon capable of casting 5th-level sorcerer spells can cast this spell as a swift action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 3,
             "Wizard": 3,
@@ -23077,7 +23078,7 @@ var spellsObj = {
             "<br>",
             "Focus: A statuette of you carved from elephant ivory and decorated with gems (worth at least 1,500 gp). You must carry the focus for the contingency to work.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6
         },
@@ -23202,7 +23203,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A small piece of dried goat intestine or some tea leaves.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1
         },
@@ -23376,7 +23377,7 @@ var spellsObj = {
             "<br>",
             "Your next single spell (if it is cast before the end of the next round) gains a +10 insight bonus on any caster level check made to overcome spell resistance.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -23439,7 +23440,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A pinch of soot.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Wizard": 4
@@ -23499,7 +23500,7 @@ var spellsObj = {
             "<br>",
             "Special: If you are of the dragonblood subtype (see page 4), this spell heals an extra 1 point of damage per die rolled.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -23618,7 +23619,7 @@ var spellsObj = {
             "<br>",
             "You channel a tiny spark of the divine, granting yourself nearly inhuman presence. You gain a +5 sacred (if your deity is good or neutral) or profane (if your deity is evil) bonus on Intimidate checks made against anyone who does not worship your deity. When making such checks against individuals who have one alignment component opposed to yours (chaos/law or good/evil), this bonus becomes +10. When making such checks against someone whose alignment is diametrically opposed to yours, the bonus becomes +15.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 2,
             "Paladin": 2,
@@ -23648,7 +23649,7 @@ var spellsObj = {
             "<br>",
             "You can speak with natural or worked stone.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Druid": 6
         },
@@ -23677,7 +23678,7 @@ var spellsObj = {
             "<br>",
             "You take the form of a dragonne (MM89). You gain 30 temporary hit points, which disappear at the end of the spell's duration. For details, see The Polymorph Subschool on page 60.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -23937,7 +23938,7 @@ var spellsObj = {
             "<br>",
             "Note: Adding a template 'on the fly' can dramatically slow game-play. If you anticipate using this spell, write down the relevant adjustments'both to your normal form and to any animal, plant, or elemental forms you regularly assume'before play begins.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Druid": 4
         },
@@ -24166,7 +24167,7 @@ var spellsObj = {
         "Description": [
             "You can make one Disable Device check or one Open Lock check in this round as a free action. You gain a +2 insight bonus on the check.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 1,
             "Wizard": 1
@@ -24291,7 +24292,7 @@ var spellsObj = {
             "Your fist undergoes no change in size or form, remaining as flexible and responsive as it would normally be while under the spell's effect.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Warmage": 1
@@ -24319,7 +24320,7 @@ var spellsObj = {
             "You reshape your personal fate to potentially avoid some tragic action, but the ripples caused in your destiny have unpleasant side effects for a brief period. After learning the result of a saving throw that you have rolled, you may cast this spell to reroll the save, but with an insight bonus equal to your caster level (maximum +20). Alternatively, if you are struck in combat you can apply the insight bonus to your AC against the attack (even if flat- footed); if your new AC exceeds the attack roll, the attack misses you. Casting this spell has a side effect: until the start of your next turn, you take a  4 penalty on all saving throws and to your AC.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Destiny": 6
         },
@@ -24379,7 +24380,7 @@ var spellsObj = {
             "<br>",
             "You can even attempt checks with Knowledge skills in which you have no skill ranks or retry a Knowledge check you failed before casting the spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4
         },
@@ -24430,7 +24431,7 @@ var spellsObj = {
             "<br>",
             "Abstinence Component: You must not have cast a darkness or necromancy spell within the last 24 hours before casting this spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4,
             "Wrath": 4
@@ -24463,7 +24464,7 @@ var spellsObj = {
             "<br>",
             "XP Cost: 100 XP.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5
         },
@@ -24865,7 +24866,7 @@ var spellsObj = {
             "<br>",
             "An attacker is entitled to any applicable saves, and spell resistance applies to this effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6
         },
@@ -24918,7 +24919,7 @@ var spellsObj = {
         "Description": [
             "You absorb slush, snow, and ice, channeling the cold energy stored within to cure 10 points of damage per caster level, to a maximum of 150 points at 15th level. The spell melts all slush, snow, and ice within 10 feet of the caster.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5,
             "Druid": 4
@@ -25222,7 +25223,7 @@ var spellsObj = {
             "<br>",
             "The cloud of mist leaves everything within its area damp.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Druid": 5,
             "Purification": 5
@@ -25849,7 +25850,7 @@ var spellsObj = {
             "<br>",
             "It gives you no ability to affect constructs with critical hits, nor does it confer any special ability to overcome the damage reduction or other defenses of constructs.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -25972,7 +25973,7 @@ var spellsObj = {
             "<br>",
             "Abstinence Component: You must abstain from sexual intercourse for one week before casting this spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 4,
             "Fey": 4,
@@ -26005,7 +26006,7 @@ var spellsObj = {
             "For the purpose of this spell, a shapechanger is any creature with the shapechanger type or a supernatural or extraordinary ability that allows it to assume an alternate form. A wizard who knows alter self is not a shapechanger (since a spell is not a supernatural or extraordinary ability), but a barghest is (since it has the supernatural ability to assume alternate forms, even though its type is outsider).<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 3,
             "Wizard": 3
@@ -26032,7 +26033,7 @@ var spellsObj = {
         "Description": [
             "This spell makes your eyes glow with white light and allows you to see evil auras within 120 feet of you. The effect is similar to a detect evil spell, but does not require concentration and discerns aura location and strength more quickly. You know the location and strength of all evil auras within your sight. An aura's strength depends on the type and Hit Dice of any evil creature, as noted in the description of the detect evil spell in the Player's Handbook.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3,
             "Celestial": 3,
@@ -26072,7 +26073,7 @@ var spellsObj = {
             "<br>",
             "Arcane Material Component: A small piece of iron that was once part of either an iron golem, a hero's armor, or a war machine.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Earth": 8,
             "Wizard": 8
@@ -26333,7 +26334,7 @@ var spellsObj = {
         "Description": [
             "For the duration of the spell, when using your smite evil class ability against an evil creature with the ability to cast divine spells, you gain a +2 sacred bonus on the attack roll. Furthermore, the attack deals 2 extra points of damage (instead of 1) per paladin level.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 3
         },
@@ -26389,7 +26390,7 @@ var spellsObj = {
             "<br>",
             "If you don t have the ability to deliver a death attack, this spell has no effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 4
         },
@@ -26872,7 +26873,7 @@ var spellsObj = {
         "Description": [
             "Targets of your ranged attacks do not get bonuses to Armor Class because of cover. You still can't hit creatures with total cover.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1
         },
@@ -27158,7 +27159,7 @@ var spellsObj = {
         "Description": [
             "When you cast this spell, your melee weapons or natural weapons become ghostly and nearly transparent for a brief time. While this spell is in effect, your melee attacks are resolved as melee touch attacks rather than normal melee attacks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 2,
             "Wizard": 2
@@ -27251,7 +27252,7 @@ var spellsObj = {
         "Description": [
             "Halo of sand creates a thin band of sand that swirls and twists around your body, helping to deflect incoming attacks. The sand does not make it difficult for others to see you, but it grants a +1 deflection bonus to AC. This deflection bonus increases by 1 for every three caster levels above 3rd, to a maximum of +4 at caster level 12th.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 2,
             "Druid": 2
@@ -27747,7 +27748,7 @@ var spellsObj = {
         "Description": [
             "You can carry more weight aloft while flying, and your flight lasts longer than normal. You can fly at normal speed when wearing medium armor or carrying up to a medium load. If your ability to fly (whether natural or magical) has a limited duration, that duration is doubled. This spell lasts as long as you remain airborne; it ends the moment you land.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4,
             "Sky": 3
@@ -27808,7 +27809,7 @@ var spellsObj = {
             "<br>",
             "The poison has no effect if ingested.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 3
         },
@@ -27959,7 +27960,7 @@ var spellsObj = {
         "Description": [
             "You create an invisible magical sensor that can move through solid stone and send you visual information. This spell functions like the arcane eye spell (see page 200 of the Player's Handbook), except that you can move the sensor through stone.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6
         },
@@ -27988,7 +27989,7 @@ var spellsObj = {
             "<br>",
             "If you worship a deity who grants access to the Knowledge domain, the bonus is +10 rather than +5'even if you did not choose that domain.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2
         },
@@ -28284,7 +28285,7 @@ var spellsObj = {
             "<br>",
             "When you cast this spell, you can immediately reroll a Balance, Climb, Jump, or Move Silently check that you have just rolled. This second roll gains a +5 insight bonus. You must abide by the second result, even if it is worse than the first.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Hexblade": 1,
             "Assassin": 1,
@@ -28674,7 +28675,7 @@ var spellsObj = {
             "<br>",
             "When the change occurs, your equipment, if any, either remains worn or held by the new form (if it is capable of wearing or holding the item), or melds into the new form and becomes nonfunctional. When you revert to your true form, any objects previously melded into the new form reappear in the same location on your body they previously occupied and are once again functional. Any new items you wore in the assumed form and can't wear in your normal form fall off and land at your feet; any that you could wear in either form or carry in a body part common to both forms at the time of reversion are still held in the same way. Any part of the body or piece of equipment that is separated from the whole reverts to its true form.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Bard": 2
@@ -29295,7 +29296,7 @@ var spellsObj = {
         "Description": [
             "Superior magic fang gives every natural weapon you possess an enhancement bonus on attack and damage rolls equal to +1 per four caster levels (maximum +5 at 20th level).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5,
             "Druid": 5
@@ -29411,7 +29412,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A black onyx worth at least 50 gp that has been carved with the image of a fang-mouthed face.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -29598,7 +29599,7 @@ var spellsObj = {
         "Description": [
             "You subtly change your appearance so that it seems particularly friendly to the viewer. You gain a +5 circumstance bonus on Diplomacy and Gather Information checks made to influence or gain information from creatures with Intelligence scores of 3 or higher, as long as those creatures aren t already hostile toward you. This spell does not alter your appearance in any significant way, and thus provides no bonus on Disguise checks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Bard": 1
@@ -29686,7 +29687,7 @@ var spellsObj = {
         "Description": [
             "You change your coloring and attune your footfalls to one specific kind of terrain (aquatic, desert, plains, forest, hills, mountains, marsh, or underground). While you are in terrain of that kind, you gain a +20 competence bonus on Hide and Move Silently checks. You retain these bonuses even if you leave the designated terrain and return within the duration of the spell.460<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 3,
             "Druid": 4
@@ -29944,7 +29945,7 @@ var spellsObj = {
             "<br>",
             "Anything invisible becomes visible while in the area.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3
         },
@@ -30505,7 +30506,7 @@ var spellsObj = {
             "<br>",
             "You can use captured spell energy to cast any spell you know or have prepared, but spells so cast don't disappear from your list of prepared spells or count against the number of spells you can normally cast per day (so you so must keep a running total of spell levels absorbed and used). The levels of spell energy you have stored must be equal to or greater than the level of the spell you want to cast, and you must have at hand (and expend) any material components required for the spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 9,
             "Wizard": 9
@@ -30707,7 +30708,7 @@ var spellsObj = {
             "<br>",
             "Tendrils of black smoke curl from your fanged mouth. You take the form of a hell hound (MM 151). You gain 10 temporary hit points, which disappear at the end of the spell s duration. See the Polymorph Subschool sidebar on page 91 for more details.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -30985,7 +30986,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A handful of sand taken from an elemental with the earth subtype.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4,
             "Druid": 4
@@ -31070,7 +31071,7 @@ var spellsObj = {
             "<br>",
             "You take on the form and abilities of a troll (MM 247). You gain 30 temporary hit points, which disappear at the end of the spell s duration. See the description of the new polymorph subschool on page 95 for more details.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4
         },
@@ -31476,7 +31477,7 @@ var spellsObj = {
             "<br>",
             "For example, an 8th-level sorcerer that has the Draconic Flight feat (Complete Arcane 77) would gain a fly speed of 40 feet after casting this spell, as if it were a 4th-level spell. Finally, you gain a competence bonus equal to 1/2 your caster level (maximum +10) on skill checks made with the class skill granted by your Draconic Heritage feat (if you have the feat).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2
         },
@@ -31876,7 +31877,7 @@ var spellsObj = {
         "Description": [
             "You grow vampirelike fangs that allow you to make bite attacks with an attack bonus of +10 plus your Strength modifier. Your bite attack deals 1d6 points of damage and 1 point of Constitution damage. If you make a full attack with other weapons, you can also make a bite attack as a secondary attack ( 5 to hit).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 3,
             "Assassin": 3,
@@ -32245,7 +32246,7 @@ var spellsObj = {
             "<br>",
             "Multiple magical effects that increase size do not stack.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5,
             "Strength": 5
@@ -32379,7 +32380,7 @@ var spellsObj = {
             "</table><br><br>",
             "Arcane Material Component: A small silver mirror.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 7,
             "Magic": 7,
@@ -32834,7 +32835,7 @@ var spellsObj = {
             "<tr><td>Gargantuan</td><td>6d6</td></tr>",
             "<tr><td>Colossal</td><td>8d6</td></tr>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2,
             "Paladin": 2
@@ -33076,7 +33077,7 @@ var spellsObj = {
         "Description": [
             "You become one with a community that you are in, attaining knowledge of the surrounding community. You instantly gain knowledge of as many as three facts from among the following subjects: the population of the community, the dominant race within the community and the percentage of the population it encompasses, any given race s percentage of the total population, the level of the highest-level character in a given class, the type and alignment of one of the community s power centers (if the community has more than one, roll randomly), a significant economic factor affecting trade within the city, or a major news item within the city (see Gather Information, page 74 of the Player s Handbook).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "City": 4
         },
@@ -33162,7 +33163,7 @@ var spellsObj = {
             "<br>",
             "Upon casting this spell, you can immediately take a move action. After performing this action, you are dazed until the end of your next turn.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Bard": 2
@@ -33251,7 +33252,7 @@ var spellsObj = {
             "<br>",
             "Special: If you are of the dragonblood subtype (see page 4), you also gain blindsense out to 10 feet.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 3,
             "Wizard": 4,
@@ -33344,7 +33345,7 @@ var spellsObj = {
             "<br>",
             "Unlike find the path, this spell does not give information on traps, passwords, or impediments to a journey.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Bard": 4,
@@ -33557,7 +33558,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A piece of octopus, squid, or carrion crawler tentacle.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3,
             "Druid": 3
@@ -33746,7 +33747,7 @@ var spellsObj = {
             "The first time you successfully counterspell while the spell is in effect (whether you counterspell as an immediate action or not), duelward is discharged.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -33825,7 +33826,7 @@ var spellsObj = {
             "<br>",
             "Therefore, you cannot speak, use bardic music effects, or cast spells with verbal components while a focusing chant spell is in effect. Dismissing focusing chant is an immediate action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 1
         },
@@ -34048,7 +34049,7 @@ var spellsObj = {
             "<br>",
             "As a move action, you can coalesce the energy from the nimbus of light around your outstretched arm, and then as a standard action fling it toward a foe within 30 feet. As a ranged touch attack, the nimbus of light deals 1d8 points of damage +1 point per round that s elapsed since you cast the spell (max of 1d8 + caster level damage). Attacking with the nimbus of light ends the spell, whether the energy hits its target or not.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1,
             "Purification": 1
@@ -34725,7 +34726,7 @@ var spellsObj = {
             "<br>",
             "Special: A dragonblooded character, or a character with the dragon type, casts this spell at +1 caster level.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4
         },
@@ -35658,7 +35659,7 @@ var spellsObj = {
             "<br>",
             "It could not reproduce the rumble of a collapsing building or a high-pitched noise audible only to bats. This spell does not allow you to speak languages you can't normally speak. You can duplicate a specific individual's voice by making a Bluff check; a listener familiar with the voice being imitated must succeed on an opposed Sense Motive check to discern that the voice is not genuine.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 1,
             "Bard": 1
@@ -35980,7 +35981,7 @@ var spellsObj = {
             "<br>",
             "Focus: Caster must possess a mother cyst (see page 28).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 8,
             "Wizard": 8
@@ -36137,7 +36138,7 @@ var spellsObj = {
             "<br>",
             "The doubles move at your speed and can emit minor sounds such as footsteps or metal clanking, but they can only be made to move, withdraw, or run. Any successful attack against an illusory double destroys it. A double s Armor Class is equal to 10 + your size modifier + your Dex modifier. Figments seem to react normally to area spells (such as looking as though they are burned or dead after being hit by a fireball).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Bard": 1
@@ -36165,7 +36166,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A chip of roof tile.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "City": 1,
             "Assassin": 1
@@ -36223,7 +36224,7 @@ var spellsObj = {
             "<br>",
             "You gain a mystical insight into targets most people can barely see. For the duration of the spell, you take no range penalties when using ranged weapons, though they are still limited to their normal maximum distance.547<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 2,
             "Assassin": 2
@@ -36396,7 +36397,7 @@ var spellsObj = {
         "Description": [
             "This spell grants you the pounce special ability (see page 313 of the Monster Manual).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 4,
             "Druid": 3
@@ -36454,7 +36455,7 @@ var spellsObj = {
             "<br>",
             "You cast this spell immediately before you make an attack roll. You can see into the future for that attack, granting you a +1 insight bonus per three caster levels on your next attack roll.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Duskblade": 2
@@ -36550,7 +36551,7 @@ var spellsObj = {
             "<br>",
             "As the transformation finishes, your skin hardens into a dark exoskeleton. You take on the form and abilities of a Medium fiendish monstrous spider (MM 289). You are treated as having the spider s Hit Dice (2) for the purpose of adjudicating the special abilities gained from the fiendish template. You gain 5 temporary hit points, which disappear at the end of the spell s duration. See page 59 for details of the polymorph subschool.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -36575,7 +36576,7 @@ var spellsObj = {
         "Description": [
             "Your hide glistens and shimmers with a protective magical aura, granting you a deflection bonus to your Armor Class equal to your Constitution modifier. Your natural armor bonus decreases by an amount equal to your Constitution modifier   1/2.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2
         },
@@ -36607,7 +36608,7 @@ var spellsObj = {
             "<br>",
             "You cannot fall or take falling damage. You cannot make trip or grapple attacks, nor can you be tripped or grappled. In fact, you cannot take any physical action that would move or manipulate an opponent or its equipment, nor are you subject to such actions. You have no weight while in ghostform and do not set off traps that are triggered by weight. You move silently and cannot be heard with Listen checks if you don t wish to be while in ghostform. You have no Strength score while incorporeal, so your Dexterity modifier applies to both your melee attacks and ranged attacks. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to you. You have an innate sense of direction and can move at full speed even when you cannot see.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 8
         },
@@ -36634,7 +36635,7 @@ var spellsObj = {
             "<br>",
             "While this spell is in effect, your ranged attacks do not take a penalty due to distance. In addition, while this spell is in effect, your ranged attacks ignore the AC bonus granted to targets by anything less than total cover. This spell does not provide any ability to exceed the maximum range of the weapon with which you are attacking, nor does it confer any ability to attack targets protected by total cover.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Wizard": 1
@@ -36665,7 +36666,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A pinch of talc and a small sprinkling of powdered silver.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Bard": 3
@@ -36726,7 +36727,7 @@ var spellsObj = {
             "<br>",
             "At any point before the duration expires, you can choose to employ a burst of truly inhuman speed. Doing so adds an additional +10 feet to your speed per round remaining in the spell's duration. However, this effect lasts for only a single round, after which the spell ends.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3
         },
@@ -36837,7 +36838,7 @@ var spellsObj = {
             "<br>",
             "You cast mystic aegis immediately when you are targeted by a hostile spell. You gain spell resistance equal to 12 + your caster level against that spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4
         },
@@ -37010,7 +37011,7 @@ var spellsObj = {
             "<br>",
             "If you cast master cavalier along with phantom charge (see below) and war-mount (page 129), the three spells have a synergistic effect. By shunting a tiny amount of its physical form into the plane from which it normally comes, your mount gains the ability to walk on liquids or even on empty air. This adjustment grants it a fly speed equal to its normal land-based movement rate, with average maneuverability. This effect lasts until either master cavalier or war-mount expires.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 2,
             "Cleric": 2,
@@ -37065,7 +37066,7 @@ var spellsObj = {
         "Description": [
             "This spell functions like fly (see page 232 of the Player's Handbook), except as noted above.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Bard": 2,
@@ -37213,7 +37214,7 @@ var spellsObj = {
             "Every 5 feet of upward movement costs 2 squares of movement. For example, an assassin with a speed of 30 feet casts smoke stairs on himself, then moves 10 feet across the ground to a smoking fire and ascends 10 feet vertically in a single move action. If anything dissipates the column of smoke while you are moving though it using this spell, you lose your footing and fall. Examples include a gust of wind spell and an air elemental's whirlwind form. If the fire creating the smoke is extinguished, the smoke stairs effect lingers for 1 round before dispersing.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 2,
             "Druid": 2
@@ -37421,7 +37422,7 @@ var spellsObj = {
             "<br>",
             "The spell doesn't make plant creatures any more friendly or cooperative than normal. Furthermore, wary and cunning plant creatures are likely to be terse and evasive, while the more stupid ones may make inane comments. If a plant creature is friendly toward you, it may do some favor or service for you.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 2,
             "Bard": 4,
@@ -37450,7 +37451,7 @@ var spellsObj = {
             "<br>",
             "You gain a +2 sacred bonus on all saving throws and +2 dodge bonus to Armor Class. Once during the spell s duration, as an immediate action, you can choose to discharge the spell to gain a greater bonus. When you discharge the spell in this manner, you gain a sacred bonus on all saving throws and a dodge bonus to your Armor Class equal to 1/2 your caster level (maximum +25). This bonus lasts until the beginning of your next turn.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 8
         },
@@ -37682,7 +37683,7 @@ var spellsObj = {
             "<br>",
             "However, the next time you deliver a successful melee attack, you instantly turn invisible (as the invisibility spell). If you do not make a successful melee attack within 1 hour per level of casting the spell, the effect ends.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Hexblade": 4,
             "Assassin": 4
@@ -37766,7 +37767,7 @@ var spellsObj = {
             "<br>",
             "You take on the form and abilities of a drider (MM 89). You gain 20 temporary hit points, which disappear at the end of the spell s duration. You don t gain the drider s spellcasting ability, but you retain your own. (Spellcasting is subject to the drider s ability scores; for instance, you can t cast wizard spells above 5th level, since your new Intelligence is only 15). Any held objects remain held in the new form (other gear melds into the new form as normal). See page 59 for details of the polymorph subschool.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -38170,7 +38171,7 @@ var spellsObj = {
         "Description": [
             "Upon casting this spell, you must choose one disease from this list: blinding sickness, cackle fever, filth fever, mindfire, red ache, the shakes, or slimy doom (see Disease). Any living creature you hit with a melee touch attack during the spell s duration is affected as though by the contagion spell, immediately contracting the disease you have selected unless it makes a successful Fortitude save. You cannot infect more than one creature per round.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Druid": 6
         },
@@ -38596,7 +38597,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A flint arrowhead. * See Complete Warrior.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Wizard": 1
@@ -38951,7 +38952,7 @@ var spellsObj = {
             "<br>",
             "To attack a plant creature in this manner, you must still meet the other requirements for making a sneak attack. This spell applies only to sneak attack damage. It gives you no ability to affect plant creatures with critical hits, nor does it confer any special ability to overcome the damage reduction or other defenses of plant creatures.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Druid": 1
@@ -39098,7 +39099,7 @@ var spellsObj = {
             "<br>",
             "Random Answer: The entity tries to lie but doesn't know the answer, so it makes one up.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -39525,7 +39526,7 @@ var spellsObj = {
             "<br>",
             "This effect allows no save and can t be prevented by any means, though you can be resurrected normally afterward.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 9
         },
@@ -39613,7 +39614,7 @@ var spellsObj = {
             "<br>",
             "This spell guides your next attack to your foe s vital spots. Your next single attack roll (if it is made before the end of the next round) ignores any miss chance due to concealment. (In the case of a foe that has total concealment, you must still attack the correct square). This even allows you to deliver a sneak attack against a foe that has concealment.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 1
         },
@@ -39768,7 +39769,7 @@ var spellsObj = {
             "<br>",
             "Arcane Material Component: A thin, three-inch-long wooden dowel.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 2,
             "Wizard": 2,
@@ -39957,7 +39958,7 @@ var spellsObj = {
             "<br>",
             "You feel a powerful confidence building inside you. You gain a +4 profane bonus to Charisma, adding the usual benefits to Charisma-based skill checks and other uses of the Charisma modifier. If you have levels in a noncleric spellcasting class that relies on Charisma, this spell does not grant additional bonus spells, though it could increase the save DCs for spells you cast from that class. In addition, for the duration of this spell, your type changes to outsider, making you immune to spells and effects that specifically target humanoids, such as charm person and hold person.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Diabolic": 3
         },
@@ -40280,7 +40281,7 @@ var spellsObj = {
         "Description": [
             "You gain temporary insight into the way your opponent moves and reacts. You gain a +10 insight bonus on the next single Bluff check (if it is made before the start of your next turn) that you make to feint in combat (see Bluff, page 68 of the Player's Handbook).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 1,
             "Wizard": 1
@@ -40355,7 +40356,7 @@ var spellsObj = {
             "<br>",
             ": A dread necromancer can learn this spell through the advanced learning class feature, even though it is not a necromancy spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5
         },
@@ -40439,7 +40440,7 @@ var spellsObj = {
         "Description": [
             "You become quicker and more maneuverable while airborne. Your fly speed increases by 30 feet, and your maneuverability when flying improves by one category, to a maximum of perfect (see page 20 of the Dungeon Master s Guide). While airborne, you gain a +1 dodge bonus to Armor Class and on Reflex saves.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4,
             "Sky": 4
@@ -40464,7 +40465,7 @@ var spellsObj = {
         "Description": [
             "Choose one of your natural weapons that deals slashing or piercing damage (your bite or a single claw). That natural weapon s threat range doubles (in most cases, becoming 19 20). This spell does not stack with any other effects that increase a weapon s threat range. This spell s name derives from a marked preference among dragons for improving their bite attack with this spell, but it works equally well on a claw attack.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2
         },
@@ -40553,7 +40554,7 @@ var spellsObj = {
             "<br>",
             "Focus: An ivory plaque of at least 50 gp value.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4
         },
@@ -40701,7 +40702,7 @@ var spellsObj = {
             "<br>",
             "You can charge while brachiating, but you can't run. Naturally, some local conditions such as areas of sparse forest, clearings, wide rivers, or other breaks in the forest canopy might force you to return to the ground.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Druid": 2
@@ -41126,7 +41127,7 @@ var spellsObj = {
             "<br>",
             "Special: Sorcerers cast this spell at +1 caster level.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -41151,7 +41152,7 @@ var spellsObj = {
         "Description": [
             "You can make one Search check in this round as a free action. You gain a +2 insight bonus on the check.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Assassin": 1,
@@ -41308,7 +41309,7 @@ var spellsObj = {
             "<br>",
             "While incorporeal, you can be harmed only by other incorporeal creatures, +1 or better magic weapons, psionics, spells, spell-like abilities, or supernatural abilities. You are immune to all nonmagical attack forms. Even when hit by spells or magic weapons, you have a 50% chance to ignore any damage from a corporeal source (except for positive energy, negative energy, force effects, or attacks made with ghost touch weapons).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 7
         },
@@ -41508,7 +41509,7 @@ var spellsObj = {
         "Description": [
             "You move with unearthly agility. You provoke no attacks of opportunity when moving.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Assassin": 1
@@ -41599,7 +41600,7 @@ var spellsObj = {
             "<br>",
             "Choose a foe as you cast this spell. You gain a +4 deflection bonus to your AC against all attacks of opportunity from opponents other than the chosen foe. Also, you can move through enemies as if they were allies for the duration of this spell, as long as you finish your movement closer to your chosen foe than when you began it.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 2,
             "Paladin": 2
@@ -41657,7 +41658,7 @@ var spellsObj = {
             "<br>",
             "You can maintain only one spectral weapon at a time, and only you can wield it. The weapon dissipates when you let go of it or when the spell's duration expires, whichever comes first.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 3,
             "Wizard": 3,
@@ -41690,7 +41691,7 @@ var spellsObj = {
             "<br>",
             "Healer's vision does not grant you the ability to make a precision-based attack if you don't already have that ability, nor does it allow you to make such attacks against creatures normally unaffected by them. This spell does not reveal the true forms of creatures affected by illusions or other magical disguises, so it grants no benefit to Heal checks or attacks against such creatures.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1,
             "Assassin": 1
@@ -41742,7 +41743,7 @@ var spellsObj = {
         "Description": [
             "This spell functions as haste (see page 239 of the Player's Handbook), except as noted above.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 2
         },
@@ -41833,7 +41834,7 @@ var spellsObj = {
             "<br>",
             "Special: If you are of the dragonblood subtype (see page 4), this spell grants you a fly speed of 60 feet (or 40 if encumbered as described above). Dragonblooded casters who already have a fly speed of 60 feet or greater instead gain a +10-foot improvement to their fly speed.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5,
             "Shugenja": 5
@@ -41893,7 +41894,7 @@ var spellsObj = {
             "<br>",
             "Whether the subject of your demise is a specific person or a specific source, you must die (that is, reach '10 hit points or lower) for the spell to take effect. If you do, and the circumstances of your demise are similar enough to those described when you cast the spell (DM's discretion), you are instantly resurrected (see page 272 of the Player's Handbook) with no level loss. You can have more than one pact of return active at the same time, each one to be triggered by a different foe or set of circumstances, but you must keep track of the total time that has elapsed for each. A pact of return that has not yet taken effect is still a magical effect (and a powerful necromantic one, at that), which can be dispelled by one who detects its presence.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 7,
             "Spite": 7
@@ -42440,7 +42441,7 @@ var spellsObj = {
         "Description": [
             "You blend magic and music seamlessly. While this spell is in effect, starting a bardic music effect requires only a move action. Concentrating on a bardic music effect that requires concentration still requires a standard action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 2
         },
@@ -42929,7 +42930,7 @@ var spellsObj = {
             "<br>",
             "If you have 15 or more ranks in Spellcraft, you not only recognize any spell being cast, but you also know the caster level of any spell being cast. Again, you must have line of sight to the caster for this effect to function.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -43090,7 +43091,7 @@ var spellsObj = {
             "<br>",
             "Note that find traps grants no ability to disable the traps that you may find.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2
         },
@@ -43267,7 +43268,7 @@ var spellsObj = {
             "<br>",
             "This spell grants you a +1 enhancement bonus to your natural armor for every five caster levels you possess (minimum +1, maximum +4). A creature without natural armor has an effective natural armor bonus of +0.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 1,
             "Demonic": 1
@@ -43826,7 +43827,7 @@ var spellsObj = {
         "Description": [
             "Your visual acuity improves dramatically. You gain a +5 competence bonus on Spot checks. If you have 5 or more ranks in Spot, you take only half the normal range increment penalty for ranged attacks ( 1 per range increment instead of  2).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Sky": 1,
@@ -43860,7 +43861,7 @@ var spellsObj = {
             "<br>",
             "A creature that interacts with the glamer gets a Will save to recognize it as an illusion.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Bard": 1,
@@ -44191,7 +44192,7 @@ var spellsObj = {
             "<br>",
             "Special: If you are of the dragonblood subtype (see page 4), you also gain a +5 competence bonus on any one kind of Knowledge check, chosen when you cast primal instinct, and you are treated as trained in that skill.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 2,
             "Wizard": 3,
@@ -44278,7 +44279,7 @@ var spellsObj = {
             "<br>",
             "The spell effect delivered by each charge functions as if you had personally cast the associated spell. Thus, the first charge heals 4d8 points of damage +1 point per caster level (maximum +20), and so on.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5
         },
@@ -44549,7 +44550,7 @@ var spellsObj = {
             "<br>",
             "If you are the under the effect of this spell, unicorn blood, and unicorn horn at the same time, you gain damage reduction 5/evil.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 7,
             "Druid": 7
@@ -44577,7 +44578,7 @@ var spellsObj = {
             "<br>",
             "Assay resistance is effective only against one specific creature per casting, and you must be able to see the creature when you cast the spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Wizard": 4
@@ -44605,7 +44606,7 @@ var spellsObj = {
             "<br>",
             "If a magical effect is used against you that would detect your lies or force you to speak the truth the user of the effect must succeed on a caster level check (1d20 + caster level) against a DC of 15 + your caster level to succeed. Failure means the effect does not detect your lies or force you to speak only the truth.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 3
         },
@@ -44726,7 +44727,7 @@ var spellsObj = {
             "<br>",
             "A silence spell or effect negates blindsense or blindsight granted by a listening lorecall spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 2,
             "Wizard": 2,
@@ -44792,7 +44793,7 @@ var spellsObj = {
             "<br>",
             "Material Component: Using a silvered dagger (22 gp) in the casting of this spell allows the knives to overcome damage reduction as if they were both magic and silver, but the knives deal 1 less point of damage.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2,
             "Wizard": 2
@@ -44888,7 +44889,7 @@ var spellsObj = {
             "<br>",
             "This spell is one of only a few spells (finding the center being another) that you can cast while maintaining concentration on another spell. Aiming at the target gives you a +10 circumstance bonus on Concentration checks you make to maintain concentration on the other spell, and its effect lasts as long as you concentrate on the other spell (to a maximum of 20 minutes).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 5,
             "Wizard": 5
@@ -45544,7 +45545,7 @@ var spellsObj = {
             "<br>",
             "Special: A blue dragon capable of casting 6th-level sorcerer spells can cast this spell as a swift action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4,
             "Druid": 4
@@ -45710,7 +45711,7 @@ var spellsObj = {
         "Description": [
             "You can walk normally on any city surface as if it were level ground. This includes perfectly vertical walls, glass windows, and even clothes-drying lines. Your movement speed remains unchanged, even when walking straight up a wall.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "City": 5
         },
@@ -45794,7 +45795,7 @@ var spellsObj = {
             "<br>",
             "If you choose not to spend a full-round action in this fashion after casting the spell, the spell has no effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 3
         },
@@ -46089,7 +46090,7 @@ var spellsObj = {
             "<br>",
             "You gain temporary, intuitive insight into the actions of your foes. Your next single attack roll (if it is made before the end of the next round) is considered a sneak attack, even if your foe is neither flat-footed nor flanked. This spell does not allow you to sneak attack creatures normally immune to such attacks, nor does it allow you to make use of other abilities such as certain feats that deal ability damage, or otherwise grant you extra benefits, when you make a sneak attack.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 3
         },
@@ -46258,7 +46259,7 @@ var spellsObj = {
             "<br>",
             "You take on the form and abilities of a mature adult red dragon (see below for your new statistics). You gain 150 temporary hit points, which disappear at the end of the spell s duration. You do not gain the normal spellcasting ability of your new form. See the description of the new polymorph subschool on page 95 for more details.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 9
         },
@@ -46345,7 +46346,7 @@ var spellsObj = {
             "<br>",
             "Focus: A clear crystal or mineral prism.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 0,
             "Wizard": 0,
@@ -46590,7 +46591,7 @@ var spellsObj = {
             "<br>",
             "You take the form of a Large young red dragon (see below). You gain 60 temporary hit points, which disappear at the end of the spell's duration. For details, see The Polymorph Subschool on page 60.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6
         },
@@ -46644,7 +46645,7 @@ var spellsObj = {
         "Saving Throw": " Fortitude negates",
         "Name": "Sandstorm"
     },
-    "Summon Monster Ix": {
+    "Summon Monster IX": {
         "School": "Conjuration",
         "Subschool": "Summoning",
         "Description": [
@@ -46683,7 +46684,7 @@ var spellsObj = {
         "Duration": null,
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Summon Monster Ix"
+        "Name": "Summon Monster IX"
     },
     "Subvert Planar Essence": {
         "School": "Transmutation",
@@ -47134,7 +47135,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A potion of bull's strength, which you drink (and whose effects are subsumed by the spell effects).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6
         },
@@ -47287,7 +47288,7 @@ var spellsObj = {
         "Description": [
             "As polymorph, except as follows: The assumed form can have no more Hit Dice than you have, to a maximum of 20 Hit Dice. Your Strength and Constitution in the new form are above the average for the race or species into which you transform; your Strength is the average for the creature +8, and your Constitution is the average for the creature +2.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -47317,7 +47318,7 @@ var spellsObj = {
             "<br>",
             "Special: A dragonblooded character, or a character with the dragon type, can provide cover for one additional adjacent ally for every three caster levels.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2
         },
@@ -47365,7 +47366,7 @@ var spellsObj = {
         "Description": [
             "You gain the ability to perceive weak points in your opponent s armor. Once per round, one of your melee or ranged attacks may disregard the target s armor, shield, and natural armor bonuses (including any enhancement bonuses) to Armor Class. Other AC bonuses, such as dodge bonuses, deflection bonuses, and luck bonuses, still apply.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 3,
             "Paladin": 3,
@@ -47391,7 +47392,7 @@ var spellsObj = {
         "Description": [
             "You are surrounded by a field of energy that negates incorporealness. The radius of the field is 5 feet per caster level. All incorporeal creatures in this field become corporeal. Creatures cannot turn ethereal while in this area, and ethereal creatures cannot become nonethereal while in this field.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 6,
             "Wizard": 7
@@ -47826,7 +47827,7 @@ var spellsObj = {
             "<br>",
             "Focus: The item in whose use you wish to be proficient.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Bard": 1
@@ -48012,7 +48013,7 @@ var spellsObj = {
         "Description": [
             "Flickering yellow chaotic energy surrounds you. This power grants you spell resistance 12 + caster level against spells with the lawful descriptor.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3
         },
@@ -48286,7 +48287,7 @@ var spellsObj = {
             "<br>",
             "Special: A good-aligned caster of the dragonblood subtype can choose to end this spell's duration by activating protection from evil (as the spell, but targeting itself) as a swift action. This effect lasts for the normal duration of protection from evil.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Wizard": 4
@@ -48630,7 +48631,7 @@ var spellsObj = {
             "<br>",
             "If heart of earth is active on you at the same time as heart of air, heart of fire, or heart of water, you gain light fortification. If all four of these spells are active on you at the same time, you become immune to extra damage from critical hits and sneak attacks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 4,
             "Wizard": 4,
@@ -48852,7 +48853,7 @@ var spellsObj = {
             "<br>",
             "You can, at your option, remain within a tree without transporting yourself, but you are forced out when the spell ends. If the tree in which you are concealed is chopped down or burned, you are slain if you do not exit before the process is complete.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 4,
             "Druid": 5
@@ -49216,7 +49217,7 @@ var spellsObj = {
             "<br>",
             "Special: Sorcerers cast this spell at +1 caster level.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -49479,7 +49480,7 @@ var spellsObj = {
             "<br>",
             "Special: If you are of the dragonblood subtype (see page 4), you can cast this spell as an immediate action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 4,
             "Wizard": 6,
@@ -49518,7 +49519,7 @@ var spellsObj = {
             "<br>",
             "Special: A good-aligned dragon capable of casting 5th-level sorcerer spells can cast this spell as a swift action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3
         },
@@ -49553,7 +49554,7 @@ var spellsObj = {
             "<br>",
             "Special: An evil-aligned caster of the dragonblood subtype can choose to end this spell's duration by activating protection from good (as the spell, but targeting itself) as a swift action. This effect lasts for the normal duration of protection from good.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Wizard": 4
@@ -50016,7 +50017,7 @@ var spellsObj = {
             "<br>",
             "If the druid's Listen check modifier were better than +2, she could retain her own Listen check modifier while gaining the eagle's Spot check modifier.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Druid": 2
@@ -50245,7 +50246,7 @@ var spellsObj = {
             "<br>",
             "You set a specific condition under which you automatically wake up. This condition might be anything from  If any Tiny or larger creature comes within 10 feet of me  to  When the moon is at its zenith . The condition must be something that you would normally be able to observe if you were awake. Thus, you can t set the spell to wake you when something happens elsewhere, or when an invisible foe sneaks into your campsite. You awaken fully alert and ready for action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 1,
             "Wizard": 1,
@@ -50274,7 +50275,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A chip of city stone or brick.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "City": 8
         },
@@ -50387,7 +50388,7 @@ var spellsObj = {
             "<br>",
             "If heart of water is active on you at the same time as heart of air, heart of earth, or heart of fire, you gain light fortification. If all four of these spells are active on you at the same time, you become immune to extra damage from critical hits and sneak attacks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 3,
             "Wizard": 3,
@@ -50459,7 +50460,7 @@ var spellsObj = {
             "<br>",
             "Since you spend about half your time on the Ethereal Plane, you can see and even attack ethereal creatures. You interact with ethereal creatures in roughly the same way you interact with material ones (their attacks have a 50% miss chance against you, and so on).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Celerity": 8,
             "Wizard": 5,
@@ -50671,7 +50672,7 @@ var spellsObj = {
             "<br>",
             "Wings sprout from your back, allowing you to fly at your normal land speed with average maneuverability. You can carry weight while flying according to your normal carrying capacity, and greater burdens affect your fly speed as they would your land speed.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 3,
             "Demonic": 3
@@ -50812,7 +50813,7 @@ var spellsObj = {
             "The next spell you cast can be cast as a purely mental action, provided that it is of 5th level or lower and that you can whisper. It requires no somatic or material components, unless the spell normally requires a focus or an expensive material component (any component worth more than 1 gp). If the spell does require a focus or an expensive component, you can still whispercast it as long as you have the focus or expensive component on your person the magic of whispercast causes the focus to be used or the expensive component to be consumed normally, without you having to handle or manipulate it.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2
         },
@@ -50867,7 +50868,7 @@ var spellsObj = {
             "Furthermore, a scratch from the thorns is sufficient to deliver a dose of poison to your attacker. Any creature grappling you is exposed to the poison each round at the start of your turn. The poison from the thorns deals 1d4 points of temporary Strength damage immediately and another 1d4 points of temporary Strength damage 1 minute later. Each instance of damage can be negated by a successful Fortitude save (DC 10 + 1/2 your caster level + your Wisdom modifier).<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Druid": 5
         },
@@ -51117,7 +51118,7 @@ var spellsObj = {
             "<br>",
             "Special: A lawful-aligned dragon capable of casting 4th-level sorcerer spells can cast this spell as a swift action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 1,
             "Wizard": 2
@@ -51173,7 +51174,7 @@ var spellsObj = {
             "<br>",
             "You are undetectable while time stop lasts. You cannot enter an area protected by an antimagic field while under the effect of time stop.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 9,
             "Trickery": 9
@@ -51200,7 +51201,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A pinch of dirt.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1,
             "Travel": 1,
@@ -51592,7 +51593,7 @@ var spellsObj = {
             "<br>",
             "After casting arrow storm, you can use a full-round action to make one ranged attack with a bow with which you are proficient against every foe within a distance equal to the weapon's range increment. You can attack amaximum number of individual targets equal to your character level. If you choose not to spend a full-round action in this fashion after casting the spell, the spell has no effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 4
         },
@@ -51618,7 +51619,7 @@ var spellsObj = {
             "<br>",
             "You can't have more than one moment of prescience active on you at the same time.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 8,
             "Luck": 8
@@ -51970,7 +51971,7 @@ var spellsObj = {
             "<br>",
             "Material Component:Handful of thick scales.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 3,
             "Seafolk": 3,
@@ -52070,7 +52071,7 @@ var spellsObj = {
             "<br>",
             "Arcane sight can be made permanent with a permanency spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -52148,7 +52149,7 @@ var spellsObj = {
             "<br>",
             "This spell functions like mirror image, except that an additional image is created in each round after the first, up to a maximum of eight concurrent images. If all images are destroyed, the spell ends. This spell also differs from mirror image in that you can cast this spell even when it s not your turn.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4,
             "Bard": 4,
@@ -52488,7 +52489,7 @@ var spellsObj = {
             "<br>",
             "The following spells harm you if cast upon the stone that you are occupying: Stone to flesh expels you and deals you 5d6 points of damage. Stone shape deals you 3d6 points of damage but does not expel you. Transmute rock to mud expels you and then slays you instantly unless you make a DC 18 Fortitude save, in which case you are merely expelled. Finally, passwall expels you without damage.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3,
             "Druid": 3
@@ -52744,7 +52745,7 @@ var spellsObj = {
             "Damage taken by either your spirit or your body is subtracted from your hit point total, and if you are reduced to 0 or fewer hit points, you die. Likewise, you die if your body moves more than 200 feet from your spirit form and you cannot follow (while under the effects of a spirit needle, for example), or if you are otherwise prevented from returning to your body when the spell ends.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 5
         },
@@ -52838,7 +52839,7 @@ var spellsObj = {
             "<br>",
             "If heart of fire is active on you at the same time as heart of air, heart of earth, or heart of water, you gain light fortification. If all four of these spells are active on you at the same time, you become immune to extra damage from critical hits and sneak attacks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 5,
             "Wizard": 5,
@@ -53062,7 +53063,7 @@ var spellsObj = {
             "</table><br><br>",
             "The breath weapon takes the form of a 15-foot cone-shaped burst. Using the breath weapon requires a standard action, and each time you breathe, you must wait 1d4 rounds before breathing again. Spell resistance does not apply against the breath weapon's effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 7
         },
@@ -53387,7 +53388,7 @@ var spellsObj = {
             "<br>",
             "You can use only one eye ray each round, and each of your ten eye rays can be used only once during the spell s duration. For example, once you use your disintegrate eye ray, you can t use that eye ray again during this casting of the spell. See the Polymorph Subschool sidebar on page 91 for more details.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 8
         },
@@ -53447,7 +53448,7 @@ var spellsObj = {
             "<br>",
             "This spell allows only turning, not rebuking or destroying, even if you normally rebuke rather than turn. You can use as many of your daily turn/rebuke attempts as you wish in this way for the duration of the spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 2,
             "Cleric": 2,
@@ -53578,7 +53579,7 @@ var spellsObj = {
             "<br>",
             "Focus: A pair of daggers.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Druid": 2
@@ -53638,7 +53639,7 @@ var spellsObj = {
             "<br>",
             "You gain the visual acuity of a devil. You can see in darkness and magical darkness out to 30 feet.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 2,
             "Wizard": 3,
@@ -53955,7 +53956,7 @@ var spellsObj = {
             "<br>",
             "Focus: A dragon s eye.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5,
             "Bard": 5
@@ -54413,7 +54414,7 @@ var spellsObj = {
             "The replacement spell must be one already scribed in your spellbook. The new spell is now prepared and ready to cast as normal, just as though you had prepared it when you last studied your spells.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6
         },
@@ -54601,7 +54602,7 @@ var spellsObj = {
             "<br>",
             "If you end the spell and become material while inside a material object (such as a solid wall), you are shunted off to the nearest open space and take 1d6 points of damage per 5 feet that you so travel.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 7,
             "Wizard": 7
@@ -54732,7 +54733,7 @@ var spellsObj = {
             "<br>",
             "Focus: A jade circlet worth no less than 1,500 gp, which you must place on your head when casting the spell. (The focus melds into your new form when you change shape.)<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 9,
             "Druid": 9,
@@ -54760,7 +54761,7 @@ var spellsObj = {
         "Description": [
             "For the duration of this spell, the caster's teleport or greater teleport spell-like ability is quickened (as if enhanced with the Quicken Spell feat). This spell has no effect on other spells or spell-like abilities.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 6,
             "Wizard": 6
@@ -55249,7 +55250,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A small amount of alcohol or distilled spirits, which you use to trace certain sigils on your body during casting. These sigils cannot be seen once the alcohol or spirits evaporate.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2
         },
@@ -55508,7 +55509,7 @@ var spellsObj = {
             "<br>",
             "Arcane Material Component: A pinch of soot and a few grains of salt.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1,
             "Wizard": 1,
@@ -55796,7 +55797,7 @@ var spellsObj = {
             "<br>",
             "It gives you no ability to affect undead with critical hits, nor does it confer any special ability to overcome the damage reduction or other defenses of undead creatures.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1,
             "Paladin": 1
@@ -55856,7 +55857,7 @@ var spellsObj = {
             "Your skin takes on a platinum sheen that protects you from the weapons of your enemies. You gain damage reduction of 10/magic for the spell s duration.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 3
         },
@@ -56269,7 +56270,7 @@ var spellsObj = {
             "<br>",
             "An opponent who makes a successful saving throw against this effect cannot be affected again by the same casting of war cry.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 4
         },
@@ -56288,7 +56289,7 @@ var spellsObj = {
         "Saving Throw": " See text",
         "Name": "War Cry"
     },
-    "Conjure Ice Beast Ix": {
+    "Conjure Ice Beast IX": {
         "School": "Conjuration",
         "Subschool": "Creation",
         "Description": [
@@ -56310,7 +56311,7 @@ var spellsObj = {
         "Duration": null,
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Conjure Ice Beast Ix"
+        "Name": "Conjure Ice Beast IX"
     },
     "Touch of Adamantine": {
         "School": "Transmutation",
@@ -56441,7 +56442,7 @@ var spellsObj = {
             "<br>",
             "While she can now access the spells and granted power of the Healing domain, Saera cannot tap the abilities and spells normally associated with the Strength domain.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2
         },
@@ -56796,7 +56797,7 @@ var spellsObj = {
             "Spells and effects that harm or ward evil outsiders affect you, and any effect that would normally banish an outsider to its home plane instead ends the spell and leaves you staggered for 1 round per caster level.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6
         },
@@ -56894,7 +56895,7 @@ var spellsObj = {
             "<br>",
             "XP Cost: 1,000 XP.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 8
         },
@@ -57036,7 +57037,7 @@ var spellsObj = {
         "Description": [
             "You gain all-around vision, allowing you to see in any direction. You gain a +4 bonus on Spot and Search checks, and you cannot be flanked for the duration of the spell. However, you cannot avert your eyes when confronted by a creature with a gaze attack, though you can still close your eyes in such a circumstance.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 2,
             "Druid": 2
@@ -57097,7 +57098,7 @@ var spellsObj = {
             "<br>",
             "Cold, blue eyes stare out of your now-canine face. You take the form of a winter wolf (MM 256). You gain 20 temporary hit points, which disappear at the end of the spell s duration. See the Polymorph Subschool sidebar on page 91 for more details.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4
         },
@@ -57169,7 +57170,7 @@ var spellsObj = {
             "<br>",
             "Special: A character who learns this spell gains a +1 competence bonus on Bluff checks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 8
         },
@@ -57324,7 +57325,7 @@ var spellsObj = {
         "Description": [
             "You gain a +5 armor bonus to AC, with an additional +1 to the bonus for every four caster levels you have (maximum +9 bonus at 16th level). This armor bonus applies only against incorporeal touch attacks. All other attacks ignore the armor bonus from ectoplasmic armor.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -57405,7 +57406,7 @@ var spellsObj = {
             "At the beginning of your action, creatures within 15 feet of you take 2d6 points of cold damage per round. A creature that takes damage from this effect must make a Fortitude save (DC 17 + your key ability modifier) or be slowed, as the slow spell, for the remaining duration of as the frost. Spell resistance applies to this effect.<br>",
             "Material Component: A chunk of ice or crystal.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 7,
             "Druid": 7
@@ -57682,7 +57683,7 @@ var spellsObj = {
             "These claws act as slashing melee weapons, inflicting 1d6 damage plus any magical or normal bonuses such as from Strength, with a threat range of 19 20. Attacks with your transformed hands do not provoke an attack of opportunity. The claws do not hinder your manual dexterity or spellcasting.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Druid": 3
@@ -57804,7 +57805,7 @@ var spellsObj = {
             "<br>",
             "Material Component: An ointment of peach syrup and cinnabar.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Repose": 8
         },
@@ -57965,7 +57966,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A small piece of phosphorus.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -58216,7 +58217,7 @@ var spellsObj = {
             "<br>",
             "Truename Component: When you cast this spell, you must correctly speak your own personal truename.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -58279,7 +58280,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A smidgen of your spit.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Spite": 8
         },
@@ -58435,7 +58436,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A potion of cat's grace, which you drink (and whose effects are subsumed by the spell effects).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -58816,7 +58817,7 @@ var spellsObj = {
             "<br>",
             "An attack that shatters the shield is dissipated without harming you. If you are within the area or effect of a harmful spell or effect that is not directly targeted on you, the shield of the archons grants you a +4 bonus on your saving throw against the effect.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Apostle": 7,
             "Cleric": 7
@@ -58971,7 +58972,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A diamond worth at least 1,000 gp.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 9
         },
@@ -59275,7 +59276,7 @@ var spellsObj = {
             "<br>",
             "Extracting the brain does nothing to constructs, elementals, oozes, plants, or undead, and is not instantly fatal to creatures with multiple heads.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 5
         },
@@ -59331,7 +59332,7 @@ var spellsObj = {
         "Description": [
             "This spell functions like invisibility (see page 245 of the Player's Handbook), except as noted above.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 2,
             "Bard": 2
@@ -59419,7 +59420,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A vial of holy or unholy water.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1,
             "Paladin": 1
@@ -59449,7 +59450,7 @@ var spellsObj = {
             "<br>",
             "You take the form of a Tiny pseudodragon (MM210). For details, see The Polymorph Subschool on page 60.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -59551,7 +59552,7 @@ var spellsObj = {
         "Description": [
             "This spell increases your base land speed by 30 feet. (This adjustment is treated as an enhancement bonus.) There is no effect on other modes of movement, such as burrow, climb, fly, or swim. As with any effect that increases your speed, this spell affects your jumping distance (see the Jump skill).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Bard": 1
@@ -60216,7 +60217,7 @@ var spellsObj = {
         "Description": [
             "If you fail a Survival check to track a creature while this spell functions, you can immediately attempt another roll against the same DC to reestablish the trail. If the reroll fails, you must search for the trail for 30 minutes (if outdoors) or 5 minutes (if indoors) before trying again.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Ranger": 1
         },
@@ -60478,7 +60479,7 @@ var spellsObj = {
             "<br>",
             "Special: If you are of the dragonblood subtype (see page 4), you can cast this spell as a swift action.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 7,
             "Wizard": 7
@@ -60930,7 +60931,7 @@ var spellsObj = {
             "<br>",
             "Creatures that would normally be shaken by your fear aura are frightened instead, and creatures that would normally be frightened are panicked.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 6
         },
@@ -61605,7 +61606,7 @@ var spellsObj = {
             "<br>",
             "Special: Sorcerers cast this spell at +1 caster level.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3
         },
@@ -62480,7 +62481,7 @@ var spellsObj = {
             "(You need not assume the largest size you are capable of; you can choose to grow only to a smaller size if you wish). All your equipment changes size with you, allowing you to use weapons or magic items effectively in your giant form. See Table 2'2: Increasing Weapon Damage by Size, page 28 of the Dungeon Master's Guide, to determine the damage dealt by any weapons carried when you cast giant size.<br>",
             "<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 7
         },
@@ -62510,7 +62511,7 @@ var spellsObj = {
             "<br>",
             "You can use each of the marut s at-will spell-like abilities (such as dimension door) once per casting of the spell, but you don t gain access to any of the marut s 1/day or 1/week spell-like abilities (such as chain lightning or earthquake). See the Polymorph Subschool sidebar on page 91 for more details.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 8
         },
@@ -63020,7 +63021,7 @@ var spellsObj = {
             "<br>",
             "While this spell is active, any creature striking you with a nonreach melee weapon takes 4d6 points of damage. As part of the casting of this spell, if you are a sorcerer you can sacrifice one additional sorcerer spell slot of up to 9th level; this increases the damage dealt by 2 points for every level of the sacrificed slot. For example, if you use a 7th-level spell slot to cast justice of the wyrm king and sacrifice a 5th-level spell slot to augment it, you deal 4d6+10 points of damage to your attackers.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 7
         },
@@ -63273,7 +63274,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A drop of your own blood.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5,
             "Spite": 5
@@ -63306,7 +63307,7 @@ var spellsObj = {
             "<br>",
             "If heart of air is active on you at the same time as heart of earth, heart of fire, or heart of water, you gain light fortification. If all four of these spells are active on you at the same time, you become immune to extra damage from critical hits and sneak attacks.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wu": 2,
             "Wizard": 2,
@@ -63472,7 +63473,7 @@ var spellsObj = {
         "Description": [
             "When you cast this spell, your body changes into a form that is more like your deity (in a very limited fashion, of course). You gain a +4 enhancement bonus to your Charisma score. You also gain acid, cold, and electricity resistance 10.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Exalted": 4,
             "Apostle": 4,
@@ -63872,7 +63873,7 @@ var spellsObj = {
             "<br>",
             "Material Component: A small piece of black cloth taken from a funeral shroud.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 4,
             "Wizard": 5
@@ -64502,7 +64503,7 @@ var spellsObj = {
             "<br>",
             "Special: Sorcerers cast this spell at +1 caster level.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4,
             "Bard": 4,
@@ -64624,7 +64625,7 @@ var spellsObj = {
             "<br>",
             "At the end of the spell, your spirit instantaneously returns to your body and you wake up. If your body is disturbed while your spirit is wandering, the spell ends immediately.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Dream": 6,
             "Oneiromancy": 7
@@ -64713,7 +64714,7 @@ var spellsObj = {
             "<br>",
             "Each bolt affects only one creature. Launching a bolt is a standard action that does not provoke an attack of opportunity, has a range of 100 feet, and requires a ranged touch attack (you gain a +3 attack bonus if the opponent is wearing metal armor, made out of metal, or carrying a lot of metal).<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 8,
             "Druid": 8
@@ -64917,7 +64918,7 @@ var spellsObj = {
             "<br>",
             "Focus: A small wooden replica of an archery target.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1
         },
@@ -64969,7 +64970,7 @@ var spellsObj = {
             "<br>",
             "Good: Only good-aligned characters can cast this spell.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 7
         },
@@ -65138,7 +65139,7 @@ var spellsObj = {
         "Description": [
             "When you cast this spell, your body changes into a form more like your deity s (in a very limited fashion, of course). You gain a +4 enhancement bonus to your Charisma score. You also gain resistance 10 to two or three energy types: acid, cold, and electricity if you are good; cold and fire if you are evil.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 4,
             "Cleric": 3,
@@ -65502,7 +65503,7 @@ var spellsObj = {
             "<br>",
             "An undead creature that makes a successful melee attack against you while this spell is active gains 5 temporary hit points that last for up to 1 hour.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 7
         },
@@ -65597,7 +65598,7 @@ var spellsObj = {
             "<br>",
             "You can have only one divine retribution spell in effect at any time.<br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5
         },
@@ -65713,7 +65714,7 @@ var spellsObj = {
         "Duration": null,
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Summon Nature's Ally Ix"
+        "Name": "Summon Nature's Ally IX"
     },
     "Speak with Dead": {
         "School": "Necromancy",
@@ -65867,7 +65868,7 @@ var spellsObj = {
             "You gain a +2 enhancement bonus to Strength, a +4 enhancement bonus to Dexterity, a +4 enhancement bonus to Constitution, and a +4 enhancement bonus to natural armor. You gain a bite attack that deals 1d6 points of damage (or 1d4 points if you are Small) + 1-1/2 times your Str modifier. You also gain the benefit of the Blind-Fight feat. If your base attack bonus is +6 or higher, you do not gain any additional attacks.<br><br>",
             "Material Component: A wolf's tooth.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 4,
             "Spellthief": 4,
@@ -66468,7 +66469,7 @@ var spellsObj = {
             "with no saving throw. A transmute mud to rock heals you of all your lost hit points. A stone to flesh spell cast on you automatically ends this spell.<br><br>",
             "Arcane Material Component: A small piece of stone that was once part of a stone golem, a greater earth elemental, or a castle's outer wall.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 6,
             "Crusader": 6,
@@ -66517,7 +66518,7 @@ var spellsObj = {
             "Once in a fire, you instantly know the locations of all suitable fires within long range (400ft + 40ft / level) and can transport yourself to one of them. Each transport counts as a full-round action. With each casting of the spell, you can transport yourself once per caster level. If a fire's location doesn't offer enough space for you (for example, a fire contained inside a furnace too small to hold you or a fire already occupied by a big cauldron), it is not a viable destination and you don't sense its location. If a fire rests on a surface that can't support you, it is still a viable destination and you suffer the appropriate consequences if you transport yourself to it. For example, if you transport yourself into a fire burning in a pit full of oil, you fall into the oil when you arrive there.<br><br>",
             "Fire stride provides no protection against fire, so it is advisable to obtain such protection before using the spell.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 4,
             "Spellthief": 4,
@@ -66588,7 +66589,7 @@ var spellsObj = {
             "When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a bearded devil (MM 52). While under the effect of the spell, your creature type changes to outsider (baatezu, evil, lawful), and your size changes to Medium. You have the space and reach of a bearded devil (5 feet/5 feet). You gain a +2 profane bonus to Strength and Constitution and darkvision out to 60 feet.<br><br>",
             "You grow a snaky beard. Whenever you take a full attack action, you can use the beard to make an additional attack each round at your highest attack bonus plus all appropriate modifiers. A successful attack deals 1d8 points of damage + your Str modifier. This attack overcomes damage reduction as if it were an evil weapon. Creatures hit by the beard attack must make a Fortitude saving throw (DC 10 + 1/2 character level + Con modifier) or be affected by the devil chills disease (DMG 292). You gain the ability to speak and understand Infernal.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Crusader": 4,
@@ -66826,7 +66827,7 @@ var spellsObj = {
             "When you cast this spell, a familiar and soothing song wells up in your mind.<br><br>",
             "This spell brings to your mind a song that helps you retain your concentration. The song does not distract you from any task at hand'on the contrary, by humming along to the tune, you can focus your mind with ease. As long as this spell is in effect, you can make a Perform check in place of a Concentration check.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Vigilante": 1,
             "Bard": 1
@@ -66864,7 +66865,7 @@ var spellsObj = {
             "The elemental body spell has the descriptor of the element you choose. So, if you choose a body of fire, elemental body is a fire spell.<br><br>",
             "Material Component: A bit of the element in question from a plane other than the one where the spell is being cast.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Beholder": 7,
             "Wizard": 7,
@@ -66972,7 +66973,7 @@ var spellsObj = {
             "You call upon the fortitude of the powers of good, and your flesh turns an ivory-gray hue as you draw power up through the earth itself.<br><br>",
             "The spell grants you a +8 enhancement bonus to Strength. The spell ends instantly if you lose contact with the ground. This means you cannot jump, tumble, charge, run, or move more than your speed in a round (because these acts cause both of your feet to leave the ground) without breaking the spell. A natural stone wall or ceiling counts as the ground for the purpose of this spell (so you could climb a cavern wall and not lose the spell).<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 2,
             "Pious": 2,
@@ -67073,7 +67074,7 @@ var spellsObj = {
             "You gain a +4 morale bonus on attack rolls and damage rolls made as part of a charge.<br><br>",
             "If you deal damage with a charge attack, your foe must succeed on a Will save or become panicked for 1 round (spell resistance applies to this effect).<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Celebrant": 3,
             "Vigilante": 2,
@@ -67144,7 +67145,7 @@ var spellsObj = {
             "You gain a +12 enhancement bonus to Strength, a +4 enhancement bonus to Dexterity, a +6 enhancement bonus to Constitution, and a +5 enhancement bonus to natural armor. Your hands become claws, granting you two claw attacks, and your mouth becomes that of a tiger, giving you a bite attack. You can attack with both claws at your full base attack bonus, but your bite attack takes a '2 penalty (as if you had the Multiattack feat). Each claw deals 1d8 points of damage (1d6 if you are Small) + your Str modifier, and your bite deals 2d6 points of damage (2d6 if you are Small) + 1/2 your Str modifier. You gain the benefits of the Blind-Fight and Power Attack feats, as well. If your base attack bonus is +6 or higher, you do not gain any additional attacks.<br><br>",
             "Material Component: A tiger's claw.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 5,
             "Chameleon": 6,
@@ -67345,7 +67346,7 @@ var spellsObj = {
             "' The new form assumed is healthier than normal and gains a +2 bonus to Constitution.<br><br>",
             "A druid can be affected by more than one enhance wild shape spell at a time, but a different wild shape enhancement must be chosen each time.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 4,
             "Metal": 4,
@@ -67378,7 +67379,7 @@ var spellsObj = {
             "With a whisper-quiet whoosh, a field of shadowy energy cloaks your body.<br><br>",
             "This spell provides a +1 resistance bonus on saving throws; this resistance bonus increases to +2 at caster level 6th and +3 at caster level 9th. In addition, the spell negates magic missile attacks directed at you.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Archivist": 1,
@@ -67464,7 +67465,7 @@ var spellsObj = {
             "When the spell's duration ends, the shadow mask fades over the course of 1d4 rounds (rather than immediately), giving you time to keep your face hidden by other means. A successful dispel magic cast against a shadow mask effectively ends the spell and causes the same slow fading.<br><br>",
             "Material Component: A mask of black cloth.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Prime": 3,
             "Suel": 2,
@@ -67698,7 +67699,7 @@ var spellsObj = {
             "When subject to this spell, you are immune to extra damage from critical hits, mind-affecting spells and abilities, poison, sleep, paralysis, stunning, and polymorphing.<br><br>",
             "Your ability scores, skills, and feats are unaffected (although your new form might make it difficult or impossible for you to use certain skills or feats).<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 5,
             "Metal": 5,
@@ -67962,7 +67963,7 @@ var spellsObj = {
             "As a construct, you have the following qualities: immunity to all mind-affecting spells and abilities, poison, sleep effects, paralysis, stunning, disease, death effects, necromancy effects, critical hits, nonlethal damage, ability drain, fatigue, exhaustion, energy drain, and to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). You also gain the warforged titan's two attack forms (axe and maul), along with the trample special ability (damage 1d8+13; Reflex DC 25 half). The warforged titan's axe deals 2d8 points of slashing damage and has a ''3 critical modifier; its maul (essentially a huge warhammer) deals 2d8 points of bludgeoning damage and also has a ''3 critical modifier. Your equipment melds into your new form and becomes nonfunctional.<br><br>",
             "Material Component: A miniature bronze hammer.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Beholder": 7,
             "Wizard": 7,
@@ -68488,7 +68489,7 @@ var spellsObj = {
             "Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any spell-like abilities of your own form, and you lose any extraordinary special abilities from your own form. You retain any supernatural abilities of your own form. You keep all extraordinary special attacks derived from class levels (such as a barbarian's rage or a rogue's sneak attack), but you lose any from your normal form that are not derived from class levels. You can speak and cast spells while in displacer beast form, but you must physically touch any necessary material components. Your natural armor bonus becomes +5, regardless of any natural armor bonus from your normal form. While in displacer beast form, you gain the displacer beast's displacement and resistance to ranged attacks abilities. Your equipment melds into your new form and becomes nonfunctional.<br><br>",
             "Material Component: A single claw from a displacer beast.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 4,
             "Spellthief": 4,
@@ -68601,7 +68602,7 @@ var spellsObj = {
             "Upon casting this spell, you become attuned to the specific creature that owns the spell's focus item. (A creature is considered to own an item if it was the last creature to carry the item on its person for 24 hours or more. You do not count when considering what creature was last to carry an item.) This attunement grants you a +10 bonus on Search and Survival checks made to track the item's owner or find evidence of the owner's passage. This spell does not give you insight into who or what the creature you are attuned to is or where that creature ultimately might be. Also, the spell does not provide a trail that is not already there nor provide you with the benefit of the Track feat.<br><br>",
             "Arcane Focus: An object owned by the creature or a piece of the creature to be tracked, such as a tuft of hair or a fingernail.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 2,
             "Consecrated": 1,
@@ -68800,7 +68801,7 @@ var spellsObj = {
             "At the corners of your vision you see a brightly glowing light. Wherever you look, that area fills with light as bright as a torch.<br><br>",
             "This spell causes your eyes to glow with an unearthly radiance. The glow from your eyes provides light as per the light spell. Each creature within a 20-foot radius of you is dazzled as long as they remain with range. Sightless creatures are unaffected.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Chameleon": 1,
             "Beholder": 1,
@@ -69341,7 +69342,7 @@ var spellsObj = {
             "Instinctively, you know the depth of the nearest pool of water, as well as other pools nearby of a similar depth. In your mind's eye you see the pools connected to one another magically, as if each were a doorway with a tunnel linking it to all the others.<br><br>",
             "This spell functions like tree stride (PH 296), but it is used for diving into pools of water rather than trees. Each pool must be at least 1 foot deep, and the exit pool of water must be similar in depth to the entry pool (within 1 foot). Unlike with tree stride, each jump has a maximum range of 500 feet. All other effects and limitations are the same.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 4,
             "Wild": 5,
@@ -69611,7 +69612,7 @@ var spellsObj = {
             "You can extend the claws up to 6 feet, which gives you a natural reach of 10 feet, or retract them as a free action.<br><br>",
             "When the spell is in effect, you cannot cast spells with components other than verbal ones, nor can you carry items with your hands. Any magic items worn on your hands are temporarily absorbed and cease functioning while the spell is active.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 2,
             "Spellthief": 2,
@@ -69998,7 +69999,7 @@ var spellsObj = {
             "By casting this spell, you imbue yourself with an ephemeral quality that induces others to trust what you say.<br><br>",
             "Simple illusions aid your attempts to be persuasive. You gain an insight bonus equal to one-half your caster level (maximum +10) on Bluff checks.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 1,
             "Spellthief": 1,
@@ -70081,7 +70082,7 @@ var spellsObj = {
             "For the duration of this spell, you gain a +4 enhancement bonus to Charisma and Dexterity, a deflection bonus to AC equal to your Charisma modifier, and a +8 bonus on Perform checks. You also gain a swim speed of 60 feet and the ability to breathe water. You can move and attack normally while underwater, even with slashing or bludgeoning weapons.<br><br>",
             "Material Component: A shard of mirror.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 5,
             "Metal": 5,
@@ -70254,7 +70255,7 @@ var spellsObj = {
             "For example, you could cast this spell, then cast detect thoughts, and this spell maintains the concentration on detect thoughts while you cast discern lies and maintain concentration on that spell yourself. You control all aspects of both spells, so you could change the orientation of the detect thoughts effect and select a different target for your discern lies spell in the same round.<br><br>",
             "If you take damage, you must still make a Concentration check to maintain the spell.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 3,
             "Archivist": 3,
@@ -70302,7 +70303,7 @@ var spellsObj = {
             "Your fingers exude a slightly viscous secretion and become more nimble. When touched together, your fingertips stick slightly.<br><br>",
             "This spell grants you a +10 bonus on Sleight of Hand checks.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Assassin": 1,
             "Vigilante": 1,
@@ -70412,7 +70413,7 @@ var spellsObj = {
             "Each creature within range of the gaze must attempt a saving throw against the gaze effect each round at the beginning of its turn. A creature can avert its eyes, which grants a 50% chance to avoid the gaze but in turn grants you concealment relative to it. A creature can close its eyes or turn away entirely; doing so prevents the gaze from affecting it but grants you total concealment from that creature.<br><br>",
             "In addition, you can actively attempt to use the gaze as a standard action each round. To do so, you choose a target within range, and that target must attempt a saving throw. A target that is averting or shutting its eyes gains the above benefits.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 9,
             "Metal": 9,
@@ -70446,7 +70447,7 @@ var spellsObj = {
             "Your physical appearance does not change. Your speed increases to 60 feet (if it is already 60 feet or faster, it does not change), and you gain a +8 bonus on Hide, Jump, Listen, Spot, and Survival checks.<br><br>",
             "You also gain the scent ability (MM 314).<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 4,
             "Metal": 4,
@@ -70578,7 +70579,7 @@ var spellsObj = {
             "You finish the spell's casting and shudder as slender, sharp-tipped spikes erupt from your body, limbs, and clothing.<br><br>",
             "You sprout daggerlike blades from all the surfaces of your body and clothing. The blades appear metallic but are not actually metal, and never harm you or interfere with your movement or actions. You are proficient with your blades, and they allow you to deal piercing damage equal to 1d6 + your caster level (maximum 1d6+5) with a successful grapple attack. You can also make a regular melee attack (or offhand attack) with the spikes, and they count as a light weapon in this case. If a creature initiates a grapple with you, it takes the same damage, and you gain a bonus on grapple checks to resist the grapple equal to the damage dealt. You get a +4 bonus on Escape Artist checks to escape from a net, rope, grappler, or spell that entangles.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2,
             "Crusader": 2,
@@ -70722,7 +70723,7 @@ var spellsObj = {
             "You create a silvery glow around your body that provides illumination to a radius of 60 feet. You gain a '20 circumstance penalty on Hide checks made while under the effect of this spell.<br><br>",
             "For the duration of the spell, you gain a +2 sacred bonus to Dexterity, and your base land speed increases by 10 feet. Your touch attacks and any melee weapons you wield become infused with this power as well. They are treated as good-aligned weapons for the purpose of overcoming damage reduction.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3,
             "Crusader": 3,
@@ -70838,7 +70839,7 @@ var spellsObj = {
             "You gain a +4 enhancement bonus to Strength, a +6 enhancement bonus to Constitution, and a +8 enhancement bonus to natural armor. Your face becomes that of a boar, and you gain a bite attack that deals 1d8 points of damage (or 1d6 points if you are Small) + 1-1/2 times your Str modifier. You also gain the benefit of the Blind-Fight feat. If your base attack bonus is +6 or higher, you do not gain any additional attacks.<br><br>",
             "Material Component: Four boar bristles.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 5,
             "Winter": 4,
@@ -71039,7 +71040,7 @@ var spellsObj = {
             "You invoke the greater powers and are infused with a great, golden glow, empowering you with holy glory.<br><br>",
             "You improve your ability to turn undead. For the purpose of turning or destroying undead, you are treated as a cleric of your paladin level.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 2,
             "Pious": 3,
@@ -71380,7 +71381,7 @@ var spellsObj = {
             "You divine the relative direction and condition of another creature. You must have firsthand knowledge of the creature for the spell to function.<br><br>",
             "If the creature is alive and on the same plane as you, the spell leaves you facing in its direction. You also get an impression of its physical and emotional condition (unharmed, wounded , unconscious, dying, and so on). If the creature you seek is on a different plane or dead, you feel nothing.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 3,
             "Wizard": 3,
@@ -71438,7 +71439,7 @@ var spellsObj = {
             "Your lungs instantly fill with air, and continue to refill with air for the duration of the spell. When the spell's duration expires, you can continue to hold your breath as if you had just gulped down a lungful of air.<br><br>",
             "You can cast this spell with an instant utterance, quickly enough to save yourself from drowning after being suddenly plunged into water.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 1,
             "Wild": 1,
@@ -71724,7 +71725,7 @@ var spellsObj = {
             "You become as surefooted as any mountain goat, and the power of your magic makes walking in treacherous terrain child's play.<br><br>",
             "You can move through difficult terrain (PH 163) at full speed for the duration of this spell, and you can even run, charge, and tumble through such terrain as though it were clear terrain. You also gain a +2 competence bonus on Climb checks.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 1,
             "Wizard": 2,
@@ -72168,7 +72169,7 @@ var spellsObj = {
             "Material Component: A concoction made from demon skin and rare herbs worth 250 gp.<br><br>",
             "XP Cost: 100 XP.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Beholder": 9,
             "Wizard": 9,
@@ -72316,7 +72317,7 @@ var spellsObj = {
             "Finishing the spell, your eyes glow with a pale blue radiance, and you understand how to overcome your foe's resistance to your magic.<br><br>",
             "This spell gives you a +10 bonus on caster level checks to overcome the spell resistance of a specific creature. Assay resistance is effective against only one specific creature per casting, and you must be able to see the creature when you cast the spell.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 4,
             "Archivist": 4,
@@ -72539,7 +72540,7 @@ var spellsObj = {
             "A silver glow sheathes your body as you complete the spell. As the glow fades, you feel a touch of the divine at the back of your mind. This divine touch spreads until you feel your concerns and anxieties fade away.<br><br>",
             "You gain a +4 sacred bonus on saving throws made against mind-affecting spells and effects.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 1,
             "Pious": 1,
@@ -72569,7 +72570,7 @@ var spellsObj = {
             "Your mount begins to move in a predictable, complementary manner to yourself. It positions itself to maximize  its effectiveness as a combat partner, and you feel that your actions instinctively do the same for it.<br><br>",
             "You temporarily strengthen the mental bond with your special mount when you cast this spell. When you are mounted on your special mount, the link with your mount sharpens your senses, giving you a +4 insight bonus on Spot and Listen checks and the scent ability (MM 314) for the duration of the spell. If your mount ever moves more than 10 feet from you, the spell ends.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 1,
             "Pious": 1,
@@ -72636,7 +72637,7 @@ var spellsObj = {
             "You speak a few words and motion toward your feet, which begin to glow with a green hue.<br><br>",
             "Your steps are sure and true, even on the narrowest ledges. You gain a +10 competence bonus on Balance, Climb, Jump, and Tumble checks. In addition, you do not lose your Dexterity bonus to AC when balancing or climbing.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Scaled": 1,
             "Ranger": 1,
@@ -72714,7 +72715,7 @@ var spellsObj = {
             "You gain a +16 enhancement bonus to Strength, a +2 enhancement bonus to Dexterity, a +8 enhancement bonus to Constitution, and a +7 enhancement bonus to natural armor. Your hands become claws, granting you two claw attacks, and your mouth becomes that of a bear, giving you a bite attack. You can attack with both claws at your full attack bonus, but your bite attack takes a '2 penalty (as if you had the Multiattack feat). Each claw deals 1d8 points of damage (1d6 if you are Small) + your Str modifier, and your bite deals 2d8 points of damage (2d6 if you are Small) + 1/2 your Str modifier. You gain the benefits of the Blind-Fight and Power Attack feats, as well. If your base attack bonus is +6 or higher, you do not gain any additional attacks.<br><br>",
             "Material Component: A tuft of bear fur.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 6,
             "Beholder": 7,
@@ -73361,7 +73362,7 @@ var spellsObj = {
             "You can't hold a weapon with your transformed hand, but your other hand can be used to wield weapons or cast spells with somatic components. Attacking with the transformed hand and a weapon incurs the standard twoweapon fighting penalties (PH 160).<br><br>",
             "You can be under the effect of only one snakebite spell at any given time.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 4,
             "Wild": 3,
@@ -73511,7 +73512,7 @@ var spellsObj = {
             "You complete the casting, and deep within your mind, you feel one of your prepared spells subdividing into three parts, each as powerful as its original.<br><br>",
             "You alter one of your prepared spells so that you can cast it three times before it is expended. The prepared spell must be of 3rd level or lower, and once the triadspell is cast, you can cast the altered spell two additional times (a total of three times) before it is expended. The altered spell functions normally and requires components or XP for each use as if you were casting three separate spells. If you later choose to prepare a different spell in that spell slot, any extra castings provided by the triadspell are lost. You cannot cast triadspell more than once upon a single prepared spell.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5,
             "Crusader": 5,
@@ -73646,7 +73647,7 @@ var spellsObj = {
             "You cast the spell and are bathed in a golden-green light from above. As it fades, you feel in touch with your natural surroundings.<br><br>",
             "You forge a strong link with nature that gives you greater insight into your environment. You gain a +2 competence bonus on Handle Animal, Hide, Move Silently, Search, Survival, and wild empathy checks.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 2,
             "Wild": 2,
@@ -74087,7 +74088,7 @@ var spellsObj = {
             "Water: Swim 90 feet, drench (MM 101).<br><br>",
             "Your equipment melds into your new form and becomes nonfunctional.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 3,
             "Spellthief": 3,
@@ -74203,7 +74204,7 @@ var spellsObj = {
             "Two short, otyugh-like tentacles sprout from under your arms to hang limply at your sides. When you think of grappling, the tentacles twitch to life and wave about as if seeking a foe.<br><br>",
             "You grow two tentacles that grant you a +4 circumstance bonus on grapple checks. These tentacles cannot attack, hold objects, manipulate items, or perform any action other than grappling. If your caster level is at least 9th, you grow four tentacles instead, and the circumstance bonus increases to +8.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 2,
             "Spellthief": 2,
@@ -74278,7 +74279,7 @@ var spellsObj = {
             "A marilith spellcaster could do the same as the sorcerer in the previous example, except that she could hold the charge on up to six touch spells. She could also use any of her spell-like or supernatural abilities, since those do not interfere with holding a charge.<br><br>",
             "If the spell flower effect ends, the most recent touch spell cast remains as a held charge and all other held spells dissipate.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 1,
             "Archivist": 1,
@@ -74358,7 +74359,7 @@ var spellsObj = {
             "You eyes glow green and you can now see the trails laid down almost a month ago, as clearly as if your quarry had just passed through.<br><br>",
             "You perceive tracks as if they had just been made. You must notice the prints normally with a successful Search or Survival check, but this eliminates any penalties to your tracking due to the passage of time or any rainfall since the making of the trail. This spell has no effect on tracks more than thirty days old.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Scaled": 1,
             "Ranger": 1,
@@ -74748,7 +74749,7 @@ var spellsObj = {
             "The ground before you appears overlaid with a chessboard pattern, with certain squares of the chessboard glowing softly red. Time stops for you as you move without walking to the indicated location.<br><br>",
             "You can teleport with a limited distance and a circumspect form of movement. You can instantly move up to 5 feet per two caster levels with this spell, but you must end this movement in a square that leaves you flanking an enemy.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 3,
             "Paladin": 2,
@@ -74918,7 +74919,7 @@ var spellsObj = {
             "A red nimbus surrounds you as you move smoothly across the crowded battlefield.<br><br>",
             "You gain the benefit of the Mobility feat (PH 98), even if you not meet the prerequisites. You do not have to be charging to gain this benefit.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Blackguard": 1,
             "Paladin": 1,
@@ -75169,7 +75170,7 @@ var spellsObj = {
             "Anyspell allows you to read and prepare any arcane spell of up to 2nd level. You must have an arcane magical writing (a scroll or spellbook) on hand to cast anyspell. During the spell's 15-minute casting time, you can scan the spells available and choose one to read and prepare. Once you choose and prepare an arcane spell, you retain it in your mind. The prepared spell occupies your 3rd-level domain spell slot. If you read the spell from a spellbook, the book is unharmed, but reading a spell from a scroll erases the spell from the scroll.<br><br>",
             "When you cast the arcane spell, it works just as though cast by a wizard of your cleric level except that your Wisdom score sets the save DC (if applicable). You must have a Wisdom of at least 10 + the arcane spell's level to prepare and cast it. Your holy symbol substitutes for any noncostly material component. If the spell has a costly material component (one to which a gold piece value is assigned), you must provide it. If the spell has another focus, you must provide the focus. If the spell has an XP component, you must pay the experience point cost.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Initiate": 3,
             "Spell": 3
@@ -75369,7 +75370,7 @@ var spellsObj = {
             "A charge of holy energy courses through you, causing a barely visible golden aura to surround you. You feel a closeness to your deity as well as a noticeable increase in physical girth and power.<br><br>",
             "When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a protector (Miniatures Handbook 66). While under the effect of the spell, your creature type changes to outsider (good), and your size changes to Medium. You have the space and reach of a protector (5 feet/5 feet). You gain a +2 sacred bonus to Strength and Constitution. You gain a fly speed of 60 feet (good). You gain darkvision out to 60 feet. You gain a +2 sacred bonus on saving throws. You gain the ability to speak and understand Celestial.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 4,
             "Crusader": 4,
@@ -75829,7 +75830,7 @@ var spellsObj = {
             "Upon finishing the spell, your skin and clothing change color, warping tint and hue to match your surroundings.<br><br>",
             "Throughout the duration of the spell, your coloration changes instantly to match the background of any new environment you enter, with no effort on your part. This effect grants you a +10 circumstance bonus on Hide checks.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 1,
             "Wild": 1,
@@ -75872,7 +75873,7 @@ var spellsObj = {
             "In each round when the gutsnake is constricting a target, you cannot move more than 5 feet away from that target, unless the gutsnake makes a successful grapple check to carry the opponent with you when you move (see PH 155 for grappling rules). This is the only way in which the tentacle restricts movement. While the snake is present, you can use its Balance and Climb skill modifiers instead of your own, and you gain a climb speed of 20 feet.<br><br>",
             "Focus: A fang from any reptile.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 5,
             "Chameleon": 5,
@@ -75910,7 +75911,7 @@ var spellsObj = {
             "Any creature striking you with its body or a handheld weapon takes 1d6 points of sonic damage +1 point per caster level. If a creature has spell resistance, it applies to this damage. Weapons with reach, such as longspears, do not endanger their users in this way.<br><br>",
             "You cannot use this spell to deal damage to another target (for instance, with an unarmed attack or by forcing the whispers against a target). Only if another creature touches you does the effect deal damage.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Vigilante": 3,
             "Bard": 3
@@ -75938,7 +75939,7 @@ var spellsObj = {
             "You complete the casting, and your hands tingle. Ridged, hornlike ripples appear over your knuckles, nails, and the backs of your hands.<br><br>",
             "You gain a +2 enhancement bonus to Strength, and your unarmed attacks deal lethal instead of nonlethal damage. You are considered armed. The spell has no other effect; you can cast spells and manipulate objects normally.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 1,
             "Wild": 1,
@@ -76005,7 +76006,7 @@ var spellsObj = {
             "You evoke the greater powers of good, and your beard stiffens, turning metallic and reaching halfway down your chest, giving you greater protection.<br><br>",
             "Your beard grows and turns to pure and magically hardened silver, providing you with a +2 sacred bonus to AC. If you do not have a beard, you grow one for the duration of this spell (even if you are a creature that cannot normally grow a beard, such as an elf or a female human). You get a +2 circumstance bonus on Diplomacy checks against dwarves.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 1,
             "Pious": 1,
@@ -76226,7 +76227,7 @@ var spellsObj = {
             "This potent spell infuses you with powerful fey magic, granting you many of the traits and abilities of a nixie (MM 235). Upon casting this spell, you gain a swim speed of 30 feet. You can breathe underwater, and you gain low-light vision and damage reduction 5/cold iron. You also gain a +6 enhancement bonus to Dexterity, a +2 enhancement bonus to Wisdom, and a +8 enhancement bonus to Charisma.<br><br>",
             "Focus: A lock of nixie's hair, freely given to you by a nixie.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 6,
             "Sublime": 6
@@ -76255,7 +76256,7 @@ var spellsObj = {
             "Your fingertips glow blue, and you add a few details to enhance your disguise.<br><br>",
             "You use magic to make minor, cosmetic changes in your appearance. The spell does not change the actual structure of either your features or body. It can add color to hair, paint wrinkles upon your face, give you a scar, or darken your teeth. This spell gives you a +2 competence bonus on the next Disguise check you make during its duration.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 0
         },
@@ -76853,7 +76854,7 @@ var spellsObj = {
             "Your hand sprouts poisonous quills that you can use in melee or as a ranged attack.<br><br>",
             "The quills deal 1d8 points of damage. They can be thrown (range increment 10 feet). The quills are poisonous (injury DC equal DC of quillfire, 1d6 Str/1d6 Str).<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 3,
             "Metal": 3,
@@ -77020,7 +77021,7 @@ var spellsObj = {
             "' Gain temporary hit points equal to 4d8 + your Cha modifier. These hit points vanish at the end of the spell's duration.<br><br>",
             "You can cast this spell multiple times. Each time you do, choose a different benefit.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 4,
             "Spellthief": 4,
@@ -77765,7 +77766,7 @@ var spellsObj = {
             "You utter an ancient word tied to the fundamental principles of magic and immediately begin casting another spell.<br><br>",
             "This spell enhances the next spell you cast, making it more difficult for targets to resist. The next spell you cast this round is cast at +2 caster level, and its save DC increases by 1.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 4,
             "Spellthief": 4,
@@ -77883,7 +77884,7 @@ var spellsObj = {
             "All warmth leaves your hand as at first a sheen of white frost covers it, then larger crystals of clear ice form around it. In seconds a large bristling ball of rock-hard ice spikes surrounds your fist, a cold mist enshrouding your forearm.<br><br>",
             "You can attack with your fist in all respects as if you were wearing a +1 spiked gauntlet. The +1 spiked gauntlet deals normal damage for your size and 1d4 points of cold damage. Damage reduction applies to the ice gauntlet's normal damage, but it does not affect the cold damage. If you fail a saving throw against a fire effect, the ice gauntlet melts and the spell ends.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 1,
             "Crusader": 1,
@@ -77923,7 +77924,7 @@ var spellsObj = {
             "When you cast this spell, your hands become natural weapons that deal 1d8 points of damage each or your normal unarmed damage, whichever is greater. You are considered armed while this spell is in effect. If you are Small, your claws deal 1d6 points of damage, and if you are Large, they deal 2d6 points of damage. You add your Strength modifier to your claw damage rolls.<br><br>",
             "Your claws work just like the natural weapons of many monsters. You can make an attack with one claw or a full attack with two claws at your normal attack bonus, replacing your normal attack routine. You take no penalties for two-weapon fighting, and neither attack is a secondary attack. If your base attack bonus is +6 or higher, you do not gain any additional attacks'you simply have two claw attacks at your normal attack bonus.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 1,
             "Wild": 1,
@@ -78205,7 +78206,7 @@ var spellsObj = {
             "You can automatically pinpoint the location of any object or creature within 30 feet that is in contact with the ground.<br><br>",
             "Arcane Focus: A fleck of skin from a creature that has tremorsense.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 3,
             "Consecrated": 2,
@@ -78248,7 +78249,7 @@ var spellsObj = {
             "Once this spell has prevented a total of 10 points of damage per caster level (maximum 100 points), it is discharged.<br><br>",
             "Focus: A piece of shell from a tortoise and a ball of tree sap.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 3,
             "Spellthief": 3,
@@ -78286,7 +78287,7 @@ var spellsObj = {
             "You evoke the power of the forests, giving yourself the ability to speak for them. You loom over others like a mighty tree dwarfs lesser plants.<br><br>",
             "You draw on the oak's strength to improve your ability to intimidate your enemies. You gain a +10 competence bonus on Intimidate checks and a +2 enhancement bonus to Strength.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Scaled": 1,
             "Ranger": 1,
@@ -78316,7 +78317,7 @@ var spellsObj = {
             "You intone this simple spell and your control over your voice improves, your unruly hair straightens, and your flesh radiates a healthy glow. You're ready for showtime.<br><br>",
             "You acquire an even greater charisma when you perform. Anyone who hears or views your performance becomes favorably inclined toward you. This spell grants you a +1 competence bonus on your next Charisma-based check involving any one person who saw the performance. This effect lasts for the duration of your performance and up to 1 hour immediately following. You must begin the performance within 1 hour of casting the spell for it to have any effect.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Bard": 0
         },
@@ -78343,7 +78344,7 @@ var spellsObj = {
             "A colorless glow surrounds you and your mount for an instant. When the glow fades, you feel more attentive to the movements of your mount even while an unseen force holds you fast to it.<br><br>",
             "This spell 'glues' you to your mount. It becomes impossible for you to fall or be thrown off your mount. Prying you from the saddle requires a DC 20 Strength check, and you gain a +10 bonus on Ride checks related to staying in the saddle. The spell must be cast after you are seated on your mount. If you are not seated on your mount when the spell is cast, the spell fails. If the spell is cast while you are riding bareback, you are 'stuck' to the mount's back. Otherwise, you are merely stuck to the saddle, but the saddle is attached to the mount normally. If you are knocked unconscious while this spell is in effect, you automatically remain in the saddle. The spell can be dismissed as an immediate action, and it does not impede the rider from making a soft fall if the mount is dropped in battle.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 1,
             "Pious": 1,
@@ -78492,7 +78493,7 @@ var spellsObj = {
             "Should the spell duration expire while you are still aloft, the magic fails slowly. You drop 60 feet per round for 1d6 rounds. If you reach the ground in that amount of time, you land safely. If not, you fall the rest of the distance, taking falling damage normally. Since dispelling a spell effectively ends it, you also fall in this way if the master air spell is dispelled.<br><br>",
             "Focus: A wing feather from any bird or the wing bone of any bat.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 2,
             "Metal": 2,
@@ -79010,7 +79011,7 @@ var spellsObj = {
             "Updraft conjures forth rushing air that propels you upward. You gain 10 feet per level of altitude, and then gently float back down to the ground. At any point during your descent, you can move up to 5 feet laterally.<br><br>",
             "Material Component: A miniature propeller or windmill.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wild": 1,
             "Cleric": 1,
@@ -79061,7 +79062,7 @@ var spellsObj = {
             "You can use a standard action to touch an existing magical fire (such as a flaming sphere or a wall of fire) and attempt to dispel it as if using a dispel magic spell against it (use the caster level of aura against flame for the caster level check). If you succeed, you take no damage from the touch and the magical fire and aura both vanish. If you fail, you take damage from the magical fire source normally (reduced by your aura against flame), and both spells remain.<br><br>",
             "With a readied action, you can use the aura as a dispel magic effect to counterspell a magical fire attack against you. If successful, the spell is counterspelled and the aura disappears. If you fail the dispel check, or if the attack is not a fire attack, the aura remains.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wild": 1,
             "Cleric": 2,
@@ -79327,7 +79328,7 @@ var spellsObj = {
             "Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities. You keep all extraordinary special attacks derived from class levels (such as a barbarian's rage or a rogue's sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in bulette form. However, if you have the Natural Spell feat, you can cast spells normally. Your natural armor bonus becomes +12, regardless of any natural armor bonus from your normal form. You can make two claw attacks, which are natural weapons that deal 2d8+8 points of damage. While in bulette form, you gain the bulette's leap extraordinary attack form, allowing you to make four claw attacks instead of two. Your equipment melds into your new form and becomes nonfunctional.<br><br>",
             "Material Component: A small piece of a bulette's armored shell.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 4,
             "Wild": 6,
@@ -79365,7 +79366,7 @@ var spellsObj = {
             "A vibrant green glow surrounds you, and you feel your body begin to change shape. You grow several inches in height and become aware of a bending and lengthening of your spine. Glancing back, you see a second pair of hoofed legs and a swishing tail.<br><br>",
             "When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a centaur (MM 32). While under the effect of the spell, your creature type changes to monstrous humanoid, and your size changes to Large. You have the space and reach of a centaur (10 feet/5 feet). You gain the Strength, Dexterity, and Constitution of an average centaur (Str 18, Dex 14, Con 15), but you retain your own mental ability scores. Your base land speed becomes 50 feet. You gain darkvision out to 60 feet. You can still use any extraordinary, spell-like, and supernatural abilities possessed by your normal form. You gain all the advantages of a quadruped form (greater carrying capacity, +4 bonus to resist trip attacks, and so on); this includes the ability to fight effectively while carrying a rider. You can still use your equipment and cast spells normally.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 4,
             "Wild": 4,
@@ -79403,7 +79404,7 @@ var spellsObj = {
             "You can detect copper, silver, gold, platinum, and gems within 30 feet, as well as differentiate between the five kinds of valuables.<br><br>",
             "When you detect one of these types of valuables, the exact location of the source is not revealed'only its presence and direction. Whenever you come within 5 feet of the treasure, you can pinpoint its exact location. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 4,
             "Spellthief": 4,
@@ -79450,7 +79451,7 @@ var spellsObj = {
             "You gain an intuitive insight into the value of objects you come into contact with. You gain a +10 insight bonus on Appraise checks to determine the value of items you touch while this spell is in effect. Using the Appraise skill in this fashion requires 2 minutes instead of the normal 1 minute.<br><br>",
             "Even if you fail an Appraise check while this spell is in effect, you never mistakenly estimate the worth of an item by more than 50%.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 1,
             "Spellthief": 1,
@@ -79630,7 +79631,7 @@ var spellsObj = {
             "You gain a +6 enhancement bonus to Dexterity, a +2 enhancement bonus to Constitution, and a +3 enhancement bonus to natural armor. Your face lengthens into a rat-like snout, and you gain a bite attack that deals 1d4 points of damage (or 1d3 points if you are Small) + 1-1/2 times your Str modifier. You also gain the benefit of the Weapon Finesse feat. If your base attack bonus is +6 or higher, you do not gain any additional attacks.<br><br>",
             "Material Component: A rat's tail.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 3,
             "Spellthief": 3,
@@ -79784,7 +79785,7 @@ var spellsObj = {
             "For the duration of the spell, you are protected against ranged touch attacks, including ray spells and ray attacks made by creatures. Any ray attack directed at you is automatically reflected harmlessly away.<br><br>",
             "Focus: A glass prism.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Suel": 4,
             "Spellthief": 4,
@@ -80198,7 +80199,7 @@ var spellsObj = {
             "Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities. You keep all extraordinary special attacks derived from class levels (such as a barbarian's rage or a rogue's sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in wolf form. However, if you have the Natural Spell feat, you can cast spells normally. Your natural armor bonus becomes +2, regardless of any natural armor bonus from your normal form. While in wolf form, you gain the wolf's trip extraordinary attack form, allowing you to make a free trip attempt against any opponent that you hit with your bite attack. Your equipment melds into your new form and becomes nonfunctional.<br><br>",
             "Arcane Material Component: A whisker from a wolf.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Consecrated": 1,
             "Wild": 1,
@@ -81048,7 +81049,7 @@ var spellsObj = {
             "The spells granted by undermaster are earth lock, earthquake, excavate, flesh to stone, meld into stone, move earth, reverse gravity, soften earth and stone, statue, stone shape, stone tell, stone to flesh, transmute mud to rock, transmute rock to mud, tunnel swallow, wall of stone, and xorn movement.<br><br>",
             "Material Component: A deep blue spinel worth 500 gp.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 9,
             "Beholder": 9,
@@ -81230,7 +81231,7 @@ var spellsObj = {
             "A reflective disguise spell causes any intelligent creature viewing you to perceive you as the same species and gender as itself, provided that its size category is no more than one step different from your own. The spell changes perceptions of clothing, race, and gender. Reflective disguise does not give you any knowledge of the abilities or mannerisms of the reflected form, nor does it alter the perceived tactile (touch), audible (sound), or olfactory (smell) properties of you or your equipment.<br><br>",
             "A creature that interacts with the glamer, beyond simply viewing it, gets a Will save to recognize it as an illusion. For example, a creature that touched you and realized that the tactile sensation did not match the visual one would be entitled to such a save. A creature with the scent ability automatically gets a Will save if you are within its scent range.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Prime": 2,
             "Suel": 2,
@@ -81415,7 +81416,7 @@ var spellsObj = {
             "You also acquire the poisonous bite and web-spinning ability of whichever spider form you choose.<br><br>",
             "You retain your Intelligence, Wisdom, and Charisma scores, level and class, hit points (despite any change in Constitution), alignment, base attack bonus, and base saves. (New Strength, Dexterity, and Constitution scores might affect final attack and save bonuses.) You can cast spells and use magic items if you choose drider form, but no other spider form is capable of spellcasting or manipulating devices. If you choose drider form, your equipment remains and continues to function as long as it fits a drider's body shape. Retained items include anything worn on the upper body (head, neck, shoulders, hands, arms, and waist). Otherwise your equipment is subsumed into the new form and ceases to function for the duration of the spell.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Drow": 5
         },
@@ -81841,7 +81842,7 @@ var spellsObj = {
             "If you attack an undead creature while this spell is in effect, the spell immediately ends.<br><br>",
             "Material Component: Dust or bone fragments from any destroyed undead creature.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 2,
             "Crusader": 2,
@@ -83307,7 +83308,7 @@ var spellsObj = {
             "This spell creates a number of tentacles that surround you but do not interfere with your movement or spellcasting. They provide concealment and completely hide your features. You gain a +4 competence bonus on grapple checks, Climb checks, and Escape Artist checks.<br><br>",
             "When you are attacked, the tentacles strike back at your attacker. They have an attack bonus equal to your base attack bonus + your Wis modifier, and a successful attack deals 1d12 points of damage.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 5,
             "Crusader": 5,
@@ -83586,7 +83587,7 @@ var spellsObj = {
             "You wriggle your tentacles in a complicated choreography of movement, and your tentacles lengthen.<br><br>",
             "This spell lengthens your tentacles, increasing the reach of your tentacle attacks by 5 feet. The tentacles attack as normal. If you do not already have tentacles, the spell has no effect on you.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Wizard": 2,
             "Archivist": 2,
@@ -84330,7 +84331,7 @@ var spellsObj = {
             "Material Component: Paste made from ground bones.<br><br>",
             "Focus: An onyx worth 50 gp.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Chameleon": 2,
             "Beholder": 2,
@@ -84370,7 +84371,7 @@ var spellsObj = {
             "This spell functions only on the Material Plane.<br><br>",
             "Focus: The fossil of any animal.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Winter": 7,
             "Metal": 7,
@@ -84572,7 +84573,7 @@ var spellsObj = {
             "Material Component: A handful of fire ants (alive or dead).<br><br>",
             "Focus: A glass sculpture of a humanoid (worth 50 gp).<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Chameleon": 5,
             "Beholder": 5,
@@ -84649,7 +84650,7 @@ var spellsObj = {
             "Your eyes glow red, but you see the world as normal except when you look at your target. A small glowing dot reveals the creature's weakest point.<br><br>",
             "This transmutation makes a bow strike true. Your first hit with a bow (not including crossbows) in the next round is automatically a critical hit. If you don't hit in the round following the casting of this spell, the effect is wasted.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Scaled": 1,
             "Ranger": 1,
@@ -84785,7 +84786,7 @@ var spellsObj = {
             "You focus on the darkness within your soul, willing it to grow and grant you the power to control a greater number of undead minions.<br><br>",
             "This spell increases the number of Hit Dice of undead that you can control by an amount equal to your caster level. When the duration expires, you lose control of the extra undead as if you had voluntarily relinquished control of them.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Cleric": 8,
             "Crusader": 8,
@@ -84823,7 +84824,7 @@ var spellsObj = {
             "A violent fury consumes you. You seek nothing more than to charge at your enemies and bash in their heads.<br><br>",
             "This spell allows you to propel yourself in a single deadly charge. The first charge attack you make before the end of the round deals double damage on a successful hit.<br><br>"
         ],
-        "Target": " You",
+        "Target": "You.",
         "Level": {
             "Paladin": 1,
             "Consecrated": 1,
@@ -85800,9 +85801,11 @@ var spellReferenceLUT = {
     "Detect Chaos": "Detect Evil",
     "Summon Monster VII": "Summon Monster I",
     "Orb of Electricity": "Orb of Acid",
+    "Electric Orb, Lesser": "Orb of Acid, Lesser",
     "Undeath to Death": "Circle of Death",
     "Karmic Retribution": "Karmic Aura",
     "Orb of Fire": "Orb of Acid",
+    "Orb of Fire, Lesser": "Orb of Acid, Lesser",
     "Energy Drain": "Enervation",
     "Charm Animal": "Charm Person",
     "Luminous Assassin, Greater": "Luminous Assassin",
@@ -85856,6 +85859,7 @@ var spellReferenceLUT = {
     "Seed of Undeath, Greater": "Seed of Undeath",
     "Incendiary Slime": "Grease",
     "Orb of Cold": "Orb of Acid",
+    "Orb of Cold, Lesser": "Orb of Acid, Lesser",
     "Align Weapon, Legion's": "Align Weapon",
     "Resurgence, Mass": "Resurgence",
     "Fire Shield, Legion's": "Fire Shield",
@@ -85892,6 +85896,7 @@ var spellReferenceLUT = {
     "Summon Nature's Ally VI": "Summon Nature's Ally I",
     "Resurrection": "Raise Dead",
     "Orb of Sound": "Orb of Acid",
+    "Orb of Sound, Lesser": "Orb of Acid, Lesser",
     "Solid Fog": "Fog Cloud",
     "Curse of Petty Failing, Legion's": "Curse of Petty Failing",
     "Glyph of Warding, Greater": "Glyph of Warding",
@@ -85921,7 +85926,7 @@ var spellReferenceLUT = {
     "Shout, Greater": "Shout",
     "Cacophonous Alarm": "Alarm",
     "Magic Circle Against Chaos": "Magic Circle Against Evil",
-    "Summon Monster Ix": "Summon Monster I",
+    "Summon Monster IX": "Summon Monster I",
     "Summon Undead IV": "Summon Undead I",
     "Summon Monster IV": "Summon Monster I",
     "Vision": "Legend Lore",
@@ -86056,4 +86061,6 @@ var spellReferenceLUT = {
     "Spirit Binding, Lesser": "Planar Binding, Lesser",
     "Spirit Binding": "Planar Binding, Lesser",
     "Spirit Binding, Greater": "Planar Binding, Lesser",
+    "Repair Minor Damage": "Repair Light Damage",
+    "Globe of Invulnerability": "Globe of Invulnerability, Lesser"
 }

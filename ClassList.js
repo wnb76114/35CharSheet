@@ -9,6 +9,30 @@ var classListing = {
         'proficiencies': [
             'Simple', 'Light', 'Medium', 'Heavy', 'Martial', 'Light Shield', 'Heavy Shield'
         ],
+        'bab': 1,
+        'saves': [1, 0, 1],
+        'spellSlots': [
+            [3, 2],
+            [4, 3],
+            [5, 4],
+            [6, 5],
+            [6, 5, 2],
+            [6, 6, 3],
+            [6, 6, 5],
+            [6, 7, 6],
+            [6, 7, 6, 2],
+            [6, 8, 7, 3],
+            [6, 8, 7, 5],
+            [6, 8, 8, 6],
+            [6, 9, 8, 6, 2],
+            [6, 9, 8, 7, 3],
+            [6, 9, 8, 7, 5],
+            [6, 9, 9, 8, 6],
+            [6, 10, 9, 8, 6, 2],
+            [6, 10, 9, 8, 7, 3],
+            [6, 10, 10, 9, 7, 5],
+            [6, 10, 10, 10, 8, 6]
+        ],
         'levels': {
             1: {
                 BAB: [1],
@@ -217,31 +241,6 @@ var classListing = {
                                 desc: 'You can cast one spell each day as a swift action, so long as the casting time of the spell is 1 standard action or less',
                                 limited: true,
                                 limit: 1,
-                                mod: false
-                            }
-                        ],
-                        'actions': [],
-                        'spells': []
-                    },
-                    {
-                        'id': 0,
-                        'Name': 'Spell Slots',
-                        'Subtype': '',
-                        'Page': 'PHB2-20',
-                        'Description': "Beginning at 5th level, you can cast one spell each day as a swift action, so long as the casting time of the spell is 1 standard action or less.<br><br>You can use this ability twice per day at 10th level, three times per day at 15th level, and four times per day at 20th level.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [
-                            {
-                                type: 'class',
-                                name: 'Essence spells',
-                                group: '',
-                                desc: 'You can cast one spell each day as a swift action, so long as the casting time of the spell is 1 standard action or less',
-                                limited: true,
-                                limit: 21,
                                 mod: false
                             }
                         ],
@@ -715,120 +714,144 @@ var classListing = {
         ]
     },
 
-    'Chameleon': {
-        'name': 'Chameleon',
-        'type': 'Prestige',
-        'class': 'Chameleon',
-        'spellsType': 'Prepared',
-        'spellMod': null,
-        'proficiencies': ['Simple', 'Light', 'Medium', 'Heavy', 'Light Shield', 'Heavy Shield'],
-        'levels': {
-            1: {
-                BAB: [0],
-                Fort: 0,
-                Ref: 0,
-                Will: 0,
-                spells: {
-                    0: 4,
-                    1: 2,
-                    2: 0,
-                    3: null,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            2: {
-                BAB: [1],
-                Fort: 0,
-                Ref: 0,
-                Will: 0,
-                spells: {
-                    0: 4,
-                    1: 3,
-                    2: 1,
-                    3: null,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            3: {
-                BAB: [2],
-                Fort: 1,
-                Ref: 1,
-                Will: 1,
-                spells: {
-                    0: 4,
-                    1: 3,
-                    2: 2,
-                    3: 0,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            4: {
-                BAB: [3],
-                Fort: 1,
-                Ref: 1,
-                Will: 1,
-                spells: {
-                    0: 4,
-                    1: 4,
-                    2: 3,
-                    3: 1,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            5: {
-                BAB: [3],
-                Fort: 1,
-                Ref: 1,
-                Will: 4,
-                spells: {
-                    0: 4,
-                    1: 4,
-                    2: 3,
-                    3: 2,
-                    4: 0,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            }
-        },
-        'skills': [
-            'Bluff', 'Concentration', 'Craft', 'Disguise', 'Profession', 'Sense Motive', 'Swim', 'Use Magic Device'
-        ]
-    },
+    //'Chameleon': {
+    //    'name': 'Chameleon',
+    //    'type': 'Prestige',
+    //    'class': 'Chameleon',
+    //    'spellsType': 'Prepared',
+    //    'preparedAll': true,
+    //    'spellMod': 'WIS',
+    //    'proficiencies': ['Simple', 'Light', 'Medium', 'Heavy', 'Light Shield', 'Heavy Shield'],
+    //    'bab': .75,
+    //    'saves': [0, 0, 0],
+    //    'spellSlots': [
+    //        [4, 2, 0],
+    //        [4, 3, 1],
+    //        [4, 3, 2, 0],
+    //        [4, 4, 3, 1],
+    //        [4, 4, 3, 2, 0]
+    //    ],
+    //    'levels': {
+    //        1: {
+    //            BAB: [0],
+    //            Fort: 0,
+    //            Ref: 0,
+    //            Will: 0,
+    //            spells: {
+    //                0: 4,
+    //                1: 2,
+    //                2: 0,
+    //                3: null,
+    //                4: null,
+    //                5: null,
+    //                6: null,
+    //                7: null,
+    //                8: null,
+    //                9: null
+    //            },
+    //            specialAbilities: []
+    //        },
+    //        2: {
+    //            BAB: [1],
+    //            Fort: 0,
+    //            Ref: 0,
+    //            Will: 0,
+    //            spells: {
+    //                0: 4,
+    //                1: 3,
+    //                2: 1,
+    //                3: null,
+    //                4: null,
+    //                5: null,
+    //                6: null,
+    //                7: null,
+    //                8: null,
+    //                9: null
+    //            },
+    //            specialAbilities: []
+    //        },
+    //        3: {
+    //            BAB: [2],
+    //            Fort: 1,
+    //            Ref: 1,
+    //            Will: 1,
+    //            spells: {
+    //                0: 4,
+    //                1: 3,
+    //                2: 2,
+    //                3: 0,
+    //                4: null,
+    //                5: null,
+    //                6: null,
+    //                7: null,
+    //                8: null,
+    //                9: null
+    //            },
+    //            specialAbilities: []
+    //        },
+    //        4: {
+    //            BAB: [3],
+    //            Fort: 1,
+    //            Ref: 1,
+    //            Will: 1,
+    //            spells: {
+    //                0: 4,
+    //                1: 4,
+    //                2: 3,
+    //                3: 1,
+    //                4: null,
+    //                5: null,
+    //                6: null,
+    //                7: null,
+    //                8: null,
+    //                9: null
+    //            },
+    //            specialAbilities: []
+    //        },
+    //        5: {
+    //            BAB: [3],
+    //            Fort: 1,
+    //            Ref: 1,
+    //            Will: 4,
+    //            spells: {
+    //                0: 4,
+    //                1: 4,
+    //                2: 3,
+    //                3: 2,
+    //                4: 0,
+    //                5: null,
+    //                6: null,
+    //                7: null,
+    //                8: null,
+    //                9: null
+    //            },
+    //            specialAbilities: []
+    //        }
+    //    },
+    //    'skills': [
+    //        'Bluff', 'Concentration', 'Craft', 'Disguise', 'Profession', 'Sense Motive', 'Swim', 'Use Magic Device'
+    //    ]
+    //},
     'Chaos Shaper': {
         'name': 'Chaos Shaper',
         'type': 'Prestige',
         'class': 'Duskblade',
         'spellMod': null,
         'proficiencies': [],
+        'bab': .5,
+        'saves': [0, 0, 1],
+        'spellSlots': [
+            '0',
+            '+1',
+            '+1',
+            '+1',
+            '+1',
+            '+1',
+            '+1',
+            '+1',
+            '+1',
+            '+1',
+        ],
         'levels': {
             1: {
                 BAB: [0],
@@ -1077,9 +1100,18 @@ var classListing = {
     'Abjurant Champion': {
         'name': 'Abjurant Champion',
         'type': 'Prestige',
-        'class': 'Duskblade',
+        'class': 'Ranger',
         'spellMod': null,
         'proficiencies': [],
+        'bab': 1,
+        'saves': [0, 0, 1],
+        'spellSlots': [
+            '+1',
+            '+1',
+            '+1',
+            '+1',
+            '+1'
+        ],
         'levels': {
             1: {
                 BAB: [1],
@@ -1132,7 +1164,7 @@ var classListing = {
                         'Name': 'Swift Abjuration - Level 0 and 1',
                         'Subtype': '',
                         'Page': 'CM 50',
-                        'Description': "Beginning at 2nd level, you can cast abjuration spells as a swift action, as if you had applied the Quicken Spell feat to them (but without any change in level). The maximum level of spell you can quicken in this way is equal to 1/2 your class level rounded up. ",
+                        'Description': "Beginning at 2nd level, you can cast abjuration spells as a swift action, as if you had applied the Quicken Spell feat to them (but without any change in level). The maximum level of spell you can quicken in this way is equal to 1/2 your class level rounded up.",
                         'Benefit': "",
                         'Special': '',
                         'Normal': '',
@@ -1237,7 +1269,7 @@ var classListing = {
         ]
     },
     'Wizard - Imbued Staff, Conjurer': {
-        'name': 'Wizard',
+        'name': 'Wizard - Imbued Staff, Conjurer',
         'spellMod': 'INT',
         'type': 'Basic',
         'proficiencies': [
@@ -1245,12 +1277,37 @@ var classListing = {
         ],
         'spellsType': 'Prepared',
         'spellCasterMult': 1,
+        'bab': .5,
+        'saves': [0, 0, 1],
+        'spellSlots': [],
+        'spellSlots': [
+            [3, 1],
+            [4, 2],
+            [4, 2, 1],
+            [4, 3, 2],
+            [4, 3, 2, 1],
+            [4, 3, 3, 2],
+            [4, 4, 3, 2, 1],
+            [4, 4, 3, 3, 2],
+            [4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 4, 4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 4, 4, 4, 4, 3, 3],
+            [4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+        ],
         'levels': {
             1: {
-                BAB: [0],
-                Fort: 0,
-                Ref: 0,
-                Will: 2,
+                //BAB: [0],
+                //Fort: 0,
+                //Ref: 0,
+                //Will: 2,
                 spells: {
                     0: 3,
                     1: 1,
@@ -1360,6 +1417,29 @@ var classListing = {
                         'Name': 'Imbued Staff - Cantrips',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'mySpells',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'limits': [{
+                                        type: 'spellLike',
+                                        name: 0,
+                                        desc: 'Three times per day, as a standard action, the wielder of the staff can make it shed a flickering light as per the spell. Once activated, this light remains until the wielder dismisses it (a free action). In addition, the staff can hold a single cantrip available to the wielder, decided upon when it is first imbued. Once per day, as a standard action, the master can cast this cantrip from the staff. The caster level for these effects is equal to that of the master. The save DC for any cantrip cast by the staff is 10.',
+                                        limited: true,
+                                        limit: 1,
+                                        mod: false
+                                    }],
+                                    'spells': [{
+                                        type: 'spellLike',
+                                        spells: [0],
+                                    }]
+                                }
+                            }
+                        },
                         'Description': "Three times per day, as a standard action, the wielder of the staff can make it shed a flickering light as per the spell. Once activated, this light remains until the wielder dismisses it (a free action). In addition, the staff can hold a single cantrip available to the wielder, decided upon when it is first imbued. Once per day, as a standard action, the master can cast this cantrip from the staff. The caster level for these effects is equal to that of the master. The save DC for any cantrip cast by the staff is 10.",
                         'Benefit': "",
                         'Special': '',
@@ -1373,7 +1453,7 @@ var classListing = {
                                 desc: 'Three times per day, as a standard action, the wielder of the staff can make it shed a flickering light as per the spell. Once activated, this light remains until the wielder dismisses it (a free action). In addition, the staff can hold a single cantrip available to the wielder, decided upon when it is first imbued. Once per day, as a standard action, the master can cast this cantrip from the staff. The caster level for these effects is equal to that of the master. The save DC for any cantrip cast by the staff is 10.',
                                 limited: true,
                                 limit: 3,
-                                mod: false
+                                mod: 'INT'
                             },
                             {
                                 type: 'spellLike',
@@ -1385,12 +1465,16 @@ var classListing = {
                             }
                         ],
                         'actions': [],
-                        'spells': [{
-                            type: 'spellLike',
-                            spells: ['Light', 'Message'],
-                            base: 3,
-                            mod: 'CHA'
-                        }]
+                        'spells': [
+                            {
+                                type: 'spellLike',
+                                spells: ['Light']
+                            },
+                            {
+                                type: 'spellLike',
+                                spells: ['Message']
+                            }
+                        ]
                     },
                     {
                         'id': 0,
@@ -1507,6 +1591,18 @@ var classListing = {
                         'Page': '',
                         'Description': "At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, she can choose a metamagic feat, an item creation feat, or Spell Mastery. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums.<br><br>These bonus feats are in addition to the feat that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing these feats.",
                         'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'feats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Special': '',
                         'Normal': '',
                         'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
@@ -1647,6 +1743,18 @@ var classListing = {
                         'Name': 'Bonus Feat - Lvl 10',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'feats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, she can choose a metamagic feat, an item creation feat, or Spell Mastery. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums.<br><br>These bonus feats are in addition to the feat that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing these feats.",
                         'Benefit': "",
                         'Special': '',
@@ -1790,6 +1898,18 @@ var classListing = {
                         'Name': 'Bonus Feat - Lvl 15',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'feats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, she can choose a metamagic feat, an item creation feat, or Spell Mastery. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums.<br><br>These bonus feats are in addition to the feat that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing these feats.",
                         'Benefit': "",
                         'Special': '',
@@ -1804,6 +1924,15 @@ var classListing = {
                         'Name': 'Imbued Staff - Mighty Weapon',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: ['Bane', 'Defending', 'Flaming', 'Frost', 'Merciful', 'Shock', 'Thundering'],
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                            }
+                        },
                         'Description': "The staff gains the bane, defending, flaming, frost, merciful, shock, or thundering special weapon ability. This ability applies to both ends of the staff. Once chosen, the bonus cannot be changed and does not function in the hands of anyone other than the staff's master.",
                         'Benefit': "",
                         'Special': '',
@@ -1947,6 +2076,18 @@ var classListing = {
                         'Name': 'Bonus Feat - Lvl 20',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'feats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, she can choose a metamagic feat, an item creation feat, or Spell Mastery. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums.<br><br>These bonus feats are in addition to the feat that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing these feats.",
                         'Benefit': "",
                         'Special': '',
@@ -1973,6 +2114,30 @@ var classListing = {
         ],
         'spellsType': 'Prepared',
         'spellCasterMult': 1,
+        'bab': .5,
+        'saves': [0, 0, 1],
+        'spellSlots': [
+            [3, 1],
+            [4, 2],
+            [4, 2, 1],
+            [4, 3, 2],
+            [4, 3, 2, 1],
+            [4, 3, 3, 2],
+            [4, 4, 3, 2, 1],
+            [4, 4, 3, 3, 2],
+            [4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 4, 4, 4, 3, 2, 1],
+            [4, 4, 4, 4, 4, 4, 4, 3, 3, 2],
+            [4, 4, 4, 4, 4, 4, 4, 4, 3, 3],
+            [4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+        ],
         'levels': {
             1: {
                 BAB: [0],
@@ -2149,6 +2314,18 @@ var classListing = {
                         'Name': 'Bonus Feat - Lvl 5',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'feats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, she can choose a metamagic feat, an item creation feat, or Spell Mastery. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums.<br><br>These bonus feats are in addition to the feat that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing these feats.",
                         'Benefit': "",
                         'Special': '',
@@ -2261,6 +2438,18 @@ var classListing = {
                         'Name': 'Bonus Feat - Lvl 10',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'feats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, she can choose a metamagic feat, an item creation feat, or Spell Mastery. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums.<br><br>These bonus feats are in addition to the feat that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing these feats.",
                         'Benefit': "",
                         'Special': '',
@@ -2372,6 +2561,18 @@ var classListing = {
                         'Name': 'Bonus Feat - Lvl 15',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'feats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, she can choose a metamagic feat, an item creation feat, or Spell Mastery. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums.<br><br>These bonus feats are in addition to the feat that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing these feats.",
                         'Benefit': "",
                         'Special': '',
@@ -2483,6 +2684,18 @@ var classListing = {
                         'Name': 'Bonus Feat - Lvl 20',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'feats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 5th, 10th, 15th, and 20th level, a wizard gains a bonus feat. At each such opportunity, she can choose a metamagic feat, an item creation feat, or Spell Mastery. The wizard must still meet all prerequisites for a bonus feat, including caster level minimums.<br><br>These bonus feats are in addition to the feat that a character of any class gets from advancing levels. The wizard is not limited to the categories of item creation feats, metamagic feats, or Spell Mastery when choosing these feats.",
                         'Benefit': "",
                         'Special': '',
@@ -2509,6 +2722,30 @@ var classListing = {
         ],
         'spellsType': 'Known',
         'spellCasterMult': 1,
+        'bab': .5,
+        'saves': [0, 0, 1],
+        'spellSlots': [
+            [5, 3],
+            [6, 4],
+            [6, 5],
+            [6, 6, 4],
+            [6, 6, 4],
+            [6, 6, 5, 3],
+            [6, 6, 6, 4],
+            [6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 6, 6, 6, 6, 5]
+        ],
         'levels': {
             1: {
                 BAB: [0],
@@ -2633,6 +2870,19 @@ var classListing = {
                         'Name': 'Advanced Learning (Lvl 3)',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'spells__Wizard',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'level': 1,
+                                    'spellsKnown': 0
+                                }
+                            }
+                        },
                         'Description': "At 3rd level, you can add a new spell to your list, representing the result of personal study and experimentation. The spell must be a sorcerer/wizard spell of the enchantment or illusion school and of a level no higher than that of the highest-level spell you already know. Once a new spell is selected, it is forever added to your spell list and can be cast just like any other spell on your list.",
                         'Benefit': "",
                         'Special': '',
@@ -2742,6 +2992,19 @@ var classListing = {
                         'Name': 'Advanced Learning (Lvl 7)',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'spells__Wizard',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'level': 1,
+                                    'spellsKnown': 0
+                                }
+                            }
+                        },
                         'Description': "At 3rd level, you can add a new spell to your list, representing the result of personal study and experimentation. The spell must be a sorcerer/wizard spell of the enchantment or illusion school and of a level no higher than that of the highest-level spell you already know. Once a new spell is selected, it is forever added to your spell list and can be cast just like any other spell on your list.",
                         'Benefit': "",
                         'Special': '',
@@ -2867,6 +3130,19 @@ var classListing = {
                         'Name': 'Advanced Learning (Lvl 11)',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'spells__Wizard',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'level': 1,
+                                    'spellsKnown': 0
+                                }
+                            }
+                        },
                         'Description': "At 3rd level, you can add a new spell to your list, representing the result of personal study and experimentation. The spell must be a sorcerer/wizard spell of the enchantment or illusion school and of a level no higher than that of the highest-level spell you already know. Once a new spell is selected, it is forever added to your spell list and can be cast just like any other spell on your list.",
                         'Benefit': "",
                         'Special': '',
@@ -2975,6 +3251,19 @@ var classListing = {
                         'Name': 'Advanced Learning (Lvl 15)',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'spells__Wizard',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'level': 1,
+                                    'spellsKnown': 0
+                                }
+                            }
+                        },
                         'Description': "At 3rd level, you can add a new spell to your list, representing the result of personal study and experimentation. The spell must be a sorcerer/wizard spell of the enchantment or illusion school and of a level no higher than that of the highest-level spell you already know. Once a new spell is selected, it is forever added to your spell list and can be cast just like any other spell on your list.",
                         'Benefit': "",
                         'Special': '',
@@ -3067,6 +3356,19 @@ var classListing = {
                         'Name': 'Advanced Learning (Lvl 19)',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'spells__Wizard',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'level': 1,
+                                    'spellsKnown': 0
+                                }
+                            }
+                        },
                         'Description': "At 3rd level, you can add a new spell to your list, representing the result of personal study and experimentation. The spell must be a sorcerer/wizard spell of the enchantment or illusion school and of a level no higher than that of the highest-level spell you already know. Once a new spell is selected, it is forever added to your spell list and can be cast just like any other spell on your list.",
                         'Benefit': "",
                         'Special': '',
@@ -3129,6 +3431,30 @@ var classListing = {
         'spellsType': 'Prepared',
         'preparedAll': true,
         'spellCasterMult': 1,
+        'bab': .75,
+        'saves': [1, 0, 1],
+        'spellSlots': [
+            [3, 1],
+            [4, 2],
+            [4, 2, 1],
+            [5, 3, 2],
+            [5, 3, 2, 1],
+            [5, 3, 3, 2],
+            [6, 4, 3, 2, 1],
+            [6, 4, 3, 3, 2],
+            [6, 4, 4, 3, 2, 1],
+            [6, 4, 4, 3, 3, 2],
+            [6, 5, 4, 4, 3, 2, 1],
+            [6, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 4, 4, 3, 2, 1],
+            [6, 5, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 5, 4, 4, 3, 2, 1],
+            [6, 5, 5, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 5, 5, 4, 4, 3, 2, 1],
+            [6, 5, 5, 5, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 5, 5, 5, 4, 4, 3, 3],
+            [6, 5, 5, 5, 5, 5, 4, 4, 4, 4]
+        ],
         'levels': {
             1: {
                 BAB: [0],
@@ -4068,6 +4394,30 @@ var classListing = {
         'spellsType': 'Prepared',
         'preparedAll': true,
         'spellCasterMult': 1,
+        'bab': .5,
+        'saves': [1, 0, 1],
+        'spellSlots': [
+            [3, 1],
+            [4, 2],
+            [4, 2, 1],
+            [5, 3, 2],
+            [5, 3, 2, 1],
+            [5, 3, 3, 2],
+            [6, 4, 3, 2, 1],
+            [6, 4, 3, 3, 2],
+            [6, 4, 4, 3, 2, 1],
+            [6, 4, 4, 3, 3, 2],
+            [6, 5, 4, 4, 3, 2, 1],
+            [6, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 4, 4, 3, 2, 1],
+            [6, 5, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 5, 4, 4, 3, 2, 1],
+            [6, 5, 5, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 5, 5, 4, 4, 3, 2, 1],
+            [6, 5, 5, 5, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 5, 5, 5, 4, 4, 3, 3],
+            [6, 5, 5, 5, 5, 5, 4, 4, 4, 4]
+        ],
         'levels': {
             1: {
                 BAB: [0],
@@ -4502,7 +4852,7 @@ var classListing = {
             },
         },
         'skills': [
-            'Concentration', 'Craft', 'Decipher Script', 'Diplomacy', 'Heal', 'Knowledge', 'Knowledge- Arcana', 'Knowledge - Religion', 'Knowledge - The Planes', 'Profession', 'Spellcraft'
+            'Concentration', 'Craft', 'Decipher Script', 'Diplomacy', 'Heal', 'Knowledge', 'Knowledge - Arcana', 'Knowledge - Religion', 'Knowledge - The Planes', 'Profession', 'Spellcraft'
         ]
     },
     'Cleric': {
@@ -4515,6 +4865,30 @@ var classListing = {
         'spellsType': 'Prepared',
         'preparedAll': true,
         'spellCasterMult': 1,
+        'bab': .75,
+        'saves': [1, 0, 1],
+        'spellSlots': [
+            [3, 1],
+            [4, 2],
+            [4, 2, 1],
+            [5, 3, 2],
+            [5, 3, 2, 1],
+            [5, 3, 3, 2],
+            [6, 4, 3, 2, 1],
+            [6, 4, 3, 3, 2],
+            [6, 4, 4, 3, 2, 1],
+            [6, 4, 4, 3, 3, 2],
+            [6, 5, 4, 4, 3, 2, 1],
+            [6, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 4, 4, 3, 2, 1],
+            [6, 5, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 5, 4, 4, 3, 2, 1],
+            [6, 5, 5, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 5, 5, 4, 4, 3, 2, 1],
+            [6, 5, 5, 5, 5, 4, 4, 3, 3, 2],
+            [6, 5, 5, 5, 5, 5, 4, 4, 3, 3],
+            [6, 5, 5, 5, 5, 5, 4, 4, 4, 4]
+        ],
         'levels': {
             1: {
                 BAB: [0],
@@ -4961,6 +5335,30 @@ var classListing = {
         ],
         'spellsType': 'Known',
         'spellCasterMult': 1,
+        'bab': .75,
+        'saves': [0, 1, 1],
+        'spellSlots': [
+            [2],
+            [3, 0],
+            [3, 1],
+            [3, 2, 0],
+            [3, 3, 1],
+            [3, 3, 2],
+            [3, 3, 2, 0],
+            [3, 3, 3, 1],
+            [3, 3, 3, 2],
+            [3, 3, 3, 2, 0],
+            [3, 3, 3, 3, 1],
+            [3, 3, 3, 3, 2],
+            [3, 3, 3, 3, 2, 0],
+            [4, 3, 3, 3, 3, 1],
+            [4, 4, 3, 3, 3, 2],
+            [4, 4, 4, 3, 3, 2, 0],
+            [4, 4, 4, 4, 3, 3, 1],
+            [4, 4, 4, 4, 4, 3, 2],
+            [4, 4, 4, 4, 4, 4, 3],
+            [4, 4, 4, 4, 4, 4, 4]
+        ],
         'levels': {
             1: {
                 BAB: [0],
@@ -5679,6 +6077,9 @@ var classListing = {
         'proficiencies': [
             'Simple', 'Light', 'Medium', 'Light Shield', 'Heavy Shield', 'Martial'
         ],
+        'bab': 1,
+        'saves': [1, 0, 0],
+        'spellSlots': null,
         'levels': {
             1: {
                 BAB: [1],
@@ -6294,6 +6695,9 @@ var classListing = {
         'proficiencies': [
             'Club', 'Heavy Crossbow', 'Light Crossbow', 'Dagger', 'Handaxe', 'Javelin', 'Kama', 'Nunchaku', 'Quarterstaff', 'Sai', 'Shuriken', 'Siangham', 'Sling', 'Unarmed'
         ],
+        'bab': .75,
+        'saves': [1, 1, 1],
+        'spellSlots': null,
         'levels': {
             1: {
                 BAB: [0],
@@ -6353,6 +6757,18 @@ var classListing = {
                         'Name': 'Bonus Feat - Improved Grapple or Stunning Fist',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: ['Improved Grapple', 'Stunning Fist'],
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 1st level, a monk may select either Improved Grapple or Stunning Fist as a bonus feat. At 2nd level, she may select either Combat Reflexes or Deflect Arrows as a bonus feat. At 6th level, she may select either Improved Disarm or Improved Trip as a bonus feat. A monk need not have any of the prerequisites normally required for these feats to select them.",
                         'Benefit': "",
                         'Special': '',
@@ -6362,7 +6778,7 @@ var classListing = {
                         'limits': [],
                         'actions': [],
                         'spells': [],
-                        'feats': ['']
+                        'feats': []
                     },
                 ]
             },
@@ -6507,6 +6923,18 @@ var classListing = {
                         'Name': 'Bonus Feat - Improved Disarm or Improved Trip',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: ['Improved Disarm', 'Improved Trip'],
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 1st level, a monk may select either Improved Grapple or Stunning Fist as a bonus feat. At 2nd level, she may select either Combat Reflexes or Deflect Arrows as a bonus feat. At 6th level, she may select either Improved Disarm or Improved Trip as a bonus feat. A monk need not have any of the prerequisites normally required for these feats to select them.",
                         'Benefit': "",
                         'Special': '',
@@ -7134,6 +7562,9 @@ var classListing = {
         'proficiencies': [
             'Simple', 'Hand Crossbow', 'Rapier', 'Sap', 'Shortbow', 'Short Sword'
         ],
+        'bab': .75,
+        'saves': [0, 1, 0],
+        'spellSlots': null,
         'levels': {
             1: {
                 BAB: [0],
@@ -7407,7 +7838,19 @@ var classListing = {
                         'id': 0,
                         'Name': 'Special Ability - Lvl 10',
                         'Subtype': '',
-                        'Page': '',
+                        'Page': '', 'choice': true,
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'rogueSpecialAbility',
+                            count: 2,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 1
+                                }
+                            }
+                        },
                         'Description': `On attaining 10th level, and at every three levels thereafter (13th, 16th, and 19th), a rogue gains a special ability of her choice from among the following options.<br><br><i>Crippling Strike (Ex):</i> A rogue with this ability can sneak attack opponents with such precision that her blows weaken and hamper them. An opponent damaged by one of her sneak attacks also takes 2 
                                     points of Strength damage. Ability points lost to damage return on their own at the rate of 1 point per day for each damaged ability.<br><br><i>Defensive Roll (Ex):</i> The rogue can roll with a potentially lethal blow to take less damage from it than she otherwise would. Once per day, when she would be reduced to 0 or fewer hit points by damage in combat (from a weapon or other blow, not a spell or special ability), the
                                     rogue can attempt to roll with the damage. To use this ability, the rogue must attempt a Reflex saving throw (DC = damage dealt). If the save succeeds, she takes only half damage from the blow; if it fails, she takes full damage. She must be aware of the attack and able to react to it in order to execute her defensive roll - if she is denied her Dexterity bonus to AC, she can't use this ability. Since this effect would
@@ -7502,6 +7945,18 @@ var classListing = {
                         'Name': 'Special Ability - Lvl 13',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'rogueSpecialAbility',
+                            count: 2,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 1
+                                }
+                            }
+                        },
                         'Description': "On attaining 10th level, and at every three levels thereafter (13th, 16th, and 19th), a rogue gains a special ability of her choice from among the following options.<br><br><i>Crippling Strike (Ex):</i> A rogue with this ability can sneak attack opponents with such precision that her blows weaken and hamper them. An opponent damaged by one of her sneak attacks also takes 2 points of Strength damage. Ability points lost to damage return on their own at the rate of 1 point per day for each damaged ability.<br><br><i>Defensive Roll (Ex):</i> The rogue can roll with a potentially lethal blow to take less damage from it than she otherwise would. Once per day, when she would be reduced to 0 or fewer hit points by damage in combat (from a weapon or other blow, not a spell or special ability), the rogue can attempt to roll with the damage. To use this ability, the rogue must attempt a Reflex saving throw (DC = damage dealt). If the save succeeds, she takes only half damage from the blow; if it fails, she takes full damage. She must be aware of the attack and able to react to it in order to execute her defensive roll - if she is denied her Dexterity bonus to AC, she can't use this ability. Since this effect would not normally allow a character to make a Reflex save for half damage, the rogue's evasion ability does not apply to the defensive roll.<br><br><i>Improved Evasion (Ex):</i> This ability works like evasion, except that while the rogue still takes no damage on a successful Reflex saving throw against attacks henceforth she henceforth takes only half damage on a failed save. A helpless rogue does not gain the benefit of improved evasion.<br><br><i>Opportunist (Ex):</i> Once per round, the rogue can make an attack of opportunity against an opponent who has just been struck for damage in melee by another character. This attack counts as the rogue's attack of opportunity for that round. Even a rogue with the Combat Reflexes feat can't use the opportunist ability more than once per round.<br><br><i>Skill Mastery:</i> The rogue becomes so certain in the use of certain skills that she can use them reliably even under adverse conditions. Upon gaining this ability, she selects a number of skills equal to 3 + her Intelligence modifier. When making a skill check with one of these skills, she may take 10 even if stress and distractions would normally prevent her from doing so. A rogue may gain this special ability multiple times, selecting additional skills for it to apply to each time.<br><br><i>Slippery Mind (Ex):</i> This ability represents the rogue's ability to wriggle free from magical effects that would otherwise control or compel her. If a rogue with slippery mind is affected by an enchantment spell or effect and fails her saving throw, she can attempt it again 1 round later at the same DC. She gets only this one extra chance to succeed on her saving throw.<br><br><i>Feat:</i> A rogue may gain a bonus feat in place of a special ability.",
                         'Benefit': "",
                         'Special': '',
@@ -7573,6 +8028,18 @@ var classListing = {
                         'Name': 'Special Ability - Lvl 16',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'rogueSpecialAbility',
+                            count: 2,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 1
+                                }
+                            }
+                        },
                         'Description': "On attaining 10th level, and at every three levels thereafter (13th, 16th, and 19th), a rogue gains a special ability of her choice from among the following options.<br><br><i>Crippling Strike (Ex):</i> A rogue with this ability can sneak attack opponents with such precision that her blows weaken and hamper them. An opponent damaged by one of her sneak attacks also takes 2 points of Strength damage. Ability points lost to damage return on their own at the rate of 1 point per day for each damaged ability.<br><br><i>Defensive Roll (Ex):</i> The rogue can roll with a potentially lethal blow to take less damage from it than she otherwise would. Once per day, when she would be reduced to 0 or fewer hit points by damage in combat (from a weapon or other blow, not a spell or special ability), the rogue can attempt to roll with the damage. To use this ability, the rogue must attempt a Reflex saving throw (DC = damage dealt). If the save succeeds, she takes only half damage from the blow; if it fails, she takes full damage. She must be aware of the attack and able to react to it in order to execute her defensive roll - if she is denied her Dexterity bonus to AC, she can't use this ability. Since this effect would not normally allow a character to make a Reflex save for half damage, the rogue's evasion ability does not apply to the defensive roll.<br><br><i>Improved Evasion (Ex):</i> This ability works like evasion, except that while the rogue still takes no damage on a successful Reflex saving throw against attacks henceforth she henceforth takes only half damage on a failed save. A helpless rogue does not gain the benefit of improved evasion.<br><br><i>Opportunist (Ex):</i> Once per round, the rogue can make an attack of opportunity against an opponent who has just been struck for damage in melee by another character. This attack counts as the rogue's attack of opportunity for that round. Even a rogue with the Combat Reflexes feat can't use the opportunist ability more than once per round.<br><br><i>Skill Mastery:</i> The rogue becomes so certain in the use of certain skills that she can use them reliably even under adverse conditions. Upon gaining this ability, she selects a number of skills equal to 3 + her Intelligence modifier. When making a skill check with one of these skills, she may take 10 even if stress and distractions would normally prevent her from doing so. A rogue may gain this special ability multiple times, selecting additional skills for it to apply to each time.<br><br><i>Slippery Mind (Ex):</i> This ability represents the rogue's ability to wriggle free from magical effects that would otherwise control or compel her. If a rogue with slippery mind is affected by an enchantment spell or effect and fails her saving throw, she can attempt it again 1 round later at the same DC. She gets only this one extra chance to succeed on her saving throw.<br><br><i>Feat:</i> A rogue may gain a bonus feat in place of a special ability.",
                         'Benefit': "",
                         'Special': '',
@@ -7660,6 +8127,18 @@ var classListing = {
                         'Name': 'Special Ability - Lvl 19',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'rogueSpecialAbility',
+                            count: 2,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 1
+                                }
+                            }
+                        },
                         'Description': "On attaining 10th level, and at every three levels thereafter (13th, 16th, and 19th), a rogue gains a special ability of her choice from among the following options.<br><br><i>Crippling Strike (Ex):</i> A rogue with this ability can sneak attack opponents with such precision that her blows weaken and hamper them. An opponent damaged by one of her sneak attacks also takes 2 points of Strength damage. Ability points lost to damage return on their own at the rate of 1 point per day for each damaged ability.<br><br><i>Defensive Roll (Ex):</i> The rogue can roll with a potentially lethal blow to take less damage from it than she otherwise would. Once per day, when she would be reduced to 0 or fewer hit points by damage in combat (from a weapon or other blow, not a spell or special ability), the rogue can attempt to roll with the damage. To use this ability, the rogue must attempt a Reflex saving throw (DC = damage dealt). If the save succeeds, she takes only half damage from the blow; if it fails, she takes full damage. She must be aware of the attack and able to react to it in order to execute her defensive roll - if she is denied her Dexterity bonus to AC, she can't use this ability. Since this effect would not normally allow a character to make a Reflex save for half damage, the rogue's evasion ability does not apply to the defensive roll.<br><br><i>Improved Evasion (Ex):</i> This ability works like evasion, except that while the rogue still takes no damage on a successful Reflex saving throw against attacks henceforth she henceforth takes only half damage on a failed save. A helpless rogue does not gain the benefit of improved evasion.<br><br><i>Opportunist (Ex):</i> Once per round, the rogue can make an attack of opportunity against an opponent who has just been struck for damage in melee by another character. This attack counts as the rogue's attack of opportunity for that round. Even a rogue with the Combat Reflexes feat can't use the opportunist ability more than once per round.<br><br><i>Skill Mastery:</i> The rogue becomes so certain in the use of certain skills that she can use them reliably even under adverse conditions. Upon gaining this ability, she selects a number of skills equal to 3 + her Intelligence modifier. When making a skill check with one of these skills, she may take 10 even if stress and distractions would normally prevent her from doing so. A rogue may gain this special ability multiple times, selecting additional skills for it to apply to each time.<br><br><i>Slippery Mind (Ex):</i> This ability represents the rogue's ability to wriggle free from magical effects that would otherwise control or compel her. If a rogue with slippery mind is affected by an enchantment spell or effect and fails her saving throw, she can attempt it again 1 round later at the same DC. She gets only this one extra chance to succeed on her saving throw.<br><br><i>Feat:</i> A rogue may gain a bonus feat in place of a special ability.",
                         'Benefit': "",
                         'Special': '',
@@ -7691,9 +8170,34 @@ var classListing = {
         'type': 'Basic',
         'class': 'Ranger',
         'spellsType': 'Prepared',
+        'preparedAll': true,
         'spellCasterMult': .5,
         'proficiencies': [
             'Simple', 'Light', 'Martial', 'Light Shield', 'Heavy Shield'
+        ],
+        'bab': 1,
+        'saves': [1, 1, 0],
+        'spellSlots': [
+            [],
+            [],
+            [],
+            [0, 0],
+            [0, 0],
+            [0, 1],
+            [0, 1],
+            [0, 1, 0],
+            [0, 1, 0],
+            [0, 1, 1],
+            [0, 1, 1, 0],
+            [0, 1, 1, 1],
+            [0, 1, 1, 1],
+            [0, 2, 1, 1, 0],
+            [0, 2, 1, 1, 1],
+            [0, 2, 2, 1, 1],
+            [0, 2, 2, 2, 1],
+            [0, 3, 2, 2, 1],
+            [0, 3, 3, 3, 2],
+            [0, 3, 3, 3, 3]
         ],
         'levels': {
             1: {
@@ -7708,6 +8212,18 @@ var classListing = {
                         'Name': 'Favored Enemy',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'favoredEnemey',
+                            count: 1,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    
+                                }
+                            }
+                        },
                         'Description': "At 1st level, a ranger may select a type of creature from among those given on Table: Ranger Favored Enemies. The ranger gains a +2 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against creatures of this type. Likewise, he gets a +2 bonus on weapon damage rolls against such creatures.<br><br>At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy from those given on the table. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by 2.<br><br>If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy, the ranger's bonuses do not stack; he simply uses whichever bonus is higher.",
                         'Benefit': "",
                         'Special': '',
@@ -7763,6 +8279,18 @@ var classListing = {
                         'Name': 'Combat Style',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: ['Rapid Shot', 'Two-Weapon Fighting'],
+                            count: 1,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 2nd level, a ranger must select one of two combat styles to pursue: archery or two-weapon combat. This choice affects the character's class features but does not restrict his selection of feats or special abilities in any way.<br><br>If the ranger selects archery, he is treated as having the Rapid Shot feat, even if he does not have the normal prerequisites for that feat.<br><br>If the ranger selects two-weapon combat, he is treated as having the Two-Weapon Fighting feat, even if he does not have the normal prerequisites for that feat.<br><br>The benefits of the ranger's chosen style apply only when he wears light or no armor. He loses all benefits of his combat style when wearing medium or heavy armor.<br><br>Endurance: A ranger gains Endurance as a bonus feat at 3rd level.",
                         'Benefit': "",
                         'Special': '',
@@ -7873,6 +8401,18 @@ var classListing = {
                         'Name': '2nd Favored Enemy',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'favoredEnemey',
+                            count: 1,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+
+                                }
+                            }
+                        },
                         'Description': "At 1st level, a ranger may select a type of creature from among those given on Table: Ranger Favored Enemies. The ranger gains a +2 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against creatures of this type. Likewise, he gets a +2 bonus on weapon damage rolls against such creatures.<br><br>At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy from those given on the table. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by 2.<br><br>If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy, the ranger's bonuses do not stack; he simply uses whichever bonus is higher.",
                         'Benefit': "",
                         'Special': '',
@@ -7908,6 +8448,18 @@ var classListing = {
                         'Name': 'Improved Combat Style',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: ['Manyshot', 'Improved Two-Weapon Fighting'],
+                            count: 1,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 6th level, a ranger's aptitude in his chosen combat style (archery or two-weapon combat) improves. If he selected archery at 2nd level, he is treated as having the Manyshot feat, even if he does not have the normal prerequisites for that feat.<br><br>If the ranger selected two-weapon combat at 2nd level, he is treated as having the Improved Two-Weapon Fighting feat, even if he does not have the normal prerequisites for that feat.<br><br>As before, the benefits of the ranger's chosen style apply only when he wears light or no armor. He loses all benefits of his combat style when wearing medium or heavy armor.",
                         'Benefit': "",
                         'Special': '',
@@ -8048,6 +8600,18 @@ var classListing = {
                         'Name': '3rd Favored Enemy',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'favoredEnemey',
+                            count: 1,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+
+                                }
+                            }
+                        },
                         'Description': "At 1st level, a ranger may select a type of creature from among those given on Table: Ranger Favored Enemies. The ranger gains a +2 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against creatures of this type. Likewise, he gets a +2 bonus on weapon damage rolls against such creatures.<br><br>At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy from those given on the table. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by 2.<br><br>If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy, the ranger's bonuses do not stack; he simply uses whichever bonus is higher.",
                         'Benefit': "",
                         'Special': '',
@@ -8083,6 +8647,18 @@ var classListing = {
                         'Name': 'Combat Style Mastery',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: ['Improved Precise Shot', 'Greater Two-Weapon Fighting'],
+                            count: 1,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
                         'Description': "At 11th level, a ranger's aptitude in his chosen combat style (archery or two-weapon combat) improves again. If he selected archery at 2nd level, he is treated as having the Improved Precise Shot feat, even if he does not have the normal prerequisites for that feat.<br><br>If the ranger selected two-weapon combat at 2nd level, he is treated as having the Greater Two-Weapon Fighting feat, even if he does not have the normal prerequisites for that feat.<br><br>As before, the benefits of the ranger's chosen style apply only when he wears light or no armor. He loses all benefits of his combat style when wearing medium or heavy armor.",
                         'Benefit': "",
                         'Special': '',
@@ -8191,6 +8767,18 @@ var classListing = {
                         'Name': '4th Favored Enemy',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'favoredEnemey',
+                            count: 1,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+
+                                }
+                            }
+                        },
                         'Description': "At 1st level, a ranger may select a type of creature from among those given on Table: Ranger Favored Enemies. The ranger gains a +2 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against creatures of this type. Likewise, he gets a +2 bonus on weapon damage rolls against such creatures.<br><br>At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy from those given on the table. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by 2.<br><br>If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy, the ranger's bonuses do not stack; he simply uses whichever bonus is higher.",
                         'Benefit': "",
                         'Special': '',
@@ -8318,6 +8906,18 @@ var classListing = {
                         'Name': '5th Favored Enemy',
                         'Subtype': '',
                         'Page': '',
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'favoredEnemey',
+                            count: 1,
+                            dashName: true,
+                            properties: {
+                                'name': 0,
+                                'add': {
+
+                                }
+                            }
+                        },
                         'Description': "At 1st level, a ranger may select a type of creature from among those given on Table: Ranger Favored Enemies. The ranger gains a +2 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks when using these skills against creatures of this type. Likewise, he gets a +2 bonus on weapon damage rolls against such creatures.<br><br>At 5th level and every five levels thereafter (10th, 15th, and 20th level), the ranger may select an additional favored enemy from those given on the table. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by 2.<br><br>If the ranger chooses humanoids or outsiders as a favored enemy, he must also choose an associated subtype, as indicated on the table. If a specific creature falls into more than one category of favored enemy, the ranger's bonuses do not stack; he simply uses whichever bonus is higher.",
                         'Benefit': "",
                         'Special': '',
@@ -8341,9 +8941,34 @@ var classListing = {
         'type': 'Basic',
         'class': 'Paladin',
         'spellsType': 'Prepared',
+        'preparedAll': true,
         'spellCasterMult': .5,
         'proficiencies': [
             'Simple', 'Light', 'Martial', 'Medium', 'Heavy', 'Light Shield', 'Heavy Shield'
+        ],
+        'bab': 1,
+        'saves': [1, 0, 0],
+        'spellSlots': [
+            [],
+            [],
+            [],
+            [0, 0],
+            [0, 0],
+            [0, 1],
+            [0, 1],
+            [0, 1, 0],
+            [0, 1, 0],
+            [0, 1, 1],
+            [0, 1, 1, 0],
+            [0, 1, 1, 1],
+            [0, 1, 1, 1],
+            [0, 2, 1, 1, 0],
+            [0, 2, 1, 1, 1],
+            [0, 2, 2, 1, 1],
+            [0, 2, 2, 2, 1],
+            [0, 3, 2, 2, 1],
+            [0, 3, 3, 3, 2],
+            [0, 3, 3, 3, 3]
         ],
         'levels': {
             1: {
@@ -9152,6 +9777,30 @@ var classListing = {
         ],
         'spellsType': 'Known',
         'spellCasterMult': 1,
+        'bab': .5,
+        'saves': [0, 0, 1],
+        'spellSlots': [
+            [5, 3],
+            [6, 4],
+            [6, 5],
+            [6, 6, 3],
+            [6, 6, 4],
+            [6, 6, 5, 3],
+            [6, 6, 6, 4],
+            [6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 6, 6, 6, 5, 3],
+            [6, 6, 6, 6, 6, 6, 6, 6, 6, 4],
+            [6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+        ],
         'levels': {
             1: {
                 BAB: [0],
@@ -9570,613 +10219,6 @@ var classListing = {
             'Bluff', 'Concentration', 'Craft', 'Knowledge - Arcana', 'Profession', 'Spellcraft'
         ]
     },
-    'Sorcerer - Imbued Staff': {
-        'name': 'Sorcerer (Imbued Staff)',
-        'spellMod': 'CHA',
-        'type': 'Basic',
-        'proficiencies': [
-            'Simple'
-        ],
-        'spellsType': 'Known',
-        'spellCasterMult': 1,
-        'levels': {
-            1: {
-                BAB: [0],
-                Fort: 0,
-                Ref: 0,
-                Will: 2,
-                spells: {
-                    0: 5,
-                    1: 3,
-                    2: null,
-                    3: null,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: [
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "As an optional rule, any sorcerer or wizard may opt to forego a normal familiar in order to imbue her traveling staff with that portion of her power. To do this, she selects a quarterstaff-length of wood that resonates with her mystical signature and personality. It cannot have been previously enchanted (although it may subsequently be) and must be of masterwork quality. It must be prepared using materials costing at least 500 gp, usually with a gem to serve as a mounted finial. The imbuing ritual takes 24 hours and ties a portion of the spellcaster's power into the staff, a separate piece of her soul that grows in power as she does. Upon its imbuing, the staff becomes magically linked to its creator and is treated as a magic item.<br><br><b>Hit Points:</b> The staff has 10 Hit Points and Hardness 5, both of which increase as the wizard or sorcerer gains levels, according to the Imbued Staff Advancement table.<br><br><b>Saving Throws:</b> The staff saves as its creator, even when unattended.<br><br>If an imbued staff is broken, its creator must attempt a DC 15 Fortitude saving throw or lose 500 experience points per wizard or sorcerer level. Success reduces the loss by half. However, a caster's experience point total can never be reduced below 0 as a result of the loss of her staff. A broken imbued staff cannot be replaced for a year and a day - the loss is too great.<br>If the character who imbued the staff dies, the staff loses all magical properties. Should the character return from the grave, it regains its imbued powers when it is first touched by the imbuing character.<table class='featDescTable' border='0' cellpadding='1' cellspacing='0'><tbody><tr><th style='width: 100px'>Master<br>Class Level</th><th style='width: 70px'>Hardness</th><th style='width: 70px'>Hit Points</th><th style='width: 200px'>Special</th></tr><tr><td>1st–2nd</td><td>5</td><td>15</td><td>Cantrips, deliver touch spells</td></tr><tr><td>3rd–4th</td><td>5</td><td>15</td><td>Enhanced weapon +1</td></tr><tr><td>5th–6th</td><td>5</td><td>15</td><td>Remote viewing</td></tr><tr><td>7th–8th</td><td>10</td><td>20</td><td>—</td></tr><tr><td>9th–10th</td><td>10</td><td>20</td><td>Vital Transfer</td></tr><tr><td>11th–12th</td><td>10</td><td>20</td><td>Enhanced weapon +2</td></tr><tr><td>13th–14th</td><td>15</td><td>25</td><td>Perfect location</td></tr><tr><td>15th–16th</td><td>15</td><td>25</td><td>Mighty weapon</td></tr><tr><td>17th–18th</td><td>15</td><td>25</td><td>Return</td></tr><tr><td>19th–20th</td><td>20</td><td>30</td><td>Enhanced weapon +3</td></tr></tbody></table>",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    },
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff - Cantrips',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "Three times per day, as a standard action, the wielder of the staff can make it shed a flickering light as per the spell. Once activated, this light remains until the wielder dismisses it (a free action). In addition, the staff can hold a single cantrip available to the wielder, decided upon when it is first imbued. Once per day, as a standard action, the master can cast this cantrip from the staff. The caster level for these effects is equal to that of the master. The save DC for any cantrip cast by the staff is 10.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [
-                            {
-                                type: 'spellLike',
-                                name: 'Light',
-                                desc: 'Three times per day, as a standard action, the wielder of the staff can make it shed a flickering light as per the spell. Once activated, this light remains until the wielder dismisses it (a free action). In addition, the staff can hold a single cantrip available to the wielder, decided upon when it is first imbued. Once per day, as a standard action, the master can cast this cantrip from the staff. The caster level for these effects is equal to that of the master. The save DC for any cantrip cast by the staff is 10.',
-                                limited: true,
-                                limit: 3,
-                                mod: false
-                            },
-                            {
-                                type: 'spellLike',
-                                name: 'Mending',
-                                desc: 'Three times per day, as a standard action, the wielder of the staff can make it shed a flickering light as per the spell. Once activated, this light remains until the wielder dismisses it (a free action). In addition, the staff can hold a single cantrip available to the wielder, decided upon when it is first imbued. Once per day, as a standard action, the master can cast this cantrip from the staff. The caster level for these effects is equal to that of the master. The save DC for any cantrip cast by the staff is 10.',
-                                limited: true,
-                                limit: 1,
-                                mod: false
-                            }
-                        ],
-                        'actions': [],
-                        'spells': [{
-                            type: 'spellLike',
-                            spells: ['Light', 'Mending'],
-                            base: 3,
-                            mod: 'CHA'
-                        }]
-                    },
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff - Deliver Touch Spells',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "The master may deliver touch spells with the staff. When using the staff in this way, the wielder may attempt to deal the staffs damage by hitting the target's standard AC (as opposed to the target's touch AC). A successful critical hit with the staff does not double the spell's affect when delivered in this way.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    },
-                    {
-                        'id': 0,
-                        'Name': 'Scorcerer Spells',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "A sorcerer casts arcane spells which are drawn primarily from the sorcerer/wizard spell list. He can cast any spell he knows without preparing it ahead of time, the way a wizard or a cleric must (see below).<br><br>To learn or cast a spell, a sorcerer must have a Charisma score equal to at least 10 + the spell level. The Difficulty Class for a saving throw against a sorcerer's spell is 10 + the spell level + the sorcerer's Charisma modifier.<br><br>Like other spellcasters, a sorcerer can cast only a certain number of spells of each spell level per day. His base daily spell allotment is given on Table: The Sorcerer. In addition, he receives bonus spells per day if he has a high Charisma score.<br><br>A sorcerer's selection of spells is extremely limited. A sorcerer begins play knowing four 0-level spells and two 1st-level spells of your choice. At each new sorcerer level, he gains one or more new spells, as indicated on Table: Sorcerer Spells Known. (Unlike spells per day, the number of spells a sorcerer knows is not affected by his Charisma score; the numbers on Table: Sorcerer Spells Known are fixed.) These new spells can be common spells chosen from the sorcerer/wizard spell list, or they can be unusual spells that the sorcerer has gained some understanding of by study. The sorcerer can't use this method of spell acquisition to learn spells at a faster rate, however.<br><br>Upon reaching 4th level, and at every even-numbered sorcerer level after that (6th, 8th, and so on), a sorcerer can choose to learn a new spell in place of one he already knows. In effect, the sorcerer 'loses' the old spell in exchange for the new one. The new spell's level must be the same as that of the spell being exchanged, and it must be at least two levels lower than the highest-level sorcerer spell the sorcerer can cast. A sorcerer may swap only a single spell at any given level, and must choose whether or not to swap the spell at the same time that he gains new spells known for the level.<br><br>Unlike a wizard or a cleric, a sorcerer need not prepare his spells in advance. He can cast any spell he knows at any time, assuming he has not yet used up his spells per day for that spell level. He does not have to decide ahead of time which spells he'll cast.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    }
-                ]
-            },
-            2: {
-                BAB: [1],
-                Fort: 0,
-                Ref: 0,
-                Will: 3,
-                spells: {
-                    0: 6,
-                    1: 4,
-                    2: null,
-                    3: null,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            3: {
-                BAB: [1],
-                Fort: 1,
-                Ref: 1,
-                Will: 3,
-                spells: {
-                    0: 6,
-                    1: 5,
-                    2: null,
-                    3: null,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: [
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff - Enhanced Weapon + 1',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "The staff gains the listed enhancement bonus to attack and damage when wielded by its master. This bonus applies to both ends of the staff. In the hands of any other it is merely an ordinary masterwork staff.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    }
-                ]
-            },
-            4: {
-                BAB: [2],
-                Fort: 1,
-                Ref: 1,
-                Will: 4,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 3,
-                    3: null,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            5: {
-                BAB: [2],
-                Fort: 1,
-                Ref: 1,
-                Will: 4,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 4,
-                    3: null,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: [
-                    {
-                        'id': 0,
-                        'Name': 'Remote Viewing',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "The staff's master may concentrate and view the staff's surroundings as though looking through the finial. This effect is identical to that of clairvoyance except that it lasts for as long as the owner concentrates and has an infinite range so long as the staff is on the same plane. While in effect, the staff's finial glows faintly, illuminating the area around the staff like a candle.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    }
-                ]
-            },
-            6: {
-                BAB: [3],
-                Fort: 2,
-                Ref: 2,
-                Will: 5,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 5,
-                    3: 3,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            7: {
-                BAB: [3],
-                Fort: 2,
-                Ref: 2,
-                Will: 5,
-                spells: {
-
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 4,
-                    4: null,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            8: {
-                BAB: [4],
-                Fort: 2,
-                Ref: 2,
-                Will: 6,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 5,
-                    4: 3,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            9: {
-                BAB: [4],
-                Fort: 3,
-                Ref: 3,
-                Will: 6,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 4,
-                    5: null,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: [
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff - Vital Transfer',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "The staff's master may opt to forego her natural healing for the evening and mend her staff through mystical means. Each night's rest thus spent returns a number of hit points to the staff equal to the master's character level, up to the staff's maximum hit points. The Heal skill does not increase this amount.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    }
-                ]
-            },
-            10: {
-                BAB: [5],
-                Fort: 3,
-                Ref: 3,
-                Will: 7,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 5,
-                    5: 3,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            11: {
-                BAB: [5],
-                Fort: 3,
-                Ref: 3,
-                Will: 7,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 4,
-                    6: null,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: [
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff - Enhanced Weapon + 2',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "The staff gains the listed enhancement bonus to attack and damage when wielded by its master. This bonus applies to both ends of the staff. In the hands of any other it is merely an ordinary masterwork staff.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    }
-                ]
-            },
-            12: {
-                BAB: [6, 1],
-                Fort: 4,
-                Ref: 4,
-                Will: 8,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 5,
-                    6: 3,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            13: {
-                BAB: [6, 1],
-                Fort: 4,
-                Ref: 4,
-                Will: 8,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 6,
-                    6: 4,
-                    7: null,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: [
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff - Perfect Location',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "By concentrating for a full round, the wizard knows the direction and distance to her staff, so long as it is on the same plane.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    }
-                ]
-            },
-            14: {
-                BAB: [7, 2],
-                Fort: 4,
-                Ref: 4,
-                Will: 9,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 6,
-                    6: 5,
-                    7: 3,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            15: {
-                BAB: [7, 2],
-                Fort: 5,
-                Ref: 5,
-                Will: 9,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 6,
-                    6: 6,
-                    7: 4,
-                    8: null,
-                    9: null
-                },
-                specialAbilities: [
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff - Mighty Weapon',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "The staff gains the bane, defending, flaming, frost, merciful, shock, or thundering special weapon ability. This ability applies to both ends of the staff. Once chosen, the bonus cannot be changed and does not function in the hands of anyone other than the staff's master.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    }
-                ]
-            },
-            16: {
-                BAB: [8, 3],
-                Fort: 5,
-                Ref: 5,
-                Will: 10,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 6,
-                    6: 6,
-                    7: 5,
-                    8: 3,
-                    9: null
-                },
-                specialAbilities: []
-            },
-            17: {
-                BAB: [8, 3],
-                Fort: 5,
-                Ref: 5,
-                Will: 10,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 6,
-                    6: 6,
-                    7: 6,
-                    8: 4,
-                    9: null
-                },
-                specialAbilities: [
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff - Return',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "The master can summon the staff to her hand as a standard action, so long as it is on the same plane. When summoned in this way, the staff simply appears in its master's hand. Any effect targeting the staff or the master that prevents teleportation also blocks this ability.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    }
-                ]
-            },
-            18: {
-                BAB: [9, 4],
-                Fort: 6,
-                Ref: 6,
-                Will: 11,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 6,
-                    6: 6,
-                    7: 6,
-                    8: 5,
-                    9: 3
-                },
-                specialAbilities: []
-            },
-            19: {
-                BAB: [9, 4],
-                Fort: 6,
-                Ref: 6,
-                Will: 11,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 6,
-                    6: 6,
-                    7: 6,
-                    8: 6,
-                    9: 4
-                },
-                specialAbilities: [
-                    {
-                        'id': 0,
-                        'Name': 'Imbued Staff - Enhanced Weapon + 3',
-                        'Subtype': '',
-                        'Page': '',
-                        'Description': "The staff gains the listed enhancement bonus to attack and damage when wielded by its master. This bonus applies to both ends of the staff. In the hands of any other it is merely an ordinary masterwork staff.",
-                        'Benefit': "",
-                        'Special': '',
-                        'Normal': '',
-                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
-                        'Effects': {},
-                        'limits': [],
-                        'actions': [],
-                        'spells': []
-                    }
-                ]
-            },
-            20: {
-                BAB: [10, 5],
-                Fort: 6,
-                Ref: 6,
-                Will: 12,
-                spells: {
-                    0: 6,
-                    1: 6,
-                    2: 6,
-                    3: 6,
-                    4: 6,
-                    5: 6,
-                    6: 6,
-                    7: 6,
-                    8: 6,
-                    9: 6
-                },
-                specialAbilities: []
-            },
-        },
-        'skills': [
-            'Bluff', 'Concentration', 'Craft', 'Knowledge - Arcana', 'Profession', 'Spellcraft'
-        ]
-    },
     'Fighter': {
         'name': 'Fighter',
         'spellMod': null,
@@ -10187,6 +10229,9 @@ var classListing = {
         'proficiencies': [
             'Simple', 'Light', 'Medium', 'Heavy', 'Martial', 'Tower', 'Light Shield', 'Heavy Shield'
         ],
+        'bab': 1,
+        'saves': [1, 0, 0],
+        'spellSlots': null,
         'levels': {
             1: {
                 BAB: [1],
@@ -10194,7 +10239,35 @@ var classListing = {
                 Ref: 0,
                 Will: 0,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             2: {
                 BAB: [2],
@@ -10202,7 +10275,35 @@ var classListing = {
                 Ref: 0,
                 Will: 0,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             3: {
                 BAB: [3],
@@ -10218,7 +10319,35 @@ var classListing = {
                 Ref: 1,
                 Will: 1,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             5: {
                 BAB: [5],
@@ -10234,7 +10363,35 @@ var classListing = {
                 Ref: 2,
                 Will: 2,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             7: {
                 BAB: [7, 2],
@@ -10250,7 +10407,35 @@ var classListing = {
                 Ref: 2,
                 Will: 2,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             9: {
                 BAB: [9, 4],
@@ -10266,7 +10451,35 @@ var classListing = {
                 Ref: 3,
                 Will: 3,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             11: {
                 BAB: [11, 6, 1],
@@ -10282,7 +10495,35 @@ var classListing = {
                 Ref: 4,
                 Will: 4,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             13: {
                 BAB: [13, 8, 3],
@@ -10298,7 +10539,35 @@ var classListing = {
                 Ref: 4,
                 Will: 4,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             15: {
                 BAB: [15, 10, 5],
@@ -10314,7 +10583,35 @@ var classListing = {
                 Ref: 5,
                 Will: 5,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             17: {
                 BAB: [17, 12, 7, 2],
@@ -10330,7 +10627,35 @@ var classListing = {
                 Ref: 6,
                 Will: 6,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
             19: {
                 BAB: [19, 14, 9, 4],
@@ -10346,7 +10671,35 @@ var classListing = {
                 Ref: 6,
                 Will: 6,
                 spells: null,
-                specialAbilities: []
+                specialAbilities: [
+                    {
+                        'id': 0,
+                        'Name': 'Bonus Feats',
+                        'Subtype': '',
+                        'Page': '',
+                        'Description': "At 1st level, a fighter gets a bonus combat-oriented feat in addition to the feat that any 1st-level character gets and the bonus feat granted to a human character. The fighter gains an additional bonus feat at 2nd level and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, and 20th). These bonus feats must be drawn from the feats noted as fighter bonus feats. A fighter must still meet all prerequisites for a bonus feat, including ability score and base attack bonus minimums.",
+                        'Benefit': "",
+                        'choice': true,
+                        'choiceItems': {
+                            list: 'fighterFeats',
+                            count: 1,
+                            dashName: false,
+                            properties: {
+                                'name': 0,
+                                'add': {
+                                    'feats': 0
+                                }
+                            }
+                        },
+                        'Special': '',
+                        'Normal': '',
+                        'URL': 'https://srd.dndtools.org/srd/classes/basePhb2/duskblade.html',
+                        'Effects': {},
+                        'limits': [],
+                        'actions': [],
+                        'spells': []
+                    }
+                ]
             },
         },
         'skills': [
