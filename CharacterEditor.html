@@ -1,0 +1,3315 @@
+<!DOCTYPE html>
+
+<html data-bind="click: closeWindows" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <!--<script src="config.js"></script>-->
+    <!--<script src="AllSpells.js"></script>-->
+    <script src="SpellsObj.js"></script>
+    <!--<script src="https://cdn.jsdelivr.net/gh/wnb76114/35CharSheet/SpellsObj.js"></script>-->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="3point5E.js"></script>
+    <!--<script src="Creatures.js"></script>-->
+    <script src="https://cdn.jsdelivr.net/gh/wnb76114/35CharSheet/Creatures.js"></script>
+    <script src="ClassList.js"></script>
+    <!--<script src="https://cdn.jsdelivr.net/gh/wnb76114/35CharSheet/ClassList.js"></script>-->
+    <script src="https://cdn.jsdelivr.net/npm/knockout@3.5.3/build/output/knockout-latest.min.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery-ui-touch-punch@0.2.3/jquery.ui.touch-punch.min.js"></script>
+    <style>
+        body {
+            font-family: Arial;
+            width: 100%;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        #all {
+            width: 1000px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .login-window {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, .7);
+            z-index: 101;
+        }
+
+        .login-form {
+            position: fixed;
+            background: white;
+            width: 400px;
+            height: 400px;
+            margin-left: calc(50% - 200px);
+            top: 50px;
+        }
+
+        a {
+            all: unset;
+            cursor: pointer;
+        }
+
+        .topBar {
+            position: absolute;
+            top: 0;
+            width: 800px;
+            height: 100px;
+        }
+
+        .logoBox {
+            position: absolute;
+            top: 0;
+            width: 350px;
+            height: 100px;
+            left: 763px;
+        }
+
+        .topBar2 {
+            position: absolute;
+            top: 1415px;
+            width: 550px;
+            height: 100px;
+        }
+
+        .gear {
+            position: absolute;
+            top: 1540px;
+            width: 550px;
+            height: 410px;
+        }
+
+        .possessions {
+            position: absolute;
+            top: 1950px;
+            width: 550px;
+            height: 410px;
+        }
+
+        .featsBox {
+            position: absolute;
+            top: 1415px;
+            width: 250px;
+            height: 390px;
+            overflow: auto;
+            left: 560px;
+        }
+
+        .specialAbilitiesBox {
+            position: absolute;
+            top: 1800px;
+            width: 250px;
+            height: 710px;
+            left: 560px;
+            overflow: auto;
+        }
+
+        .languagesBox {
+            position: absolute;
+            top: 2515px;
+            width: 250px;
+            height: 250px;
+            left: 560px;
+            overflow: auto;
+        }
+
+        .spellCasterBox {
+            position: absolute;
+            top: 1398px;
+            width: 284px;
+            left: 823px;
+            z-index: 1;
+        }
+
+        .spellsBox {
+            position: absolute;
+            top: 1415px;
+            width: 290px;
+            height: 850px;
+            left: 820px;
+            overflow: auto;
+        }
+
+        .spellStatsBox {
+            position: absolute;
+            top: 2265px;
+            width: 290px;
+            height: 250px;
+            left: 820px;
+        }
+
+        .attrBox {
+            position: absolute;
+            top: 150px;
+            height: 220px;
+            width: 285px
+        }
+
+        .healthBox {
+            position: absolute;
+            top: 150px;
+            height: 100px;
+            width: 810px;
+            left: 300px;
+        }
+
+        .initiativeBox {
+            position: absolute;
+            top: 270px;
+            height: 100px;
+            width: 300px;
+            left: 300px;
+        }
+
+        .skillBox {
+            position: absolute;
+            top: 274px;
+            height: 100px;
+            width: 495px;
+            left: 620px;
+        }
+
+        .savingThrows {
+            position: absolute;
+            top: 390px;
+            height: 130px;
+            width: 600px
+        }
+
+        .bab {
+            position: absolute;
+            top: 530px;
+            height: 50px;
+            width: 550px
+        }
+
+        .grapple {
+            position: absolute;
+            top: 580px;
+            height: 50px;
+            width: 550px
+        }
+
+        .attackBoxes {
+            position: absolute;
+            top: 655px;
+            height: 700px;
+            width: 605px;
+            overflow: auto
+        }
+
+        .equipBox {
+            position: absolute;
+            top: 2800px;
+            width: 300px;
+            height: 250px;
+            left: 0
+        }
+
+        .actionsBox {
+            position: absolute;
+            top: 2800px;
+            width: 375px;
+            height: 250px;
+            left: 735px;
+        }
+
+        .limitBox {
+            position: absolute;
+            top: 2800px;
+            width: 400px;
+            height: 250px;
+            left: 320px;
+        }
+
+        .blackBox {
+            background: black;
+            color: white;
+            text-align: center;
+            font-family: Arial Black;
+            letter-spacing: 0px;
+            border: 1px solid white;
+            font-size: 11pt;
+            text-wrap: nowrap;
+        }
+
+        .blackSmall {
+            font-size: 6pt;
+            font-family: Arial;
+            text-transform: uppercase;
+            text-wrap: nowrap;
+        }
+
+        .whiteSmall {
+            font-size: .5em;
+            font-family: Arial;
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        .whiteBox {
+            border: 2px solid black;
+            text-align: center;
+            width: 35px;
+            height: 20px;
+            padding: 0px;
+            margin: 0 4px 0px 4px;
+            background: white;
+        }
+
+        .graySquare {
+            background: darkgray;
+            width: 50px;
+        }
+
+            .graySquare .whiteBox {
+                border: none;
+            }
+
+        .border1 {
+            border: 1px solid black;
+        }
+
+        .fullBox {
+            margin: 0;
+            position: relative;
+            top: 0px;
+            margin-bottom: -6px;
+            min-width: 5px;
+            width: 21%;
+            display: inline-flex;
+            text-align: center;
+            border: 1px solid black
+        }
+
+        .bottomBox {
+            border: none;
+            border-bottom: 1px solid black;
+            min-width: 5px;
+            width: 17%;
+            display: inline-flex;
+            text-align: center;
+        }
+
+        .skillColumn {
+            width: 48px;
+        }
+
+        .xMark {
+            position: relative;
+            top: -9px;
+            left: 0px;
+            font-size: 16pt;
+            font-family: trebuchet ms;
+        }
+
+        .grayText {
+            color: lightgray;
+            font-weight: normal !important;
+        }
+
+        table td {
+            text-align: -webkit-center;
+        }
+
+        .noAlign td {
+            text-align: unset;
+        }
+
+        .details {
+            font-size: 9pt;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .tableLeft {
+            border-left: 2px solid black !important;
+        }
+
+        .tableRight {
+            border-right: 2px solid black !important;
+        }
+
+        .tableBottom {
+            border-bottom: 2px solid black !important;
+        }
+
+        .featDescTable {
+            border: 2px solid black;
+            border-collapse: collapse;
+        }
+
+            .featDescTable td {
+                border: 1px solid black;
+                text-align: left;
+            }
+
+            .featDescTable th {
+                border: 1px solid black;
+                font-weight: bold;
+                text-align: left;
+            }
+
+        .linkWindow {
+            position: absolute;
+            width: 400px;
+            max-height: 400px;
+            overflow: auto;
+            background: #ededed;
+            padding: 5px;
+            border-radius: 10px;
+            border: 1px solid black;
+            box-shadow: rgba(0, 0, 0, .5) 4px 3px 5px
+        }
+
+            .linkWindow table {
+                background: white;
+            }
+
+        .redBtn {
+            background: rgba(205,0,0,0.5);
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .greenBtn {
+            background: rgba(0,205,0,0.5);
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .showOnPrint {
+            display: none;
+        }
+
+        .AoOYes {
+            background: rgb(255,199,206);
+        }
+
+        .AoOMaybe {
+            background: rgb(255,235,156);
+        }
+
+        .AoONo {
+            background: rgb(198,239,206);
+        }
+
+        .checkedBox {
+            background: #494949;
+        }
+
+        .btn {
+            display: inline-block;
+            *display: inline;
+            /* IE7 inline-block hack */
+
+            *zoom: 1;
+            padding: 4px 12px;
+            margin-bottom: 0;
+            font-size: 14px;
+            line-height: 20px;
+            text-align: center;
+            vertical-align: middle;
+            cursor: pointer;
+            color: #333333;
+            text-shadow: 0 1px 1px rgba(255, 255, 255, 0.75);
+            background-color: #f5f5f5;
+            background-image: -moz-linear-gradient(top, #ffffff, #e6e6e6);
+            background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#ffffff), to(#e6e6e6));
+            background-image: -webkit-linear-gradient(top, #ffffff, #e6e6e6);
+            background-image: -o-linear-gradient(top, #ffffff, #e6e6e6);
+            background-image: linear-gradient(to bottom, #ffffff, #e6e6e6);
+            background-repeat: repeat-x;
+            filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffffff', endColorstr='#ffe6e6e6', GradientType=0);
+            border-color: #e6e6e6 #e6e6e6 #bfbfbf;
+            border-color: rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.25);
+            *background-color: #e6e6e6;
+            /* Darken IE7 buttons by default so they stand out more given they won't have borders */
+
+            filter: progid:DXImageTransform.Microsoft.gradient(enabled = false);
+            border: 1px solid #bbbbbb;
+            *border: 0;
+            border-bottom-color: #a2a2a2;
+            -webkit-border-radius: 4px;
+            -moz-border-radius: 4px;
+            border-radius: 4px;
+            *margin-left: .3em;
+            -webkit-box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 1px 2px rgba(0,0,0,.05);
+            -moz-box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 1px 2px rgba(0,0,0,.05);
+            box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 1px 2px rgba(0,0,0,.05);
+        }
+
+            .btn:hover,
+            .btn:active,
+            .btn.active,
+            .btn.disabled,
+            .btn[disabled] {
+                color: #333333;
+                background-color: #e6e6e6;
+                *background-color: #d9d9d9;
+            }
+
+            .btn:active,
+            .btn.active {
+                background-color: #cccccc \9;
+            }
+
+            .btn:first-child {
+                *margin-left: 0;
+            }
+
+            .btn:hover {
+                color: #333333;
+                text-decoration: none;
+                background-position: 0 -15px;
+                -webkit-transition: background-position 0.1s linear;
+                -moz-transition: background-position 0.1s linear;
+                -o-transition: background-position 0.1s linear;
+                transition: background-position 0.1s linear;
+            }
+
+            .btn:focus {
+                outline: thin dotted #333;
+                outline: 5px auto -webkit-focus-ring-color;
+                outline-offset: -2px;
+            }
+
+            .btn.active,
+            .btn:active {
+                background-image: none;
+                outline: 0;
+                -webkit-box-shadow: inset 0 2px 4px rgba(0,0,0,.15), 0 1px 2px rgba(0,0,0,.05);
+                -moz-box-shadow: inset 0 2px 4px rgba(0,0,0,.15), 0 1px 2px rgba(0,0,0,.05);
+                box-shadow: inset 0 2px 4px rgba(0,0,0,.15), 0 1px 2px rgba(0,0,0,.05);
+            }
+
+            .btn.disabled,
+            .btn[disabled] {
+                cursor: default;
+                background-image: none;
+                opacity: 0.65;
+                filter: alpha(opacity=65);
+                -webkit-box-shadow: none;
+                -moz-box-shadow: none;
+                box-shadow: none;
+            }
+
+        .btn-small {
+            padding: 0px 8px;
+            font-size: 11.9px;
+            -webkit-border-radius: 3px;
+            -moz-border-radius: 3px;
+            border-radius: 3px;
+        }
+
+            .btn-small [class^="icon-"],
+            .btn-small [class*=" icon-"] {
+                margin-top: 0;
+            }
+
+        @media print {
+            a {
+                all: unset;
+            }
+
+            .hideOnPrint {
+                display: none;
+            }
+
+            body {
+                width: unset;
+                margin: unset;
+            }
+
+            .pageBreak {
+                page-break-after: always;
+            }
+
+            .showOnPrint {
+                display: unset;
+            }
+        }
+
+        .parchment {
+            position: absolute;
+            display: flex;
+            width: 100%;
+            height: 100%;
+            box-shadow: 2px 3px 20px black, 0 0 60px #8a4d0f inset;
+            background: #fffef0;
+            filter: url(#wavy2);
+        }
+
+        .hiddenScrollbar::-webkit-scrollbar-track {
+            -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+            background-color: transparent;
+        }
+
+        .hiddenScrollbar::-webkit-scrollbar {
+            width: 10px;
+            background-color: transparent;
+        }
+
+        .hiddenScrollbar::-webkit-scrollbar-thumb {
+            background-color: rgba(0,0,0,.2);
+        }
+
+        .ink-card {
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='10'%3E%3Cpath d='M1 8 C12 6 23 9 35 7 C47 6 57 9 68 8 C80 7 89 9 99 7' fill='none' stroke='%23222' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") bottom left / 100% 10px no-repeat;
+            white-space: nowrap;
+        }
+
+        .selectInk {
+            width: 150px;
+            border: none;
+            padding: 1px;
+            font-size: .95em;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='40'%3E%3Cpath d='M2 3 C25 1 50 4 98 2 L97 37 C70 39 30 36 2 38 Z' fill='none' stroke='%23222' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+        }
+
+
+
+
+
+
+        .levelTable{
+            border-collapse: collapse;
+            width: 100%;
+        }
+        .levelTable tr{
+            border-bottom: 1px solid gray;
+        }
+        .levelTable select{
+            max-width: 120px;
+        }
+        .abilTable {
+            border-collapse: collapse;
+        }
+        .abilTable th {
+            font-size: .8em;
+            padding: 0px 6px;
+        }
+        .abilTable tr {
+            border: 1px solid gray;
+        }
+        .CharacterEditor {
+            position: relative;
+            width: 80%;
+            margin: 0 auto;
+            height: 100vh;
+            overflow: auto;
+            min-width: 600px;
+        }
+        .tdAlignRight{
+            text-align: right;
+        }
+        .closeX {
+            position: absolute;
+            top: 0px;
+            right: 5px;
+            cursor: pointer;
+            border-radius: 10px;
+            background: gray;
+            padding: 1px 5px;
+            z-index: 100;
+            width: 10px;
+            text-align: center;
+        }
+        .closeXSmall {
+            position: absolute;
+            top: 0px;
+            right: 0px;
+            cursor: pointer;
+            border-radius: 10px;
+            background: gray;
+            padding: 1px 5px;
+            z-index: 100;
+            width: 5px;
+            font-size: .7em;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div data-bind="visible: loginOpen">
+        <div id="loginView">
+            <div data-bind="visible: loggingIn" class="login-window" style="z-index: 102"></div>
+            <div class="login-window">
+                <div class="login-form">
+                    <form method="post" id="login-form" style="position: relative;">
+                        <div data-bind="visible: loggedVis">
+                            <div class="blackBox">Login</div>
+                            <div style="padding: 15px;">
+                                <table style="width: 100%;">
+                                    <tr>
+                                        <td><input data-bind="value: eml" type="email" id="email" placeholder="Email" required /></td>
+                                        <td><input data-bind="value: pswd" type="password" id="password" placeholder="Password" required /></td>
+                                    </tr>
+                                    <tr>
+                                        <td></td>
+                                        <td><button id="login-btn" class="btn" data-bind="click: submitForm">Sign In</button></td>
+                                    </tr>
+                                    <tr><td colspan="2"><p id="error-message" style="color: red;"></p></td></tr>
+                                </table>
+                            </div>
+                        </div>
+                    </form>
+                    <div data-bind="visible: selectorVis">
+                        <div class="blackBox">Select a Character</div>
+                        <div style="position: relative; padding: 15px;">
+                            <select style="width: 200px; font-size: 1.1em;" data-bind="options: characters, value: character, optionsText: 'Name'"></select>
+                            <button class="btn" data-bind="click: selectChar">Select</button>
+                        </div>
+                        <div>
+                            OR
+                        </div>
+                        <div class="blackBox">Create a New Character</div>
+                        <button class="btn" data-bind="click: newChar">Select</button>
+                        <div data-bind="text: errText"></div>
+                        <div>
+                            <button class="btn" style="float: right; margin-right: 10px;" data-bind="click: logout">Log Out</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="CharacterEditor">
+        <div data-bind="visible: newCharacter" style="font-weight: bold; font-size: 1.2em; text-align: center;">
+            New Character
+        </div>
+        <div data-bind="with: character">
+            <table style="height: 350px;">
+                <tr>
+                    <td>
+                        <table style="table-layout: fixed; width: 100%;">
+                            <tr>
+                                <td>
+                                    <table>
+                                        <tr>
+                                            <td class="tdAlignRight">Character Name: </td>
+                                            <td><input type="text" data-bind="value: $data.name" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Player: </td>
+                                            <td><input type="text" data-bind="value: $data.player" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Alignment: </td>
+                                            <td>
+                                                <select style="width: 168px;" data-bind="options: alignments, value: $data.alignment"></select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Deity: </td>
+                                            <td><input type="text" data-bind="value: $data.deity" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Age: </td>
+                                            <td><input type="text" data-bind="value: $data.age" style="width: 80px" /><select data-bind="options: ages, optionsText: 'category', value: $data.age_category" style="width: 80px; margin-left: 4px;"></select></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Gender: </td>
+                                            <td><input type="text" data-bind="value: $data.gender" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Height: </td>
+                                            <td><input type="text" data-bind="value: $data.height" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Weight: </td>
+                                            <td><input type="text" data-bind="value: $data.weight" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Eyes: </td>
+                                            <td><input type="text" data-bind="value: $data.eyes" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Hair: </td>
+                                            <td><input type="text" data-bind="value: $data.hair" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="tdAlignRight">Skin: </td>
+                                            <td><input type="text" data-bind="value: $data.skin" /></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                                <td>
+                                    <div>
+                                        <div>
+                                            <table>
+                                                <tr>
+                                                    <td>Race:</td>
+                                                    <td><select width data-bind="options: raceList().filter(rce => rce.source), value: $data.race, optionsText: 'title', event: {change: function(){changeRace($data)}}"></select></td>
+                                                </tr>
+                                            </table>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div data-bind="foreach: $data.race().special_abilities">
+                                            <div style="font-size: .8em; max-height: 300px; overflow: auto; text-align: justify;" data-bind="html: $data.description"></div>
+                                            <table data-bind="if: $data.choice">
+                                                <tbody>
+                                                    <tr data-bind="if: racialFeats().length">
+                                                        <td data-bind="">Select a Feat: <select data-bind="options: getChoiceList('feats'), value: racialFeats()[0][0], optionsCaption: 'Select a feat'"></select></td>
+                                                        <td data-bind="if: racialFeats()[0][0]">
+                                                            <table data-bind="with: self.feats().find(ft => ft.Name == racialFeats()[0][0]()).choiceItems">
+                                                                <tbody data-bind="foreach: createChoices($data)">
+                                                                    <tr data-bind="">
+                                                                        <td><span data-bind="text: $data.label"></span><select data-bind="options: options, value: racialFeats()[0][1]()[$index()]"></select></td>
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div>
+            <table style="width: 100%; table-layout: fixed;">
+                <tr>
+                    <td>
+                        <table class="abilTable">
+                            <thead>
+                                <tr>
+                                    <td colspan="11" class="blackBox">Character Abilities</td>
+                                </tr>
+                                <tr>
+                                    <th colspan="2">Ability </th>
+                                    <td> + </td>
+                                    <th>Race</th>
+                                    <td> + </td>
+                                    <th>Added</th>
+                                    <td> + </td>
+                                    <th>Age</th>
+                                    <td> = </td>
+                                    <th style="border-left: 1px solid black; border-top: 1px solid black">Score</th>
+                                    <th style="border-right: 1px solid black; border-left: 1px solid black; border-top: 1px solid black ">Mod</th>
+                                </tr>
+                            </thead>
+                            <tbody data-bind="foreach: baseAttributes">
+                                <tr>
+                                    <td data-bind="text: $data.attr"></td>
+                                    <td><input style="width: 40px;" data-bind="value: $data.score" type="number" /></td>
+                                    <td> + </td>
+                                    <td data-bind="text: $data.racial() || ''"></td>
+                                    <td> + </td>
+                                    <td data-bind="text: $data.added() || ''"></td>
+                                    <td> + </td>
+                                    <td data-bind="text: $data.age() || ''"></td>
+                                    <td> = </td>
+                                    <td style="background: darkgray; border-left: 1px solid black;" data-bind="text: (parseInt($data.score()) + parseInt($data.racial()) + parseInt($data.age()) + parseInt($data.added()))"></td>
+                                    <td style="background: darkgray; border-right: 1px solid black; border-left: 1px solid black; " data-bind="text: formatAttr((parseInt($data.score()) + parseInt($data.racial()) + parseInt($data.age()) + parseInt($data.added())), true)"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+
+
+        <div>
+            <div style="width: 100%;" class="blackBox">Classes</div>
+            <table style="width: 100%;" class="noAlign">
+                <tbody data-bind="foreach: classes">
+                    <tr>
+                        <td style="position: relative; text-align: center;" colspan="300">
+                            <span style="font-size:1.3em; font-weight: bold" data-bind="text: $data.classFeatures.title"></span> - <span data-bind="text: $data.level"></span><button class="btn" data-bind="click: removeLevel">-</button><button class="btn" data-bind="click: addLevel">+</button><div data-bind="click: function(){removeClass($index())}" class="closeX">x</div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-bind="if: $data.classFeatures.spells_type && $data.classFeatures.spells_type.split('_')[0] == 'Existing' ">
+                            <div>
+                                <div data-bind="text: function(){console.log(classes().filter(clss => clss.classFeatures.spells_type == 'Known' || clss.classFeatures.spells_type == 'Prepared'))}()"></div>
+                                <select data-bind="options: classes().filter(clss => clss.classFeatures.spells_type == 'Known' || clss.classFeatures.spells_type == 'Prepared'), value: $data.prcSpellClass()[0], optionsText: 'title', event: {change: cycleCasterLevel}"></select>
+                            </div>
+                            <div data-bind="if: $data.classFeatures.spells_type && $data.classFeatures.spells_type.split('_')[1] == '2'">
+                                <select data-bind="options: classes().filter(clss => clss.classFeatures.spells_type == 'Known' || clss.classFeatures.spells_type == 'Prepared'), value: $data.prcSpellClass()[1], optionsText: 'title'"></select>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td col data-bind="if: ($data.classFeatures.spells_type == 'Prepared' && !$data.classFeatures.prepared_all) || $data.classFeatures.spells_type == 'Known'">
+                            Spells Known/Spellbook
+                            <table style="width: 100%; table-layout: fixed;">
+                                <tbody>
+                                    <tr data-bind="foreach: $data.spellsKnown" style="vertical-align: top;">
+                                        <!-- ko if: $index() < 5 -->
+                                        <td data-bind="visible: $parent.classFeatures.spell_slots[$parent.casterLevel() - 1][$data.level] > -1">
+                                            <div style="width: 15vw; min-width: 115px;">
+                                                <div data-bind="text: $index()"></div>
+                                                <div>
+                                                    <select style="width: calc(15vw - 40px); min-width: 75px;" data-bind="options: $parent.spellList()[$index()].filter(spls => $parent.spellsKnown()[$index()].known().indexOf(spls) < 0), value: $parent.spellSelected()[$index()]"></select><button data-bind="click: function(){addSpell($index(), $parentContext.$index())}">Add</button>
+                                                </div>
+                                                <ol style="max-height: 200px; overflow: auto; width: calc(15vw - 30px); min-width: 85px; padding-inline-start: 25px;" data-bind="foreach: known">
+                                                    <li style="text-wrap: pretty; position: relative;" class="ink-card"><span data-bind="text: $data"></span><span data-bind="click: function(){removeSpell($data, $parents[1], $parentContext.$index())}" class="closeXSmall">x</span></li>
+                                                </ol>
+                                            </div>
+                                        </td>
+                                        <!-- /ko -->
+                                    </tr>
+                                    <tr data-bind="foreach: $data.spellsKnown" style="vertical-align: top;">
+                                        <!-- ko if: $index() > 4 -->
+                                        <td data-bind="visible: $parent.classFeatures.spell_slots[$parent.casterLevel() - 1][$data.level] > -1">
+                                            <div style="width: 15vw; min-width: 115px;">
+                                                <div data-bind="text: $index()"></div>
+                                                <div>
+                                                    <select style="width: calc(15vw - 40px); min-width: 75px;" data-bind="options: $parent.spellList()[$index()].filter(spls => $parent.spellsKnown()[$index()].known().indexOf(spls) < 0), value: $parent.spellSelected()[$index()]"></select><button data-bind="click: function(){addSpell($index(), $parentContext.$index())}">Add</button>
+                                                </div>
+                                                <ol style="max-height: 200px; overflow: auto; width: 15vw; min-width: 115px; padding-inline-start: 20px" data-bind="foreach: known">
+                                                    <li class="ink-card" data-bind="text: $data"></li>
+                                                </ol>
+                                            </div>
+                                        </td>
+                                        <!-- /ko -->
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div data-bind="foreach: new Array($data.level())">
+                                <table>
+                                    <thead>
+                                        <tr data-bind="visible: $parent.classFeatures.special_abilities.filter(sp => sp.level == ($index() + 1)).length > 0">
+                                            <td colspan="" style="border-bottom: 1px solid black">
+                                                <span>Level </span><span data-bind="text: $index() + 1"></span>
+                                            </td>
+                                        </tr>
+                                    </thead>
+                                    <tbody data-bind="foreach: $parent.classFeatures.special_abilities.filter(sp => sp.level == ($index() + 1))">
+                                        <tr>
+                                            <td style="position: relative;"><span class="closeX" data-bind="text: $data.visible() ? '-' : '+', click: function(){$data.visible(!$data.visible())}"></span></td>
+                                            <td><span data-bind="text: $data.title"></span></td>
+                                        </tr>
+                                        <tr>
+                                            <td></td>
+                                            <td data-bind="visible: $data.visible, html: $data.description"></td>
+                                        </tr>
+                                        <tr>
+                                            <td></td>
+                                            <td></td>
+                                            <td data-bind="if: $data.choice">
+                                                <table data-bind="foreach: $data.choices">
+                                                    <tr>
+                                                        <!-- ko if: $data.list != 'featInput'-->
+                                                        <td><span data-bind="text: $data.label"></span><select data-bind="options: options, value: $data.value"></select></td>
+                                                        <!-- /ko -->
+                                                        <!-- ko if: $data.list == 'featInput'-->
+                                                        <td data-bind="if: checkFeatOptions($parent, $index())">
+                                                            <table data-bind="with: getFeatOptions($parent, $index(), $parents[1])">
+                                                                <tbody data-bind="foreach: $data">
+                                                                    <tr>
+                                                                        <td data-bind="text: function(){console.log($parents[1])}()"></td>
+                                                                        <td><span data-bind="text: $data.label"></span><select data-bind="options: options, value: $data.value"></select></td>
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <!-- /ko -->
+                                                        <!-- ko if: $data.subChoice -->
+
+                                                        <td data-bind="if: $data.subChoice[$data.value()]">
+                                                            <table data-bind="with: createChoices($data.subChoice[$data.value()],  $parents[2], true, $parent)">
+                                                                <tbody data-bind="foreach: $data">
+                                                                    <tr data-bind="if: $data.list == 'input' ">
+                                                                        <td>
+                                                                            <span data-bind="text: $data.label"></span>
+                                                                            <input type="text" data-bind="value: $data.value" /><div data-bind="text: $data.value"></div>
+                                                                        </td>
+                                                                    </tr>
+                                                                    <tr data-bind="if: $data.list != 'input' ">
+                                                                        <!-- ko if: $data.list != 'featInput'-->
+                                                                        <td><span data-bind="text: $data.label"></span><select data-bind="options: options, value: $data.value"></select></td>
+                                                                        <!-- /ko -->
+                                                                        <!-- ko if: $data.list == 'featInput'-->
+                                                                        <td data-bind="if: checkSubFeatOptions($parent, $index())">
+                                                                            <table data-bind="with: getSubFeatOptions($parent, $index(), $parents)">
+                                                                                <tbody data-bind="foreach: $data">
+                                                                                    <tr>
+                                                                                        <td><span data-bind="text: $data.label"></span><select data-bind="options: options, value: $data.value"></select></td>
+                                                                                    </tr>
+                                                                                </tbody>
+                                                                            </table>
+                                                                        </td>
+                                                                        <!-- /ko -->
+                                                                    </tr>
+                                                                </tbody>
+                                                            </table>
+                                                        </td>
+                                                        <!-- /ko -->
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div>
+            <table style="table-layout: fixed; width: 100%; min-width: 575px;">
+                <tr>
+                    <td style="vertical-align: top;">
+                        <div>
+                            <table class="levelTable">
+                                <thead>
+                                    <tr>
+                                        <td colspan="4" class="blackBox">LEVELS</td>
+                                    </tr>
+                                    <tr>
+                                        <td>LEVEL</td>
+                                        <td>HP</td>
+                                        <td>ABILITY</td>
+                                        <td>FEAT</td>
+                                    </tr>
+                                </thead>
+                                <tbody data-bind="foreach: hps">
+                                    <tr>
+                                        <td>
+                                            <div>Lvl <span data-bind="text: $index() + 1"></span></div>
+                                        </td>
+                                        <td>
+                                            <input style="width: 30px;" type="number" data-bind="value: $data.value" />
+                                        </td>
+                                        <td>
+                                            <div data-bind="if: ($index() + 1) % 4 === 0">
+                                                <select data-bind="options: attrList, value: levelAttributes()[$index() + 1]"></select>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <div data-bind="if: ($index() + 1) % 3 === 0 || ($index() + 1) == 1">
+                                                <div data-bind="if: $index() + 1 in levelFeats()">
+                                                    <select data-bind="options: getChoiceList('feats'), value: levelFeats()[$index() + 1][0], optionsCaption: 'Select a feat'"></select>
+                                                    <div data-bind="if: levelFeats()[$index() + 1][0]">
+                                                        <table data-bind="with: feats().find(ft => ft.Name == levelFeats()[$index() + 1][0]()).choiceItems">
+                                                            <tbody data-bind="foreach: createChoices($data)">
+                                                                <tr data-bind="">
+                                                                    <td style="text-align: left;">
+                                                                        <span data-bind="text: $data.label"></span>:
+                                                                        <select data-bind="options: options, value: levelFeats()[$parentContext.$index() + 1][1]()[$index()]"></select>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </td>
+                    <td style="vertical-align: top;">
+                        <table style="width: 100%;" class="levelTable">
+                            <thead>
+                                <tr>
+                                    <td class="blackBox" colspan="2">
+                                        SKILLS
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" style="text-align: left">
+                                        <select style="max-width: unset;" data-bind="options: skills().filter(skll => checkSkill(skll)), value: skill, optionsText: 'skill'"></select><button data-bind="click: function(){addSkillPoint(skill().skill)}">Add</button>
+                                        <!--<select data-bind="options: skills().filter(skll => !skll.sub_skill), value: skill, optionsText: 'skill'"></select><select data-bind="visible: skills().filter(skll => skill() && skll.parent_skill == skill().skill).length, options: skills().filter(skll => skill() && skll.parent_skill == skill().skill), value: subSkill , optionsText: 'skill'"></select><button data-bind="click: function(){addSkillPoint(skill(), subSkill())}">Add</button>-->
+                                    </td>
+                                </tr>
+                            </thead>
+                            <tbody data-bind="foreach: skillPoints">
+                                <tr>
+                                    <td style="text-align: left">
+                                        <div data-bind="text: $data.skill"></div>
+                                    </td>
+                                    <td style="position: relative;">
+                                        <input style="width: 30px; text-align: left; margin-right: 25px; float: right;" type="number" data-bind="value: $data.score" /><span data-bind="click: removeSkillPoint" class="closeX">x</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+        <div data-bind="with: createdClass">
+            <table>
+                <thead>
+                    <tr>
+                        <td>Class: <select data-bind="value: $data.classChoice, options: self.classList().filter(cls => classes().length == 0 ? cls.type == 'Basic' : true), optionsText: 'title', optionsCaption: 'Add a class', event: {change: clearVariants}"></select></td>
+                        <td data-bind="with: $data.classChoice">
+                            <div data-bind="if: variantsList().filter(vart => vart.class == $data.id && $parent.variants().indexOf(vart) < 0).length || $parent.variants().length">
+
+                                Variants:<select data-bind="options: variantsList().filter(vart => vart.class == $data.id && $parent.variants().indexOf(vart) < 0), optionsText: 'title', value: $parent.variant"></select><button class="btn" data-bind="click: function(){self.addVariant($parent)}">Add Variant</button>
+                                <br />
+                                <div data-bind="foreach: $parent.variants">
+                                    <div data-bind="text: $data.title"></div><div data-bind="click: function(){removeVariant($index())}">x</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td><button class="btn" data-bind="click: buildClass">Add Class</button></td>
+                    </tr>
+                </thead>
+            </table>
+        </div>
+        <div>
+            <button class="btn" data-bind="click: createCharacter, text: newCharacter() ? 'Create Character' : 'Duplicate Character'"></button>
+            <button class="btn" data-bind="click: updateCharacter, visible: !newCharacter()">Update Character</button>
+
+        </div>
+    </div>
+</body>
+</html>
+<script>
+    /*
+     * 
+     * Races - 
+     * Feats - more than normal
+     * Additional Attributes 
+     * 
+     * Add age categories
+     * 
+     * Need to figure out prc spell assignments
+     *  - Ok for this, just add fields to character_classes (or classes?) for 1: if there is a spell casting class, and 2: how many. Just have it be built into the class itself
+     * 
+     * 
+     * Set up validation
+     * 
+     * Figure out how to pull data for push to database
+     * Push: 
+     * get character
+     * get race
+     * get classes
+     * get variants
+     * get special abilities inputs
+     * get feat inputs
+     * 
+     * 
+     * 
+     * Choice Lists:
+     * domains -
+     * exoiticWeapons
+     * mySpells -
+     * spellSchools - 
+     * weapons
+     * [] - 
+     * favoredEnemy - 
+     * feats -
+     * featInput -
+     * fighterFeats -
+     * myClasses - 
+     * rogueSpecialAbility -
+     * skills -
+     * wizardFeats -
+     * input !!!!
+     */
+
+    var self = this
+    var allSpellsList = {}
+    var allSpellsArray = []
+    for (var k in spellsObj) {
+        allSpellsArray.push(spellsObj[k])
+        for (var c in spellsObj[k].Level) {
+            if (!(c in allSpellsList)) {
+                allSpellsList[c] = {}
+            }
+            allSpellsList[c][k] = spellsObj[k]
+        }
+    }
+    var config = new function () {
+        this.tables = null
+    }
+    function AppModel() {
+        
+        self.allSpells = {}
+        self.spellsObjList = ko.observableArray(allSpellsArray)
+        self.spells = ko.observable(allSpellsList)
+        self.getAllSpells = function () {
+            for (var k in self.spells()) {
+                for (var s in self.spells()[k]) {
+                    self.allSpells[s] = self.spells()[k][s]
+                }
+            }
+        }()
+
+
+        console.log(self.allSpells)
+        console.log(self.spells())
+        self.loginOpen = ko.observable(false)
+        self.classes = ko.observableArray([])
+        
+        self.racialFeats = ko.observableArray([])
+        self.changeRace = function (data, initial) {
+            if (data.race()) {
+                console.log(data.race())
+                for (var a of data.race().special_abilities) {
+                    if (a.choice) {
+                        if (initial) {
+                            if (config.character_special_abilities) {
+                                var sa = config.character_special_abilities.find(sp => a.id == sp.special_ability)
+                                console.log(sa)
+                                self.racialFeats.push([ko.observable(sa.choice_data[0]), ko.observableArray(sa.choice_data[1])])
+                            }
+                            else {
+                                self.racialFeats.push([ko.observable(), ko.observableArray([])])
+                            }
+                        } else {
+                            self.racialFeats.push([ko.observable(), ko.observableArray([])])
+                        }
+                    }
+                }
+            }
+        }
+        self.newCharacter = ko.observable(true)
+        if (config.character) {
+            self.newCharacter(false)
+        }
+        self.createCharacter = new function () {
+            if (config.character) {
+                this.name = ko.observable(config.character.Name)
+                this.player = ko.observable(config.character.Player)
+                this.race = ko.observable(config.tables.races.find(rc => rc.id == config.character.Race))//Fix
+                this.alignment = ko.observable(config.character.Alignment)
+                this.deity = ko.observable(config.character.Deity)
+                this.age = ko.observable(config.character.Age)
+                this.age_category = ko.observable(config.tables.ages.find(ac => ac.id == config.character.ageCategory))//Fix
+                this.gender = ko.observable(config.character.Gender)
+                this.height = ko.observable(config.character.Height)
+                this.weight = ko.observable(config.character.Weight)
+                this.eyes = ko.observable(config.character.Eyes)
+                this.hair = ko.observable(config.character.Hair)
+                this.skin = ko.observable(config.character.Skin)
+            } else {
+                this.name = ko.observable()
+                this.player = ko.observable()
+                this.race = ko.observable()
+                this.alignment = ko.observable()
+                this.deity = ko.observable()
+                this.age = ko.observable()
+                this.age_category = ko.observable()
+                this.gender = ko.observable()
+                this.height = ko.observable()
+                this.weight = ko.observable()
+                this.eyes = ko.observable()
+                this.hair = ko.observable()
+                this.skin = ko.observable()
+            }
+        }
+        self.character = self.createCharacter
+        self.changeRace(self.character, true)
+        self.ages = ko.observableArray(config.tables.ages)
+        self.attrList = ko.observable([
+            'STR', 'DEX', 'CON', 'INT', 'WIS', 'CHA', 'Skip'
+        ])
+        self.totalLvl = ko.computed(function () {
+            var totalLvl = 0
+            for (c of self.classes()) {
+                totalLvl += c.level()
+            }
+            console.log(totalLvl)
+            return totalLvl
+        })
+        
+        
+        self.levelFeats = ko.computed(function () {
+            if (self.levelFeats) {
+                var obj = self.levelFeats()
+                for (var k in obj) {
+                    if (parseInt(k) > self.totalLvl()) {
+                        delete obj[k]
+                    }
+                }
+                if (self.totalLvl() > 0 && self.totalLvl() % 3 === 0 || self.totalLvl() == 1) {
+                    obj[self.totalLvl()] = [ko.observable(), ko.observableArray([])]
+                }
+                console.log(obj)
+                return obj
+            } else {
+                if (config.character) {
+                    z = 0
+                    var obj = {}
+                    for (k in config.character.level_feats) {
+                        console.log(config.character.level_feats[k])
+                        if (config.character.level_feats[k]) {
+                            obj[k] = [ko.observable(config.character.level_feats[k].feat), ko.observableArray(config.character.level_feats[k].choice_data)]
+                        } else {
+                            obj[k] = [ko.observable(), ko.observableArray([])]
+                        }
+                    }
+                    return obj
+                }
+                if (self.totalLvl() > 0 && self.totalLvl() % 3 === 0 || self.totalLvl() == 1) {
+                    var obj = {}
+                    obj[self.totalLvl()] = [ko.observable(), ko.observableArray([])]
+                    return obj
+                }
+            }
+            return {}
+        })
+        self.levelAttributes = ko.computed(function () {
+            if (self.levelAttributes) {
+                var obj = self.levelAttributes()
+                console.log(obj)
+                for (var k in obj) {
+                    if (parseInt(k) > self.totalLvl()) {
+                        delete obj[k]
+                    }
+                }
+                if (self.totalLvl() > 0 && self.totalLvl() % 4 === 0) {
+                    obj[self.totalLvl()] = ko.observable()
+                }
+                return obj
+            } else {
+                if (config.character) {
+                    z = 0
+                    var obj = {}
+                    for (k in config.character.level_abilities) {
+                        obj[k] = ko.observable(config.character.level_abilities[k])
+                    }
+                    return obj
+                }
+                if (self.totalLvl() > 0 && self.totalLvl() % 4 === 0) {
+                    var obj = {}
+                    obj[self.totalLvl()] = ko.observable()
+                    return obj
+                }
+            }
+            return {}
+        })
+        self.feats = ko.observableArray(config.tables.Feats)
+        self.baseAttributes = ko.observableArray([
+            {
+                'attr': 'STR',
+                'score': ko.observable(config.character ? config.character.baseSTR: 10),
+                'added': ko.computed(function () {
+                    val = 0
+                    if (self.levelAttributes()) {
+                        for (var k in self.levelAttributes()) {
+                            console.log(self.levelAttributes()[k])
+                            if (self.levelAttributes()[k]() == 'STR') {
+                                val += 1
+                            }
+                        }
+                    }
+                    return val
+                }),
+                'racial': ko.computed(function () {
+                    if (self.character.race()) {
+                        return self.character.race().abilities_adjust['STR']
+                    }
+                }),
+                'age': ko.computed(function () {
+                    if (self.character.age_category()) {
+                        return self.character.age_category().STR
+                    }
+                })
+            },
+            {
+                'attr': 'DEX',
+                'score': ko.observable(config.character ? config.character.baseDEX : 10),
+                'added': ko.computed(function () {
+                    val = 0
+                    if (self.levelAttributes()) {
+                        for (var k in self.levelAttributes()) {
+                            if (self.levelAttributes()[k]() == 'DEX') {
+                                val += 1
+                            }
+                        }
+                    }
+                    return val
+                }),
+                'racial': ko.computed(function () {
+                    if (self.character.race()) {
+                        return self.character.race().abilities_adjust['DEX']
+                    }
+                }),
+                'age': ko.computed(function () {
+                    if (self.character.age_category()) {
+                        return self.character.age_category().DEX
+                    }
+                })
+            },
+            {
+                'attr': 'CON',
+                'score': ko.observable(config.character ? config.character.baseCON : 10),
+                'added': ko.computed(function () {
+                    val = 0
+                    if (self.levelAttributes()) {
+                        for (var k in self.levelAttributes()) {
+                            if (self.levelAttributes()[k]() == 'CON') {
+                                val += 1
+                            }
+                        }
+                    }
+                    return val
+                }),
+                'racial': ko.computed(function () {
+                    if (self.character.race()) {
+                        return self.character.race().abilities_adjust['CON']
+                    }
+                }),
+                'age': ko.computed(function () {
+                    if (self.character.age_category()) {
+                        return self.character.age_category().CON
+                    }
+                })
+            },
+            {
+                'attr': 'INT',
+                'score': ko.observable(config.character ? config.character.baseINT : 10),
+                'added': ko.computed(function () {
+                    val = 0
+                    if (self.levelAttributes()) {
+                        for (var k in self.levelAttributes()) {
+                            if (self.levelAttributes()[k]() == 'INT') {
+                                val += 1
+                            }
+                        }
+                    }
+                    return val
+                }),
+                'racial': ko.computed(function () {
+                    if (self.character.race()) {
+                        return self.character.race().abilities_adjust['INT']
+                    }
+                }),
+                'age': ko.computed(function () {
+                    if (self.character.age_category()) {
+                        return self.character.age_category().INT
+                    }
+                })
+            },
+            {
+                'attr': 'WIS',
+                'score': ko.observable(config.character ? config.character.baseWIS : 10),
+                'added': ko.computed(function () {
+                    val = 0
+                    if (self.levelAttributes()) {
+                        for (var k in self.levelAttributes()) {
+                            if (self.levelAttributes()[k]() == 'WIS') {
+                                val += 1
+                            }
+                        }
+                    }
+                    return val
+                }),
+                'racial': ko.computed(function () {
+                    if (self.character.race()) {
+                        return self.character.race().abilities_adjust['WIS']
+                    }
+                }),
+                'age': ko.computed(function () {
+                    if (self.character.age_category()) {
+                        return self.character.age_category().WIS
+                    }
+                })
+            },
+            {
+                'attr': 'CHA',
+                'score': ko.observable(config.character ? config.character.baseCHA : 10),
+                'added': ko.computed(function () {
+                    val = 0
+                    if (self.levelAttributes()) {
+                        for (var k in self.levelAttributes()) {
+                            if (self.levelAttributes()[k]() == 'CHA') {
+                                val += 1
+                            }
+                        }
+                    }
+                    return val
+                }),
+                'racial': ko.computed(function () {
+                    if (self.character.race()) {
+                        return self.character.race().abilities_adjust['CHA']
+                    }
+                }),
+                'age': ko.computed(function () {
+                    if (self.character.age_category()) {
+                        return self.character.age_category().CHA
+                    }
+                })
+            },
+        ])
+        self.raceList = ko.observableArray(config.tables.races.sort((a, b) => a.title.localeCompare(b.title)))
+        self.formatAttr = function (value, pos) {
+            console.log(value)
+            if (value) {
+                var calc = (value - 10) / 2
+                if (calc >= 0) {
+                    if (pos) {
+                        return '+' + Math.floor(calc)
+                    } else {
+                        return Math.floor(calc)
+                    }
+                } else {
+                    return - Math.ceil(Math.abs(calc))
+                }
+            } else {
+                return ''
+            }
+        }
+        self.createClass = function () {
+            var obj = {}
+            obj.classChoice = ko.observable()
+            obj.thisClass = ko.observable()
+            obj.level = ko.observable(1)
+            obj.variant = ko.observable()
+            obj.variants = ko.observableArray([])//So get all of them and then filter based on class
+            obj.choices = ko.observableArray([])
+            obj.spellsKnown = self.createSpellsKnown()
+            obj.casterLevel = ko.observable()
+            obj.prcSpellClass = ko.observableArray([])
+            obj.title = ko.observable()
+            console.log(obj)
+            return obj
+        }
+        self.clearClass = function () {
+            self.createdClass(null)
+            self.createdClass(self.createClass())
+            self.createdClass().level(1)
+            self.createdClass().variant(null)
+            self.createdClass().variants([])
+            self.createdClass().choices([])
+        }
+        self.removeLevel = function (data) {
+            data.level(data.level() - 1)
+        }
+        self.addLevel = function (data) {
+            data.level(data.level() + 1)
+        }
+        self.test = function (input) {
+            console.log(input)
+        }
+        self.createSpellsKnown = function (existing) {
+            if (existing) {
+                return ko.observableArray([
+                    {
+                        level: 0,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[0])
+                    },
+                    {
+                        level: 1,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[1])
+                    },
+                    {
+                        level: 2,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[2])
+                    },
+                    {
+                        level: 3,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[3])
+                    },
+                    {
+                        level: 4,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[4])
+                    },
+                    {
+                        level: 5,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[5])
+                    },
+                    {
+                        level: 6,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[6])
+                    },
+                    {
+                        level: 7,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[7])
+                    },
+                    {
+                        level: 8,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[8])
+                    },
+                    {
+                        level: 9,
+                        options: ko.observableArray([]),
+                        selected: ko.observable(),
+                        known: ko.observableArray(existing[9])
+                    },
+                ])
+            }
+            return ko.observableArray([
+                {
+                    level: 0,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+                {
+                    level: 1,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+                {
+                    level: 2,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+                {
+                    level: 3,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+                {
+                    level: 4,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+                {
+                    level: 5,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+                {
+                    level: 6,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+                {
+                    level: 7,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+                {
+                    level: 8,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+                {
+                    level: 9,
+                    options: ko.observableArray([]),
+                    selected: ko.observable(),
+                    known: ko.observableArray([])
+                },
+            ])
+        }
+        self.spellListLUT = {
+            'Wizard': 'Wizard',
+            'Wizard - Imbued Staff, Conjurer': 'Wizard',
+            'Sorcerer': 'Wizard',
+            'Duskblade': 'Duskblade',
+            'Beguiler': 'Beguiler',
+            'Cleric': 'Cleric',
+            'Cloistered Cleric': 'Cleric',
+            'Ranger': 'Ranger',
+            'Sorcerer - Imbued Staff': 'Wizard',
+            'Druid': 'Druid',
+            'Paladin': 'Paladin',
+            'Bard': 'Bard'
+        }
+        self.getChoiceList = function (list, Class) {
+            console.log(Class)
+            console.log(list)
+            var outList = []
+            if (list == 'domains') {
+                for (var d of config.tables.domains) {
+                    outList.push(d.title)
+                }
+            }
+            if (list == 'spellSchools') {
+                outList = [
+                    "Abjuration",
+                    "Conjuration",
+                    "Divination",
+                    "Enchantment",
+                    "Evocation",
+                    "Illusion",
+                    "Necromancy",
+                    "Transmutation"
+                ]
+            } if (list == 'favoredEnemy') {
+                outList = [
+                    "Aberration",
+                    "Animal",
+                    "Construct",
+                    "Dragon",
+                    "Elemental",
+                    "Fey",
+                    "Giant",
+                    "Humanoid (Aquatic)",
+                    "Humanoid (Dwarf)",
+                    "Humanoid (Elf)",
+                    "Humanoid (Goblinoid)",
+                    "Humanoid (Gnoll)",
+                    "Humanoid (Gnome)",
+                    "Humanoid (Halfling)",
+                    "Humanoid (Human)",
+                    "Humanoid (Orc)",
+                    "Humanoid (Reptilian)",
+                    "Magical Beast",
+                    "Monstrous Humanoid",
+                    "Ooze",
+                    "Outsider (Air)",
+                    "Outsider (Chaotic)",
+                    "Outsider (Earth)",
+                    "Outsider (Evil)",
+                    "Outsider (Fire)",
+                    "Outsider (Good)",
+                    "Outsider (Lawful)",
+                    "Outsider (Native)",
+                    "Outsider (Water)",
+                    "Plant",
+                    "Undead",
+                    "Vermin"
+                ]
+            }
+            if (list == 'feats') {
+                for (var d of config.tables.Feats) {
+                    outList.push(d.Name)
+                }
+                outList.sort()
+            }
+            if (list == 'weapons') {
+                for (var d of config.tables.weapons) {
+                    outList.push(d.title)
+                }
+                outList.sort()
+            }
+            if (list == 'exoticWeapons') {
+                for (var d of config.tables.weapons.filter(weap => weap.exotic == true)) {
+                    outList.push(d.title)
+                }
+                outList.sort()
+            }
+            if (list == 'fighterFeats') {
+                for (var d of config.tables.Feats.filter(fts => fts.fighter_feat)) {
+                    outList.push(d.Name)
+                }
+                outList.sort()
+            }
+            if (list == 'wizardFeats') {
+                for (var d of config.tables.Feats.filter(fts => (fts.metamagic_feat || fts.creation_feat || fts.Name == 'Spell Focus'))) {
+                    outList.push(d.Name)
+                }
+                outList.sort()
+            }
+            if (list == 'allSpells') {
+                for (var s of self.spellsObjList()) {
+                    outList.push(s.Name)
+                }
+                outList.sort()
+            }
+            if (list == 'myClasses') {
+                for (var c of self.classes()) {
+                    outList.push(c.classFeatures.title)
+                }
+                outList.sort()
+            }
+            if (list == 'mySpells') {
+                if (Class) {
+                    outList = structuredClone(Class.allSpellsKnown())
+                    outList.sort()
+                }
+            }
+            if (list.includes('mySpells__')) {
+                if (Class) {
+                    lvl = parseInt(list.split('__')[1])
+                    outList = structuredClone(Class.spellsKnown()[lvl].known())
+                }
+            }
+            if (list == 'rogueSpecialAbility') {
+                outList = [
+                    "Crippling Strike",
+                    "Defensive Roll",
+                    "Improved Evasion",
+                    "Opportunist",
+                    "Skill Mastery",
+                    "Slippery Mind",
+                    "Feat"
+                ]
+            }
+            if (list == 'skills') {
+                outList = []
+                console.log(self.skills())
+                for (var sk of self.skills()) {
+                    outList.push(sk.skill)
+                }
+                outList.sort()
+            }
+            return ko.observableArray(outList)
+        }
+        self.createChoices = function (data, Class, subChoices, specialAbility) {
+            //I guinuinely don't know. I'll have to figure out how to pull the special ability. I suspect I need to loop through different contingencies. 
+            console.log(Class)
+            console.log(data)
+            console.log(specialAbility)
+            if (data) {
+                if (data.properties.add && data.properties.add.subChoice) {
+                    var subChoice = data.properties.add.subChoice
+                } else {
+                    var subChoice = null
+                }
+                this.choices = ko.observableArray([])
+                if (data.count == 1) {
+                    if (Array.isArray(data.list)) {
+                        var options = ko.observableArray(data.list)
+                        var val = ko.observable()
+                    } else {
+                        var options = self.getChoiceList(data.list, Class)
+                        var val = ko.observable()
+                    }
+                    this.choices.push({ options: options, value: val, label: data.listTitle, list: data.list, subChoice: subChoice })
+                } else {
+                    for (var li in data.list) {
+                        if (Array.isArray(data.list[li])) {
+                            var options = ko.observableArray(data.list[li])
+                            var val = ko.observable()
+                        } else {
+                            var options = self.getChoiceList(data.list[li], Class)
+                            var val = ko.observable()
+                        }
+                        this.choices.push({ options: options, value: val, label: data.listTitle[li], list: data.list[li], subChoice: subChoice })
+                    }
+                }
+                console.log(this.choices())
+                if (subChoices) {
+                    if (self.subChoices().length) {
+                        for (subC in self.subChoices()) {
+                            if (self.subChoices()[subC].specialAbilityID == specialAbility.id) {
+                                console.log(self.subChoices()[subC])
+                                if (self.subChoices()[subC].choices.length == this.choices().length) {
+                                    for (var SC in self.subChoices()[subC].choices) {
+                                        if (self.subChoices()[subC].choices[SC].label != this.choices()[SC].label) {
+                                            console.log('Replace')
+                                            self.subChoices.remove(sc => sc.specialAbilityID == specialAbility.id)
+                                            self.subChoices.push({
+                                                choices: this.choices(),
+                                                specialAbilityID: specialAbility.id
+                                            })
+                                        }
+                                    }
+                                } else {
+                                    console.log('Remove')
+                                    self.subChoices.remove(sc => sc.specialAbilityID == specialAbility.id)
+                                    self.subChoices.push({
+                                        choices: this.choices(),
+                                        specialAbilityID: specialAbility.id
+                                    })
+                                }
+                            } else {
+                                console.log('Add')
+                                var add = true
+                            }
+                        }
+                    } else {
+                        console.log('Add')
+                        self.subChoices.push({
+                            choices: this.choices(),
+                            specialAbilityID: specialAbility.id
+                        })
+                    }
+                    if (add) {
+                        self.subChoices.push({
+                            choices: this.choices(),
+                            specialAbilityID: specialAbility.id
+                        })
+                    }
+                    //self.subChoices.remove(sc => sc.specialAbilityID == specialAbility.id)
+                    //console.log('yess!!')
+                    //self.subChoices.push({
+                    //    choices: this.choices(), 
+                    //    specialAbilityID: specialAbility.id
+                    //})
+                    console.log(self.subChoices())
+                    console.log(specialAbility.id)
+                    console.log(self.subChoices()[0].choices[0].value())
+                    var out = self.subChoices().find(sc => sc.specialAbilityID == specialAbility.id).choices
+                    console.log(out)
+                    return out
+                }
+            }
+            return this.choices
+        }
+
+        self.subChoices = ko.observableArray([])
+        self.subChoices.subscribe(function (changes) {
+            changes.forEach(function (change) {
+                console.log(change)
+                if (change.status === 'added') {
+                    console.log('Added item:', change.value, 'at index:', change.index);
+                    //console.log(change.value.choices[1].value())
+                    // Run your custom logic here
+                }
+            });
+        }, null, 'arrayChange');
+
+        self.casterLevelTrigger = ko.observable(0);
+        self.cycleCasterLevel = function () {
+            self.casterLevelTrigger(
+                self.casterLevelTrigger() + 1
+            );
+        };
+        self.buildExistingClass = function () {
+            console.log(config.character_classes)
+            for (cl of config.character_classes) {
+                var thisClass = structuredClone(config.tables.Classes.find(cla => cla.id == cl.classFK))
+                var allList = []
+                var list = []
+                var sel = []
+                thisClass.special_abilities.sort((a, b) => a.level - b.level)
+                if ((thisClass.spells_type == 'Prepared' && !thisClass.prepared_all) || thisClass.spells_type == 'Known') {
+                    var classSpells = self.spells()[self.spellListLUT[thisClass.title]]
+                    console.log(self.spellListLUT[thisClass.title])
+                    var x = 0
+                    while (x <= 9) {
+                        var subList = []
+                        list.push(subList)
+                        sel.push(ko.observable())
+                        x += 1
+                    }
+                    for (var s in classSpells) {
+                        list[classSpells[s].Level[self.spellListLUT[thisClass.title]]].push(classSpells[s].Name)
+                    }
+                    for (l in list) {
+                        list[l].sort()
+                    }
+                    console.log(list)
+                } else {
+                    if (thisClass.title in self.spells()) {
+                        for (var s in self.spells()[thisClass.title]) {
+                            allList.push(self.spells()[thisClass.title][s].Name)
+                        }
+                    }
+                }
+                charvarnts = []
+                var varnts = config.character_variants.filter(varnt => varnt.character_class == cl.id)
+                console.log(varnts)
+                for (v of varnts) {
+                    charvarnts.push(config.tables.variants.find(vt => v.variant == vt.id))
+                }
+                for (var variant of charvarnts) {
+                    console.log(variant)
+                    if (variant.class_bab) {
+                        thisClass.bab = variant.class_bab
+                    }
+                    if (variant.class_saves) {
+                        thisClass.saves = variant.class_saves
+                    }
+                    if (variant.class_proficiencies) {
+                        thisClass.proficiencies = variant.class_proficiencies
+                    }
+                    if (variant.class_skills) {
+                        thisClass.skills = variant.class_skills
+                    }
+                    if (variant.hit_dice) {
+                        thisClass.hit_dice = variant.hit_dice
+                    }
+                    console.log(variant.special_abilities_remove)
+                    for (var r of (variant.special_abilities_remove || [])) {
+                        console.log(thisClass.special_abilities)
+                        console.log(r)
+                        var indx = thisClass.special_abilities.findIndex(sa => sa.id == r)
+                        if (indx > -1) {
+                            console.log(indx)
+                            thisClass.special_abilities.splice(indx, 1)
+                        }
+                    }
+                    for (var a of (variant.special_abilities_add || [])) {
+                        thisClass.special_abilities.push(a)
+                    }
+                }
+
+                var obj = {
+                    classFeatures: thisClass,
+                    level: ko.observable(cl.level),
+                    variants: charvarnts,
+                    spellsKnown: self.createSpellsKnown(cl.spellsKnown),
+                    spellList: ko.observableArray(list),
+                    spellSelected: ko.observableArray(sel),
+                    allSpellsKnown: ko.observableArray(allList),
+                    prcSpellClass: ko.observableArray([]),
+                    title: ko.observable(thisClass.title),
+                    id: cl.id
+                }
+                
+                console.log(cl.prcSpellClass)
+                if (cl.prcSpellClass) {
+                    for (item of cl.prcSpellClass) {
+                        obj.prcSpellClass.push(self.classes().find(cla => cla.classFeatures.id == item))
+                    }
+                }
+                for (var sp of obj.classFeatures.special_abilities) {
+                    sp.visible = ko.observable(false)
+                    if (sp.choice) {
+                        console.log(sp)
+                        sp.choices = self.createChoices(sp.choice_items, obj)
+                        var choice_data = config.character_special_abilities.find(csa => csa.special_ability == sp.id)
+                        console.log(choice_data)
+                        if (choice_data) {
+                            console.log(sp.choices())
+                            for (var spc in sp.choices()) {
+                                console.log(sp.choices()[spc])
+                                console.log(spc)
+                                if (Array.isArray(sp.choices()[spc])) {
+                                    console.log('Array')
+                                    for (var subSp in sp.choices()[spc]) {
+                                        console.log(sp.choices()[spc][subsp])
+                                        sp.choices()[spc][subsp].value(choice_data.choice_data[spc][subSp])
+                                    }
+                                } else {
+                                    sp.choices()[spc].value(choice_data.choice_data[spc])
+                                }
+                            }
+                        }
+                    }
+                }
+                obj.casterLevel = ko.computed(function () {
+
+                    self.casterLevelTrigger()
+                    var lev = 0
+                    console.log(this)
+                    for (var c of self.classes()) {
+                        console.log(c.prcSpellClass())
+                        if (c.prcSpellClass() && c.prcSpellClass().length) {
+                            if (c.prcSpellClass()[0]) {
+                                console.log(c.prcSpellClass()[0].title())
+                                console.log(this.title())
+                                if (c.prcSpellClass().findIndex(prc => prc.title() == this.title()) > -1) {
+                                    console.log(c.classFeatures)
+                                    x = 0
+                                    while (x < c.level()) {
+                                        if (c.classFeatures.spell_slots[x]) {
+                                            lev += 1
+                                        }
+                                        x += 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    console.log(this.level())
+                    console.log(this.level() + lev)
+                    return this.level() + lev
+                }, obj)
+                console.log(obj)
+                console.log(obj.level())
+                console.log(obj.spellList())
+                console.log(obj.spellSelected())
+                console.log(obj.allSpellsKnown())
+                console.log(obj.prcSpellClass())
+                console.log(obj.title())
+                //self.classList.push(obj)
+                self.classes.push(obj)
+            }
+            console.log(self.subChoices())
+        }
+        if (config.character_classes) {
+            self.buildExistingClass()
+        }
+        
+        self.buildClass = function () {
+            self.createdClass().thisClass(structuredClone(ko.toJS(self.createdClass().classChoice())))
+            console.log(self.createdClass().thisClass())
+            for (var variant of self.createdClass().variants()) {
+                console.log(variant)
+                if (variant.class_bab) {
+                    self.createdClass().thisClass().bab = variant.class_bab
+                }
+                if (variant.class_saves) {
+                    self.createdClass().thisClass().saves = variant.class_saves
+                }
+                if (variant.class_proficiencies) {
+                    self.createdClass().thisClass().proficiencies = variant.class_proficiencies
+                }
+                if (variant.class_skills) {
+                    self.createdClass().thisClass().skills = variant.class_skills
+                }
+                if (variant.hit_dice) {
+                    self.createdClass().thisClass().hit_dice = variant.hit_dice
+                }
+                console.log(variant.special_abilities_remove)
+                for (var r of (variant.special_abilities_remove || [])) {
+                    console.log(self.createdClass().thisClass().special_abilities)
+                    console.log(r)
+                    var indx = self.createdClass().thisClass().special_abilities.findIndex(sa => sa.id == r)
+                    if (indx > -1) {
+                        console.log(indx)
+                        self.createdClass().thisClass().special_abilities.splice(indx, 1)
+                    }
+                }
+                for (var a of (variant.special_abilities_add || [])) {
+                    self.createdClass().thisClass().special_abilities.push(a)
+                }
+            }
+            var allList = []
+            self.createdClass().thisClass().special_abilities.sort((a, b) => a.level - b.level)
+            if ((self.createdClass().thisClass().spells_type == 'Prepared' && !self.createdClass().thisClass().prepared_all) || self.createdClass().thisClass().spells_type == 'Known') {
+                var classSpells = self.spells()[self.spellListLUT[self.createdClass().thisClass().title]]
+                console.log(self.spellListLUT[self.createdClass().thisClass().title])
+                var x = 0
+                var list = []
+                var sel = []
+                while (x <= 9) {
+                    var subList = []
+                    list.push(subList)
+                    sel.push(ko.observable())
+                    x += 1
+                }
+                for (var s in classSpells) {
+                    list[classSpells[s].Level[self.spellListLUT[self.createdClass().thisClass().title]]].push(classSpells[s].Name)
+                }
+                for (l in list) {
+                    list[l].sort()
+                }
+                console.log(list)
+            } else {
+                if (self.createdClass().thisClass().title in self.spells()) {
+                    for (var s in self.spells()[self.createdClass().thisClass().title]) {
+                        allList.push(self.spells()[self.createdClass().thisClass().title][s].Name)
+                    }
+                }
+            }
+            console.log(self.createdClass().thisClass())
+            var obj = {
+                classFeatures: self.createdClass().thisClass(),
+                level: ko.observable(1),
+                variants: self.createdClass().variants(),
+                spellsKnown: self.createSpellsKnown(),
+                spellList: ko.observableArray(list),
+                spellSelected: ko.observableArray(sel),
+                allSpellsKnown: ko.observableArray(allList),
+                prcSpellClass: ko.observableArray([]),
+                title: ko.observable(self.createdClass().thisClass().title),
+                id: null
+            }
+            obj.casterLevel = ko.computed(function () {
+                self.casterLevelTrigger()
+                console.log(this)
+                var lev = 0
+                for (var c of self.classes()) {
+                    console.log(c.prcSpellClass())
+                    if (c.prcSpellClass().length && c.prcSpellClass()[0] && c.prcSpellClass().findIndex(prc => prc.title() == this.title()) > -1) {
+                        console.log(c.classFeatures)
+                        x = 0
+                        while (x < c.level()) {
+                            if (c.classFeatures.spell_slots[x]) {
+                                lev += 1
+                            }
+                            x += 1
+                        }
+                    }
+                }
+                console.log(this.level())
+                console.log(this.level() + lev)
+                return this.level() + lev
+            }, obj)
+            for (var sp of obj.classFeatures.special_abilities) {
+                sp.visible = ko.observable(false)
+                if (sp.choice) {
+                    sp.choices = self.createChoices(sp.choice_items, obj)
+                }
+            }
+            console.log(obj.casterLevel())
+            self.classes.push(obj)
+            self.createdClass().classChoice(undefined)
+            console.log(self.classes())
+        }
+        
+        self.updateSpellsKnown = function (spell, lvl, remove) {
+            console.log(spell)
+            for (var c of self.classes()) {
+                for (var sp of c.classFeatures.special_abilities) {
+                    if (sp.choice) {
+                        for (var ch of sp.choices()) {
+                            console.log(ch)
+                            if (Array.isArray(ch)) {
+                                for (var chA of ch) {
+                                    if (chA.list == 'mySpells') {
+                                        if (remove) {
+                                            chA.options.remove(spell)
+                                        } else {
+                                            chA.options.push(spell)
+                                        }
+                                        chA.options.sort()
+                                    } else {
+                                        console.log(chA)
+                                        if (chA.list.includes('mySpells__')) {
+                                            if (lvl == parseInt(chA.list.split('__')[1])) {
+                                                if (remove) {
+                                                    chA.options.remove(spell)
+                                                } else {
+                                                    chA.options.push(spell)
+                                                }
+                                                chA.options.sort()
+                                            }
+                                        }
+                                    }
+                                }
+                            } else {
+                                if (ch.list == 'mySpells') {
+                                    if (remove) {
+                                        ch.options.remove(spell)
+                                    } else {
+                                        ch.options.push(spell)
+                                    }
+                                    ch.options.sort()
+                                } else {
+                                    if (ch.list.includes('mySpells__')) {
+                                        if (lvl == parseInt(ch.list.split('__')[1])) {
+                                            if (remove) {
+                                                ch.options.remove(spell)
+                                            } else {
+                                                ch.options.push(spell)
+                                            }
+                                            ch.options.sort()
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        self.checkFeatOptions = function (grp, index) {
+            console.log(grp)
+            console.log(index)
+            console.log(grp.choices()[0].value())
+            console.log(grp.choices()[index - 1].value())
+            console.log(grp.choices())
+            console.log(config.tables.Feats.find(ft => ft.Name == grp.choices()[index - 1].value()).choice)
+            return config.tables.Feats.find(ft => ft.Name == grp.choices()[index - 1].value()).choice
+        }
+        self.checkSubFeatOptions = function (grp, index) {
+            console.log(grp[index - 1].value())
+            console.log(index)
+            return config.tables.Feats.find(ft => ft.Name == grp[index - 1].value()).choice
+        }
+        self.getFeatOptions = function (grp, index, Class) {
+            console.log(grp)
+            console.log(grp.choices())
+            console.log(config.tables.Feats.find(ft => ft.Name == grp.choices()[index - 1].value()))
+            var data = config.tables.Feats.find(ft => ft.Name == grp.choices()[index - 1].value()).choiceItems
+            console.log(data)
+            var cs = self.createChoices(data, Class)
+            if (config.character_special_abilities) {
+                var sa = config.character_special_abilities.find(spa => spa.special_ability == grp.id)
+                console.log(sa.choice_data[index])
+                console.log(cs())
+                for (var csd in cs()) {
+                    cs()[csd].value(sa.choice_data[index][csd])
+                }
+            }
+            grp.choices()[index] = cs()
+            console.log(cs())
+            return cs
+            //return self.getChoiceList(config.tables.Feats.find(ft => ft.Name == grp.choices()[index - 1].value()).choiceItems.list, Class)
+        }
+        self.getSubFeatOptions = function (grp, index, parents) {
+            var Class = parents[3]
+            console.log(self.subChoices().find(sc => sc.specialAbilityID == parents[2].id))
+            console.log(parents)
+            console.log(index)
+            console.log(grp)
+            console.log(Class)
+            console.log(config.tables.Feats.find(ft => ft.Name == grp[index - 1].value()))
+            var data = config.tables.Feats.find(ft => ft.Name == grp[index - 1].value()).choiceItems
+            console.log(data)
+            var cs = self.createChoices(data, Class)
+            console.log(cs())
+            grp[index] = cs()
+            if (self.subChoices().find(sc => sc.specialAbilityID == parents[2].id)) {
+                self.subChoices().find(sc => sc.specialAbilityID == parents[2].id).choiceData = cs
+            }
+            //I need to be able to write to self.subclasses and set the output there, then I can pull it.
+            return grp[index]
+            //return self.subChoices().find(sc => sc.specialAbilityID == parents[2].id).choiceData
+            //return self.getChoiceList(config.tables.Feats.find(ft => ft.Name == grp.choices()[index - 1].value()).choiceItems.list, Class)
+        }
+
+        self.addSpell = function (index, classIndex) {
+            self.updateSpellsKnown(self.classes()[classIndex].spellSelected()[index](), index)
+            console.log(classIndex)
+            console.log(self.classes()[classIndex])
+            console.log(self.classes()[classIndex].spellSelected()[index]())
+            self.classes()[classIndex].spellsKnown()[index].known.push(self.classes()[classIndex].spellSelected()[index]())
+            self.classes()[classIndex].allSpellsKnown.push(self.classes()[classIndex].spellSelected()[index]())
+        }
+        self.addVariant = function (data) {
+            data.variants.push(data.variant())
+            console.log(data.variants())
+        }
+        self.clearVariants = function (data) {
+            console.log(data)
+            console.log()
+            data.variant(null)
+            data.variants([])
+        }
+        self.removeVariant = function (data) {
+            console.log(data)
+            self.createdClass().variants.splice(data, 1)
+        }
+        self.removeClass = function (data) {
+            console.log(data)
+            console.log(self.classes()[data])
+            self.clearVariants(self.createdClass())
+            self.classes.splice(data, 1)
+            self.clearClass()
+            //self.createdClass(new self.createClass())
+        }
+        
+        
+        
+        self.createdClass = ko.observable(self.createClass())
+        console.log(config)
+        console.log(config.tables.Classes)
+        self.skills = ko.observableArray(config.tables.skills)
+        self.weapons = ko.observableArray(config.tables.weapons)
+        self.subSkill = ko.observable()
+        self.skill = ko.observable()
+        self.skillPoints = ko.observableArray([])
+        self.addSkillPoint = function (skll, count) {
+            self.skillPoints.push({
+                'skill': skll,
+                'score': ko.observable(count || 0)
+            })
+        }
+        if (config.character) {
+            for (var s in config.character.Skills) {
+                self.addSkillPoint(s, config.character.Skills[s])
+            }
+        }
+        self.removeSkillPoint = function (data) {
+            console.log(data)
+            self.skillPoints.remove(sk => sk.skill == data.skill)
+        }
+        self.removeSpell = function (data, Class, index) {
+            console.log(data)
+            console.log(index)
+            console.log(Class.spellsKnown())
+            Class.spellsKnown()[index].known.remove(data)
+            console.log(Class.spellsKnown()[index].known())
+            self.updateSpellsKnown(data, index, true)
+        }
+        self.checkSkill = function (skll) {
+            if (skll.is_parent_skill) {
+                return false
+            }
+            return self.skillPoints().findIndex(sk => sk.skill == skll.skill) < 0
+        }
+        
+        self.hps = ko.computed(function () {
+            var hps = []
+            var totalLvl = self.totalLvl()
+            var x = 0
+            if (self.hps) {
+                if (totalLvl < self.hps().length) {
+                    var hps = self.hps().slice(0, totalLvl)
+                    return hps
+                } else {
+                    var hps = self.hps()
+                }
+            } else {
+                var hps = []
+            }
+            var x = hps.length
+            while (x <= totalLvl - 1) {
+                if (config.character && config.character.hpList.length > x) {
+                    hps.push({ value: ko.observable(config.character.hpList[x]) })
+                } else {
+                    hps.push({ value: ko.observable() })
+                }
+                x += 1
+            }
+            return hps
+        })
+        
+        self.classList = ko.observableArray(config.tables.Classes.sort((a, b) => a.title.localeCompare(b.title)))
+        console.log(self.classList())
+        self.variantsList = ko.observableArray(config.tables.variants)
+        self.alignments = ko.observableArray([
+            'N/A',
+            'Lawful Good',
+            'Neutral Good',
+            'Chaotic Good',
+            'Lawful Neutral',
+            'True Neutral',
+            'Chaotic Neutral',
+            'Lawful Evil',
+            'Neutral Evil',
+            'Chaotic Evil'
+        ])
+        self.buildRaceChoices = function () {
+            for (var r of self.raceList()) {
+                if (r.special_abilities) {
+                    for (var sp of r.special_abilities) {
+                        if (sp.choice) {
+                            sp.choices = self.createChoices(sp.choice_items, null)
+                        }
+                    }
+                }
+            }
+        }
+        self.updateCharacter = function () {
+            //character table
+            console.log(self.character)
+            console.log(config.loginData)
+            console.log(self.character.race())
+
+            /*Need to get set up character age category
+            * Level attributes -
+            * Level Feats -
+            * Variants
+            * Class
+            *  -Special abilities
+            *  -Spells Known
+            */
+            var character_special_abilities = []
+            var sklpts = {}
+            for (var s of self.skillPoints()) {
+                sklpts[s.skill] = parseInt(s.score())
+            }
+            var xtraHP = []
+            var bsHP = null
+            for (var h in self.hps()) {
+                if (h == 0) {
+                    bsHP = self.hps()[h].value()
+                } else {
+                    xtraHP.push(self.hps()[h].value())
+                }
+            }
+            var levAttrs = {}
+            console.log(self.levelAttributes())
+            for (var a in self.levelAttributes()) {
+                try {
+                    console.log(a)
+                    console.log(self.levelAttributes()[a]())
+                    levAttrs[a] = self.levelAttributes()[a]()
+                } catch {
+                    console.log("Level Doesn't Exist?")
+                }
+            }
+            var levFts = {}
+            for (var l in self.levelFeats()) {
+                console.log(l)
+                console.log(self.levelFeats()[l])
+                var feat = self.levelFeats()[l][0]()
+                var ftInput = self.levelFeats()[l][1]()
+                if (feat) {
+                    levFts[l] = {
+                        'feat': self.feats().find(ft => ft.Name == feat).Name,
+                        'choice_data': ftInput
+                    }
+                } else {
+                    levFts[l] = null
+                }
+            }
+            var character = {
+                //id: self.character.id,
+                Name: self.character.name(),
+                Player: self.character.player(),
+                Race: self.character.race().id,
+                Alignment: self.character.alignment(),
+                Deity: self.character.deity(),
+                Age: self.character.age(),
+                Gender: self.character.gender(),
+                Height: self.character.height(),
+                Weight: self.character.weight(),
+                Eyes: self.character.eyes(),
+                Hair: self.character.hair(),
+                Skin: self.character.skin(),
+                //UID_FK: config.loginData.user.id,
+                baseSTR: self.baseAttributes().find(at => at.attr == 'STR').score(),
+                baseDEX: self.baseAttributes().find(at => at.attr == 'DEX').score(),
+                baseCON: self.baseAttributes().find(at => at.attr == 'CON').score(),
+                baseINT: self.baseAttributes().find(at => at.attr == 'INT').score(),
+                baseWIS: self.baseAttributes().find(at => at.attr == 'WIS').score(),
+                baseCHA: self.baseAttributes().find(at => at.attr == 'CHA').score(),
+                baseHP: bsHP,
+                //baseLanguages: "",
+                ageCategory: self.character.age_category().id,
+                //addSTR: "",
+                //addDEX: "",
+                //addCON: "",
+                //addINT: "",
+                //addWIS: "",
+                //addCHA: "",
+                addHP: xtraHP,
+                Skills: sklpts,
+                //feats: "",
+                //classSkills: "",
+                //proficiencies: "",
+                //savedItems: "",
+                save_calc: "RAW",
+                bab_calc: "RAW",
+                level_abilities: levAttrs,
+                level_feats: levFts
+            }
+            console.log(self.character.id)
+            var sb = config.supabaseClient
+            async function updateSave() {
+                const result = await sb
+                    .from('characters')
+                    .update(character)
+                    .eq('id', config.character.id)
+                    .select('id')
+                console.log(result);
+                return result.data.id
+            }
+            async function updateRacialFeats(id) {
+                for (var s in self.character.race().special_abilities) {
+                    var f = self.racialFeats()[s]
+                    if (f) {
+                        var cd = []
+                        for (var c of f) {
+                            cd.push(c())
+                        }
+                        console.log(cd)
+                        var obj = {
+                            choice_data: cd,
+                            character: config.character.id,
+                            //uid_fk: config.loginData.user.id,
+                            //class: ,
+                            special_ability: self.character.race().special_abilities[s].id
+                        }
+                        character_special_abilities.push(obj)
+                        console.log(character_special_abilities)
+                    }
+                }
+                return config.character.id
+            }
+            async function updateClasses(id) {
+                variantsToAdd = {}
+                var classes = []
+                for (var cl in self.classes()) {
+                    var c = self.classes()[cl]
+                    console.log(c)
+                    console.log(c.spellsKnown())
+                    var spellsKnown = []
+                    for (var l of c.spellsKnown()) {
+                        console.log(l.level)
+                        console.log(l.known())
+                        spellsKnown.push(l.known())
+                    }
+                    if (c.prcSpellClass().length) {
+                        var prcSpCl = []
+                        for (cl of c.prcSpellClass()) {
+                            console.log(cl)
+                            prcSpCl.push(cl.classFeatures.id)
+                        }
+                    } else {
+                        var prcSpCl = null
+                        //Gonna have to figure out how to add spell levels for PRC combos here.a
+                        //    Also, something is not working with the prc collection....
+                    }
+                    var classObj = {
+                        characterID: config.character.id,
+                        level: c.level(),
+                        classFK: c.classFeatures.id,
+                        spellsKnown: spellsKnown,
+                        prcSpellClass: prcSpCl,
+                        //UID_FK: config.loginData.user.id,
+                        //prcSpellClass: null,
+                    }
+                    if (c.id) {
+                        classObj.id = c.id
+                    } else {
+                        classObj.id = undefined
+                    }
+                    console.log(classObj)
+                    classes.push(classObj)
+                    if (c.variants.length) {
+                        variantsToAdd[cl] = []
+                        for (var v of c.variants) {
+                            variantsToAdd[cl].push(v)
+                        }
+                    }
+                    for (var a in c.classFeatures.special_abilities) {
+                        sa = c.classFeatures.special_abilities[a]
+                        console.log(sa)
+                        //console.log(sa.level())
+                        if (sa.level <= c.level()) {
+                            if (sa.choice) {
+                                var SpAb = {
+                                    character: config.character.id,
+                                    //uid_fk: config.loginData.user.id,
+                                    class: c.classFeatures.id,
+                                    special_ability: sa.id
+                                }
+                                console.log(sa)
+                                console.log(sa.choices())
+                                var chses = []
+                                for (var ch of sa.choices()) {
+                                    if (Array.isArray(ch)) {
+                                        var chses2 = []
+                                        for (chch of ch) {
+                                            chses2.push(chch.value())
+                                        }
+                                        chses.push(chses2)
+                                    } else {
+                                        console.log(ch.value())
+                                        chses.push(ch.value())
+                                        if (ch.subChoice) {
+                                            console.log(ch.subChoice)
+                                            console.log(self.subChoices().find(sc => sc.specialAbilityID == sa.id))
+                                            for (var sbch of self.subChoices().find(sc => sc.specialAbilityID == sa.id).choices) {
+                                                if (Array.isArray(sbch)) {
+                                                    var sbLst = []
+                                                    for (var sbsbch of sbch) {
+                                                        console.log(sbsbch.value())
+                                                        sbLst.push(sbsbch.value())
+                                                    }
+                                                    chses.push(sbLst)
+                                                } else {
+                                                    console.log(sbch.value())
+                                                    chses.push(sbch.value())
+                                                }
+                                            }
+                                            //Gonna have to figure this out, I put an extra variable in createChoices to identify subchoice, but so far no luck.I also have self.subChoices. not sure if this is the best option or not...
+                                        }
+                                    }
+                                }
+                                SpAb.choice_data = chses
+                                console.log(SpAb)
+                                character_special_abilities.push(SpAb)
+                            }
+                        }
+                    }
+                }
+                console.log(classes)
+                var toRemove = []
+                for (var oc of config.character_classes) {
+                    console.log(oc)
+                    if (classes.findIndex(cls => cls.id == oc.id) < 0) {
+                        toRemove.push(oc.id)
+                    }
+                }
+                console.log(toRemove)
+                if (toRemove.length) {
+                    const delResult = await sb
+                        .from('character_classes')
+                        .delete()
+                        .in('id', toRemove)
+                    console.log(delResult)
+                }
+                const result = await sb
+                    .from('character_classes')
+                    .upsert(classes, {
+                        defaultToNull: false
+                    })
+                    .select('id')
+                console.log(result);
+                return [config.character.id, result]
+                //Ok, so now I need to do variants, then special abilities and I think that should do it hopefully.
+                //Then I just need to eventually fix subchoices and reconfigure everything so buttons only appear if needed. I also need to figure out the token thing.
+            }
+            async function updateVariants(out) {
+                id = config.character.id
+                classOut = out[1]
+                console.log(classOut)
+                var getOutputIDs = classOut.data
+                var variants = []
+                console.log(variantsToAdd)
+                for (var k in variantsToAdd) {
+                    console.log(k)
+                    console.log(config.character_variants)
+                    for (var v of variantsToAdd[k]) {
+                        var variantMatch = config.character_variants.find(vnt => vnt.variant == v.id)
+                        if (variantMatch) {
+                            var variant = {
+                                id: variantMatch.id,
+                                character_class: getOutputIDs[k].id,
+                                variant: v.id
+                            }
+                        } else {
+                            var variant = {
+                                character_class: getOutputIDs[k].id,
+                                //user_id: config.loginData.user.id,
+                                variant: v.id
+                            }
+                        }
+                        variants.push(variant)
+                    }
+                }
+                console.log(variants)
+                //blarg.blerg
+                var toRemove = []
+                for (var oc of config.character_variants) {
+                    console.log(oc)
+                    console.log(variants)
+                    if (variants.findIndex(cls => cls.variant == oc.variant) < 0) {
+                        toRemove.push(oc.id)
+                    }
+                }
+                console.log(toRemove)
+                
+                //So the toRemove is ending up deleting stuff each time instead of updating...
+                if (toRemove.length) {
+                    const delResult = await sb
+                        .from('character_variants')
+                        .delete()
+                        .in('id', toRemove)
+                    console.log(delResult)
+                }
+                const result = await sb
+                    .from('character_variants')
+                    .upsert(variants, {
+                        defaultToNull: false
+                    })
+                    .select('id')
+                console.log(result);
+                return config.character.id
+            }
+            async function updateCharacterSAs(id) {
+                console.log(character_special_abilities)
+                var toRemove = []
+                for (var oc of config.character_special_abilities) {
+                    console.log(oc)
+                    console.log(character_special_abilities)
+                    if (character_special_abilities.findIndex(cls => cls.special_ability == oc.special_ability) < 0) {
+                        toRemove.push(oc.id)
+                    }
+                }
+                
+                for (var cSPA of character_special_abilities) {
+                    var saMatch = config.character_special_abilities.find(sa => sa.special_ability == cSPA.special_ability)
+                    console.log(cSPA)
+                    console.log(saMatch)
+                    if (saMatch) {
+                        cSPA.id = saMatch.id
+                    } else {
+                        cSPA.id = undefined
+                    }
+                }
+                console.log(toRemove)
+                console.log(config.character_special_abilities)
+                console.log(character_special_abilities)
+                if (toRemove.length) {
+                    const delResult = await sb
+                        .from('character_special_abilities')
+                        .delete()
+                        .in('id', toRemove)
+                    console.log(delResult)
+                }
+                const result = await sb
+                    .from('character_special_abilities')
+                    .upsert(character_special_abilities, {
+                        defaultToNull: false
+                    })
+                    .select('id')
+                console.log(result);
+                return id
+            }
+            updateSave().then(updateRacialFeats).then(updateClasses).then(updateVariants).then(updateCharacterSAs)
+            //It works! Now I just need to update everything
+            //Then fix subchoices - Boo
+            //And then I need to figure out casting cap on spells.
+        }
+        self.createCharacter = function (update) {
+            //character table
+            console.log(self.character)
+            console.log(config.loginData)
+            console.log(self.character.race())
+
+            /*Need to get set up character age category
+            * Level attributes -
+            * Level Feats -
+            * Variants
+            * Class
+            *  -Special abilities
+            *  -Spells Known
+            */
+            var character_special_abilities = []
+            var sklpts = {}
+            for (var s of self.skillPoints()) {
+                sklpts[s.skill] = parseInt(s.score())
+            }
+            var xtraHP = []
+            var bsHP = null
+            for (var h in self.hps()) {
+                if (h == 0) {
+                    bsHP = self.hps()[h].value()
+                } else {
+                    xtraHP.push(self.hps()[h].value())
+                }
+            }
+            var levAttrs = {}
+            console.log(self.levelAttributes())
+            for (var a in self.levelAttributes()) {
+                try {
+                    console.log(a)
+                    console.log(self.levelAttributes()[a]())
+                    levAttrs[a] = self.levelAttributes()[a]()
+                } catch {
+                    console.log("Level Doesn't Exist?")
+                }
+            }
+            var levFts = {}
+            for (var l in self.levelFeats()) {
+                console.log(l)
+                console.log(self.levelFeats()[l])
+                var feat = self.levelFeats()[l][0]()
+                var ftInput = self.levelFeats()[l][1]()
+                if (feat) {
+                    levFts[l] = {
+                        'feat': self.feats().find(ft => ft.Name == feat).Name,
+                        'choice_data': ftInput
+                    }
+                } else {
+                    levFts[l] = null
+                }
+            }
+            //Ok, the issue is with the 5th level wizard feat - the feat input is not populating
+            var character = {
+                Name: self.character.name(),
+                Player: self.character.player(),
+                Race: self.character.race().id,
+                Alignment: self.character.alignment(),
+                Deity: self.character.deity(),
+                Age: self.character.age(),
+                Gender: self.character.gender(),
+                Height: self.character.height(),
+                Weight: self.character.weight(),
+                Eyes: self.character.eyes(),
+                Hair: self.character.hair(),
+                Skin: self.character.skin(),
+                //UID_FK: config.loginData.user.id,
+                baseSTR: self.baseAttributes().find(at => at.attr == 'STR').score(),
+                baseDEX: self.baseAttributes().find(at => at.attr == 'DEX').score(),
+                baseCON: self.baseAttributes().find(at => at.attr == 'CON').score(),
+                baseINT: self.baseAttributes().find(at => at.attr == 'INT').score(),
+                baseWIS: self.baseAttributes().find(at => at.attr == 'WIS').score(),
+                baseCHA: self.baseAttributes().find(at => at.attr == 'CHA').score(),
+                baseHP: bsHP,
+                //baseLanguages: "",
+                ageCategory: self.character.age_category().id,
+                //addSTR: "",
+                //addDEX: "",
+                //addCON: "",
+                //addINT: "",
+                //addWIS: "",
+                //addCHA: "",
+                addHP: xtraHP,
+                Skills: sklpts,
+                //feats: "",
+                //classSkills: "",
+                //proficiencies: "",
+                //savedItems: "",
+                save_calc: "RAW",
+                bab_calc: "RAW",
+                level_abilities: levAttrs,
+                level_feats: levFts
+            }
+            console.log(character)
+            var sb = config.supabaseClient
+            async function insertSave() {
+                const result = await sb
+                    .from('characters')
+                    .insert(character)
+                    .select('id').single()
+                console.log(result);
+                return result.data.id
+            }
+            async function insertRacialFeats(id) {
+                for (var s in self.character.race().special_abilities) {
+                    var f = self.racialFeats()[s]
+                    if (f) {
+                        var cd = []
+                        for (var c of f) {
+                            cd.push(c())
+                        }
+                        console.log(cd)
+                        var obj = {
+                            choice_data: cd,
+                            character: id,
+                            //uid_fk: config.loginData.user.id,
+                            //class: ,
+                            special_ability: self.character.race().special_abilities[s].id
+                        }
+                        character_special_abilities.push(obj)
+                        console.log(character_special_abilities)
+                    }
+                }
+                return id
+            }
+            async function insertClasses(id) {
+                variantsToAdd = {}
+                var classes = []
+                for (var cl in self.classes()) {
+                    var c = self.classes()[cl]
+                    console.log(c)
+                    console.log(c.spellsKnown())
+                    var spellsKnown = []
+                    for (var l of c.spellsKnown()) {
+                        console.log(l.level)
+                        console.log(l.known())
+                        spellsKnown.push(l.known())
+                    }
+                    if (c.prcSpellClass().length) {
+                        var prcSpCl = []
+                        for (cl of c.prcSpellClass()) {
+                            console.log(cl)
+                            prcSpCl.push(cl.classFeatures.id)
+                        }
+                    } else {
+                        var prcSpCl = null
+                        //Gonna have to figure out how to add spell levels for PRC combos here.a
+                        //    Also, something is not working with the prc collection....
+                    }
+                    var classObj = {
+                        characterID: id,
+                        level: c.level(),
+                        classFK: c.classFeatures.id,
+                        spellsKnown: spellsKnown,
+                        prcSpellClass: prcSpCl
+                        //UID_FK: config.loginData.user.id,
+                        //prcSpellClass: null,
+                    }
+                    console.log(classObj)
+                    classes.push(classObj)
+                    if (c.variants.length) {
+                        variantsToAdd[cl] = []
+                        for (var v of c.variants) {
+                            variantsToAdd[cl].push(v)
+                        }
+                    }
+                    for (var a in c.classFeatures.special_abilities) {
+                        sa = c.classFeatures.special_abilities[a]
+                        console.log(sa)
+                        //console.log(sa.level())
+                        if (sa.level <= c.level()) {
+                            if (sa.choice) {
+                                var SpAb = {
+                                    character: id,
+                                    //uid_fk: config.loginData.user.id,
+                                    class: c.classFeatures.id,
+                                    special_ability: sa.id
+                                }
+                                console.log(sa)
+                                console.log(sa.choices())
+                                var chses = []
+                                for (var ch of sa.choices()) {
+                                    if (Array.isArray(ch)) {
+                                        var chses2 = []
+                                        for (chch of ch) {
+                                            chses2.push(chch.value())
+                                        }
+                                        chses.push(chses2)
+                                    } else {
+                                        console.log(ch.value())
+                                        chses.push(ch.value())
+                                        if (ch.subChoice) {
+                                            console.log(ch.subChoice)
+                                            console.log(self.subChoices().find(sc => sc.specialAbilityID == sa.id))
+                                            for (var sbch of self.subChoices().find(sc => sc.specialAbilityID == sa.id).choices) {
+                                                if (Array.isArray(sbch)) {
+                                                    var sbLst = []
+                                                    for (var sbsbch of sbch) {
+                                                        console.log(sbsbch.value())
+                                                        sbLst.push(sbsbch.value())
+                                                    }
+                                                    chses.push(sbLst)
+                                                } else {
+                                                    console.log(sbch.value())
+                                                    chses.push(sbch.value())
+                                                }
+                                            }
+                                            //Gonna have to figure this out, I put an extra variable in createChoices to identify subchoice, but so far no luck.I also have self.subChoices. not sure if this is the best option or not...
+                                        }
+                                    }
+                                }
+                                SpAb.choice_data = chses
+                                console.log(SpAb)
+                                character_special_abilities.push(SpAb)
+                            }
+                        }
+                    }
+                }
+                console.log(classes)
+                const result = await sb
+                    .from('character_classes')
+                    .insert(classes)
+                    .select('id')
+                console.log(result);
+                return [id, result]
+            }
+            async function insertVariants(out) {
+                id = out[0]
+                classOut = out[1]
+                console.log(classOut)
+                var getOutputIDs = classOut.data
+                var variants = []
+                for (var k in variantsToAdd) {
+                    for (var v of variantsToAdd[k]) {
+                        var variant = {
+                            character_class: getOutputIDs[k].id,
+                            //user_id: config.loginData.user.id,
+                            variant: v.id
+                        }
+                        variants.push(variant)
+                    }
+                }
+                console.log(variants)
+                const result = await sb
+                    .from('character_variants')
+                    .insert(variants)
+                    .select('id')
+                console.log(result);
+                return id
+            }
+            async function insertCharacterSAs(id) {
+                console.log(character_special_abilities)
+                const result = await sb
+                    .from('character_special_abilities')
+                    .insert(character_special_abilities)
+                    .select('id')
+                console.log(result);
+                return id
+            }
+            insertSave().then(insertRacialFeats).then(insertClasses).then(insertVariants).then(insertCharacterSAs)
+            
+            
+            //updateSave().updateSAs()
+        }
+
+        self.init = function () {
+            self.buildRaceChoices()
+            console.log(config)
+
+        }
+        self.init()
+    }
+    
+    
+    var loginVm = {
+        loggingIn: ko.observable(true),
+        test: ko.observable('tst'),
+        //eml: ko.observable(),
+        eml: ko.observable(),
+        errText: ko.observable(),
+        loggedVis: ko.observable(true),
+        //pswd: ko.observable(),
+        pswd: ko.observable(),
+        selectorVis: ko.observable(false),
+        results: ko.observable(),
+        openSelector: function (res) {
+            loginVm.loggingIn(false)
+            console.log(res)
+            if (res.chars && res.chars.length) {
+                if (res.chars.length > 1) {
+                    console.log(res)
+                    this.loginVm.loggedVis(false)
+                    console.log(res)
+                    this.loginVm.characters(res.chars)
+                    this.loginVm.selectorVis(true)
+                    this.loginVm.results(res)
+                } else {
+                    this.loginVm.processStuff(res, res.chars[0])
+                }
+            } else {
+                this.loginVm.loggedVis(false)
+                this.loginVm.errText('You have no available Characters')
+            }
+
+        },
+        selectChar: function () {
+            console.log(this)
+            console.log(this.results())
+            this.processStuff(this.results(), this.character())
+        },
+        newChar: function () {
+            console.log(this.results())
+            var loginView = document.getElementById('loginView')
+            loginView.innerHTML = ''
+            ko.cleanNode(loginView);
+            ko.applyBindings(new AppModel)
+        },
+        characters: ko.observableArray([]),
+        character: ko.observable(),
+        supabaseClient: ko.observable(),
+        autoLogin: async function (data) {
+            config.loginData = data
+            return data
+
+        },
+        login: async function (email, password) {
+            const SUPABASE_URL = "https://dampyxhmjhrcjbpzysyi.supabase.co";
+            const SUPABASE_ANON_KEY = "sb_publishable_ZAxaDkqhp-Bq7FIo6NBTog_81tSMXmq";
+
+            const supabaseClient = window.supabase.createClient(
+                SUPABASE_URL,
+                SUPABASE_ANON_KEY
+            );
+
+            // 1. Sign in
+            const { data: loginData, error: loginError } =
+                await supabaseClient.auth.signInWithPassword({
+                    email,
+                    password
+                });
+
+            if (loginError) {
+                console.error("Login failed:", loginError.message);
+                return;
+            }
+            console.log(loginData)
+            config.loginData = loginData
+            console.log(supabaseClient)
+            //config.supabaseClient = supabaseClient
+            this.supabaseClient(supabaseClient)
+            config.supabaseClient = supabaseClient
+            return supabaseClient
+        },
+        getDBStuff: async function (supabaseClient) {
+
+            const chars = await supabaseClient.from("characters").select("*");
+
+            const ages = await supabaseClient.from("age_categories").select("*").order('category', { ascending: true });
+
+            const races = await supabaseClient.from("races").select("*");
+
+            const Classes = await supabaseClient.from("classes").select("*");
+
+            const CharacterClasses = await supabaseClient.from("character_classes").select("*").order('id');
+
+            const Feats = await supabaseClient.from("feats").select("*");
+
+            const CharacterFeats = await supabaseClient.from("character_feats").select("*");
+
+            const special_abilities = await supabaseClient.from("special_abilities").select("*");
+
+            const character_special_abilities = await supabaseClient.from("character_special_abilities").select("*");
+
+            const character_variants = await supabaseClient.from("character_variants").select("*");
+
+            const variants = await supabaseClient.from("variants").select("*");
+
+            const domains = await supabaseClient.from("domains").select("*");
+
+            const skills = await supabaseClient.from("skills").select("*");
+
+            const weapons = await supabaseClient.from("weapons").select("*");
+
+            for (var r of races.data) {
+                if (r.special_abilities) {
+                    r.special_abilities = [special_abilities.data.find(sa => sa.id == r.special_abilities)]
+                }
+            }
+            console.log(races.data)
+
+            var obj = {
+                chars: chars.data,
+                ages: ages.data,
+                races: races.data,
+                Classes: Classes.data,
+                CharacterClasses: CharacterClasses.data,
+                Feats: Feats.data,
+                CharacterFeats: CharacterFeats.data,
+                special_abilities: special_abilities.data,
+                character_special_abilities: character_special_abilities.data,
+                variants: variants.data,
+                character_variants: character_variants.data,
+                domains: domains.data,
+                skills: skills.data,
+                weapons: weapons.data
+            }
+            
+            for (var c of Classes.data) {
+                var list = []
+                for (var sa of c.special_abilities) {
+                    item = special_abilities.data.find(sp => sp.id == sa)
+                    list.push(item)
+                }
+                console.log(list)
+                c.special_abilities = list
+            }
+            for (var v of variants.data) {
+                var list = []
+                for (var sa of v.special_abilities_add || []) {
+                    item = special_abilities.data.find(sp => sp.id == sa)
+                    list.push(item)
+                }
+                console.log(list)
+                v.special_abilities_add = list
+            }
+            config.tables = obj
+            console.log(obj)
+            return obj
+        },
+        processStuff: function (res, char) {
+            console.log(char)
+            var character = res.chars.find(ch => ch.id == char.id)
+            var charClasses = res.CharacterClasses.filter(cl => cl.characterID == char.id)
+            var charFeats = res.CharacterFeats.filter(cl => cl.characterID == char.id)
+            var charSpAbs = res.character_special_abilities.filter(cl => cl.character == char.id)
+            var clsIds = []
+            for (var clss of charClasses) {
+                clsIds.push(clss.id)
+            }
+            var charVars = res.character_variants.filter(Var => clsIds.indexOf(Var.character_class) > -1)
+            config.character = character
+            config.character_classes = charClasses
+            config.character_feats = charFeats
+            config.character_special_abilities = charSpAbs
+            config.character_variants = charVars
+            config.character.hpList = [config.character.baseHP, ...config.character.addHP]
+
+            console.log(res)
+            console.log(res.Classes)
+            console.log(res.special_abilities)
+            console.log(res.character_special_abilities)
+            console.log(config)
+            var loginView = document.getElementById('loginView')
+            loginView.innerHTML = ''
+            ko.cleanNode(loginView);
+            console.log(config)
+            ko.applyBindings(new AppModel)
+        },
+        submitForm: function (event) {
+            console.log(event)
+            this.login(this.eml(), this.pswd()).then(this.getDBStuff).then(this.openSelector)
+        },
+        logout: async function () {
+            supabaseCheck.auth.signOut().then(function () {
+                window.location.reload();
+            })
+        },
+        buildClasses: function (clList, classes, charSpAb, spAb) {
+            var classLister = {}
+            for (var c of clList) {
+                thisClass = classes[classes.findIndex(obj => obj.title == c.name)]
+                classLister[c.name] = {
+                    'id': thisClass.id,
+                    'name': c.name,
+                    'spellMod': thisClass.spellMod,
+                    'type': thisClass.type,
+                    'spellsType': thisClass.spells_type,
+                    'preparedAll': thisClass.prepared_all,
+                    'proficiencies': thisClass.proficiencies,
+                    'bab': thisClass.bab,
+                    'saves': thisClass.saves,
+                    'spellSlots': thisClass.spell_slots,
+                    'skills': thisClass.skills,
+                    'max_level': thisClass.max_level
+                }
+                var levels = {}
+                var l = 1
+                while (l <= thisClass.max_level) {
+                    levels[l] = { specialAbilities: [] }
+                    for (var s of thisClass.special_abilities) {
+                        console.log(spAb)
+                        console.log(s)
+                        var sa = spAb[spAb.findIndex(obj => obj.id == s.id)]
+                        if (sa.level == l) {
+                            if (sa.choice) {
+                                //var customSA = charSpAb[charSpAb.findIndex(obj => obj.special_ability == sa.id)]
+                                //if (customSA) {
+                                //    sa.choiceItems = sa.choice_items
+                                //    console.log(sa)
+                                //    sa.Name = sa.title
+                                //    var fulfilled = self.fulfilChoice(sa, customSA.choice_data)
+                                //} else {
+                                //    var fulfilled = sa
+                                //}
+                                var fulfilled = sa
+                            } else {
+                                var fulfilled = sa
+                            }
+                            var obj = fulfilled
+                            //console.log(obj)
+                            if (obj.subChoice) {
+                                //console.log(obj.subChoice[customSA.choice_data[0]])
+                                var saCopy = structuredClone(fulfilled)
+                                saCopy.choiceItems = obj.subChoice[customSA.choice_data[0]]
+                                //saCopy.Name = obj.title
+                                //console.log(obj.title)
+                                fulfilled = self.fulfilChoice(saCopy, customSA.choice_data)
+                                obj = fulfilled
+                            }
+                            console.log(fulfilled)
+                            //Now I need to check for subchoice!!!
+                            //It may be worth looking into just adding whatever the effects are to this same object, keeps from doubling up, plus it should
+                            //hopefully be relatively easy.
+                            obj.Name = fulfilled.title
+                            obj.Subtype = fulfilled.subtype
+                            obj.Description = fulfilled.description
+                            obj.Effects = fulfilled.effects
+                            obj.saveMods = fulfilled.save_mods
+                            console.log(obj)
+                            levels[l].specialAbilities.push(structuredClone(obj))
+                        }
+                    }
+                    l = l + 1
+                }
+                classLister[c.name].levels = levels
+            }
+            console.log(levels)
+            return classLister
+        }
+    }
+
+    console.log(supabase)
+    const SUPABASE_URL_ = "https://dampyxhmjhrcjbpzysyi.supabase.co";
+    const SUPABASE_ANON_KEY_ = "sb_publishable_ZAxaDkqhp-Bq7FIo6NBTog_81tSMXmq";
+
+    const supabaseCheck = window.supabase.createClient(
+        SUPABASE_URL_,
+        SUPABASE_ANON_KEY_
+    );
+
+    //err.err
+    supabaseCheck.auth.getSession().then(function (res) {
+        if (res.data.session) {
+            console.log(res)
+            config.supabaseClient = supabaseCheck
+            loginVm.autoLogin(supabaseCheck).then(loginVm.getDBStuff).then(loginVm.openSelector)
+        } else {
+            loginVm.loggingIn(false)
+        }
+    }).catch(function () {
+        console.log('No current session')
+        loginVm.loggingIn(false)
+    })
+    
+    var loginView = document.getElementById('loginView')
+
+    console.log(loginView)
+    ko.applyBindings(loginVm, loginView);
+
+</script>

@@ -1304,7 +1304,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "Arcane Lock"
     },
-    "Bigby S Disrupting Hand": {
+    "Bigby's Disrupting Hand": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -1337,7 +1337,7 @@ var spellsObj = {
         "Duration": " 1 minute (D)",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Bigby S Disrupting Hand"
+        "Name": "Bigby's Disrupting Hand"
     },
     "Speak with Animals": {
         "School": "Divination",
@@ -2360,7 +2360,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "Battlecry"
     },
-    "Traveler S Mount": {
+    "Traveler's Mount": {
         "School": "Transmutation",
         "Subschool": null,
         "Description": [
@@ -2386,7 +2386,7 @@ var spellsObj = {
         "Duration": " 1 hour/level",
         "Desc": null,
         "Saving Throw": " Will negates",
-        "Name": "Traveler S Mount"
+        "Name": "Traveler's Mount"
     },
     "Recitation": {
         "School": "Conjuration",
@@ -3793,7 +3793,7 @@ var spellsObj = {
         "Saving Throw": "Will negates (harmless, object)",
         "Name": "Foebane"
     },
-    "Cryptwarden S Grasp": {
+    "Cryptwarden's Grasp": {
         "School": "Necromancy",
         "Subschool": null,
         "Description": [
@@ -3820,7 +3820,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " Fortitude negates",
-        "Name": "Cryptwarden S Grasp"
+        "Name": "Cryptwarden's Grasp"
     },
     "Shrieking Blast": {
         "School": "Evocation",
@@ -4740,7 +4740,8 @@ var spellsObj = {
         "Level": {
             "Cleric": 1,
             "Wizard": 1,
-            "Bard": 1
+            "Bard": 1,
+            "Blackguard": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#summon-monster-i",
         "Casting Time": " 1 round",
@@ -4999,7 +5000,8 @@ var spellsObj = {
         ],
         "Target": null,
         "Level": {
-            "Cleric": 2
+            "Cleric": 2,
+            "Blackguard": 2
         },
         "URL": null,
         "Casting Time": null,
@@ -6761,7 +6763,7 @@ var spellsObj = {
         "Saving Throw": " Will negates (harmless, object); see text",
         "Name": "Disrupting Weapon"
     },
-    "Otto S Imperative Ambulation": {
+    "Otto's Imperative Ambulation": {
         "School": "Enchantment",
         "Subschool": "Compulsion",
         "Description": [
@@ -6785,7 +6787,7 @@ var spellsObj = {
         "Duration": " 1 round/3 levels",
         "Desc": null,
         "Saving Throw": "Will negates",
-        "Name": "Otto S Imperative Ambulation"
+        "Name": "Otto's Imperative Ambulation"
     },
     "Mesmerizing Glare": {
         "School": "Enchantment",
@@ -6939,7 +6941,8 @@ var spellsObj = {
             "Druid": 3,
             "Ranger": 3,
             "Healing": 2,
-            "Bard": 2
+            "Bard": 2,
+            "Blackguard": 2
         },
         "URL": null,
         "Casting Time": null,
@@ -7174,7 +7177,8 @@ var spellsObj = {
             "Cleric": 2,
             "Wizard": 2,
             "Druid": 2,
-            "Paladin": 2
+            "Paladin": 2,
+            "Blackguard": 2
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -7254,7 +7258,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Primal Hunter"
     },
-    "Winter S Embrace": {
+    "Winter's Embrace": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -7279,7 +7283,7 @@ var spellsObj = {
         "Duration": " 1 round/level",
         "Desc": null,
         "Saving Throw": " Fortitude negates",
-        "Name": "Winter S Embrace"
+        "Name": "Winter's Embrace"
     },
     "Storm Mote": {
         "School": "Evocation",
@@ -7673,7 +7677,7 @@ var spellsObj = {
         "Saving Throw": " Reflex half; see text",
         "Name": "Call Avalanche"
     },
-    "Nature S Avatar": {
+    "Nature's Avatar": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -7697,7 +7701,7 @@ var spellsObj = {
         "Duration": " 1 min./level",
         "Desc": null,
         "Saving Throw": " Will negates (harmless)",
-        "Name": "Nature S Avatar"
+        "Name": "Nature's Avatar"
     },
     "Attentive Alarm": {
         "School": "Abjuration",
@@ -10320,7 +10324,8 @@ var spellsObj = {
             "Druid": 3,
             "Ranger": 2,
             "Protection": 3,
-            "Luck": 3
+            "Luck": 3,
+            "Blackguard": 3
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#protection-from-energy",
         "Casting Time": " 1 standard action",
@@ -11669,7 +11674,8 @@ var spellsObj = {
             "Druid": 1,
             "Ranger": 2,
             "Healing": 1,
-            "Bard": 1
+            "Bard": 1,
+            "Blackguard": 1
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -11803,7 +11809,8 @@ var spellsObj = {
             "Druid": 4,
             "Ranger": 4,
             "Bard": 3,
-            "Healing": 3
+            "Healing": 3,
+            "Blackguard": 3
         },
         "URL": null,
         "Casting Time": null,
@@ -11898,7 +11905,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Delayed Blast Fireball"
     },
-    "Night S Caress": {
+    "Night's Caress": {
         "School": "Necromancy",
         "Subschool": null,
         "Description": [
@@ -11921,7 +11928,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " Fortitude partial",
-        "Name": "Night S Caress"
+        "Name": "Night's Caress"
     },
     "Fire Seeds": {
         "School": "Conjuration",
@@ -14632,7 +14639,8 @@ var spellsObj = {
         "Target": " Living creature touched",
         "Level": {
             "Cleric": 4,
-            "Druid": 3
+            "Druid": 3,
+            "Blackguard": 4
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -15369,7 +15377,8 @@ var spellsObj = {
         ],
         "Target": null,
         "Level": {
-            "Cleric": 3
+            "Cleric": 3,
+            "Blackguard": 3
         },
         "URL": null,
         "Casting Time": null,
@@ -16377,7 +16386,8 @@ var spellsObj = {
             "Healing": 4,
             "Cleric": 4,
             "Bard": 4,
-            "Druid": 5
+            "Druid": 5,
+            "Blackguard": 4
         },
         "URL": null,
         "Casting Time": null,
@@ -16658,7 +16668,8 @@ var spellsObj = {
         "Target": null,
         "Level": {
             "Cleric": 4,
-            "Destruction": 4
+            "Destruction": 4,
+            "Blackguard": 4
         },
         "URL": null,
         "Casting Time": null,
@@ -18788,7 +18799,8 @@ var spellsObj = {
             "Cleric": 1,
             "Death": 1,
             "Wizard": 1,
-            "Bard": 1
+            "Bard": 1,
+            "Blackguard": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#cause-fear",
         "Casting Time": " 1 standard action",
@@ -20164,7 +20176,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "Lantern Light"
     },
-    "Scholar S Touch": {
+    "Scholar's Touch": {
         "School": "Divination",
         "Subschool": null,
         "Description": [
@@ -20195,7 +20207,7 @@ var spellsObj = {
         "Duration": " Concentration, up to 1 round/level",
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Scholar S Touch"
+        "Name": "Scholar's Touch"
     },
     "Unluck": {
         "School": "Divination",
@@ -20454,7 +20466,8 @@ var spellsObj = {
         "Level": {
             "Cleric": 3,
             "Wizard": 3,
-            "Bard": 3
+            "Bard": 3,
+            "Blackguard": 3
         },
         "URL": null,
         "Casting Time": null,
@@ -21219,7 +21232,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Scales of the Lizard"
     },
-    "Leomund S Billet": {
+    "Leomund's Billet": {
         "School": "Conjuration",
         "Subschool": "Creation",
         "Description": [
@@ -21247,7 +21260,7 @@ var spellsObj = {
         "Duration": " 2 hours/level",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Leomund S Billet"
+        "Name": "Leomund's Billet"
     },
     "Spiritual Chariot": {
         "School": "Conjuration",
@@ -21446,7 +21459,7 @@ var spellsObj = {
         "Saving Throw": "Will negates; see text (harmless)",
         "Name": "Urchin's Spines"
     },
-    "Hunter S Eye": {
+    "Hunter's Eye": {
         "School": "Divination",
         "Subschool": null,
         "Description": [
@@ -21471,7 +21484,7 @@ var spellsObj = {
         "Duration": " 1 round",
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Hunter S Eye"
+        "Name": "Hunter's Eye"
     },
     "Melt": {
         "School": "Evocation",
@@ -22605,6 +22618,33 @@ var spellsObj = {
         "Desc": null,
         "Saving Throw": " None",
         "Name": "Bless Weapon"
+    },
+    "Corrupt Weapon": {
+        "School": "Transmutation",
+        "Subschool": null,
+        "Description": [
+            "This transmutation makes a weapon strike true against good foes. The weapon is treated as having a +1 enhancement bonus for the purpose of bypassing the damage reduction of good creatures or striking good incorporeal creatures (though the spell doesn't grant an actual enhancement bonus). The weapon also becomes evil, which means it can bypass the damage reduction of certain creatures. (This effect overrides and suppresses any other alignment the weapon might have.) Individual arrows or bolts can be transmuted, but affected projectile weapons (such as bows) don't confer the benefit to the projectiles they shoot.<br>",
+            "<br>",
+            "In addition, all critical hit rolls against good foes are automatically successful, so every threat is a critical hit. This last effect does not apply to any weapon that already has a magical effect related to critical hits, such as a keen weapon or a vorpal sword.<br>"
+        ],
+        "Target": " Weapon touched",
+        "Level": {
+            "Blackguard": 1
+        },
+        "URL": null,
+        "Casting Time": " 1 standard action",
+        "Area": null,
+        "Descriptor": null,
+        "Spell Resistance": " No",
+        "Range": " Touch",
+        "Components": [
+            " V",
+            "S"
+        ],
+        "Duration": " 1 min./level",
+        "Desc": null,
+        "Saving Throw": " None",
+        "Name": "Corrupt Weapon"
     },
     "Divine Favor": {
         "School": "Evocation",
@@ -26958,7 +26998,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "Phantasmal Thief"
     },
-    "Melf S Slumber Arrows": {
+    "Melf's Slumber Arrows": {
         "School": "Enchantment",
         "Subschool": "Compulsion",
         "Description": [
@@ -26988,9 +27028,9 @@ var spellsObj = {
         "Duration": " 1 round/level",
         "Desc": null,
         "Saving Throw": " Fortitude partial",
-        "Name": "Melf S Slumber Arrows"
+        "Name": "Melf's Slumber Arrows"
     },
-    "Leomund S Tiny Igloo": {
+    "Leomund's Tiny Igloo": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -27019,7 +27059,7 @@ var spellsObj = {
         "Duration": " 2 hours/level (D)",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Leomund S Tiny Igloo"
+        "Name": "Leomund's Tiny Igloo"
     },
     "Rary's Telepathic Bond": {
         "School": "Divination",
@@ -27322,7 +27362,8 @@ var spellsObj = {
             "Cleric": 1,
             "Wizard": 1,
             "Paladin": 1,
-            "War": 1
+            "War": 1,
+            "Blackguard": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#magic-weapon",
         "Casting Time": " 1 standard action",
@@ -27592,7 +27633,8 @@ var spellsObj = {
             "Destruction": 2,
             "Wizard": 2,
             "Bard": 2,
-            "Chaos": 2
+            "Chaos": 2,
+            "Blackguard": 2
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#shatter",
         "Casting Time": " 1 standard action",
@@ -28227,7 +28269,8 @@ var spellsObj = {
             "Cleric": 2,
             "Wizard": 2,
             "Bard": 2,
-            "Paladin": 2
+            "Paladin": 2,
+            "Blackguard": 2
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -30282,7 +30325,8 @@ var spellsObj = {
         "Level": {
             "Cleric": 2,
             "Wizard": 2,
-            "Bard": 2
+            "Bard": 2,
+            "Blackguard": 2
         },
         "URL": null,
         "Casting Time": null,
@@ -30296,7 +30340,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Summon Monster II"
     },
-    "Bigby S Helpful Hand": {
+    "Bigby's Helpful Hand": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -30327,7 +30371,7 @@ var spellsObj = {
         "Duration": " 1 hour/level (D)",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Bigby S Helpful Hand"
+        "Name": "Bigby's Helpful Hand"
     },
     "Acid Splash": {
         "School": "Conjuration",
@@ -33548,7 +33592,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Conjure Ice Beast V"
     },
-    "Evard S Menacing Tentacles": {
+    "Evard's Menacing Tentacles": {
         "School": "Transmutation",
         "Subschool": null,
         "Description": [
@@ -33577,7 +33621,7 @@ var spellsObj = {
         "Duration": " 1 round/level",
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Evard S Menacing Tentacles"
+        "Name": "Evard's Menacing Tentacles"
     },
     "Baleful Polymorph": {
         "School": "Transmutation",
@@ -34218,7 +34262,8 @@ var spellsObj = {
         ],
         "Target": " One living creature",
         "Level": {
-            "Cleric": 1
+            "Cleric": 1,
+            "Blackguard": 1
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -35270,7 +35315,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "End to Strife"
     },
-    "Miser S Envy": {
+    "Miser's Envy": {
         "School": "Enchantment",
         "Subschool": "Compulsion",
         "Description": [
@@ -35295,7 +35340,7 @@ var spellsObj = {
         "Duration": " 1 round/level",
         "Desc": null,
         "Saving Throw": "Will negates and None (object)",
-        "Name": "Miser S Envy"
+        "Name": "Miser's Envy"
     },
     "Warcry": {
         "School": "Enchantment",
@@ -35543,7 +35588,8 @@ var spellsObj = {
         "Level": {
             "Cleric": 2,
             "Wizard": 2,
-            "Bard": 2
+            "Bard": 2,
+            "Blackguard": 2
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#darkness",
         "Casting Time": " 1 standard action",
@@ -39415,7 +39461,8 @@ var spellsObj = {
             "Cleric": 3,
             "Wizard": 4,
             "Druid": 3,
-            "Destruction": 3
+            "Destruction": 3,
+            "Blackguard": 3
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#contagion",
         "Casting Time": " 1 standard action",
@@ -39721,7 +39768,7 @@ var spellsObj = {
         "Saving Throw": "Will negates (see text)",
         "Name": "Imperious Glare"
     },
-    "Melf S Unicorn Arrow": {
+    "Melf's Unicorn Arrow": {
         "School": "Conjuration",
         "Subschool": null,
         "Description": [
@@ -39753,7 +39800,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Melf S Unicorn Arrow"
+        "Name": "Melf's Unicorn Arrow"
     },
     "Balancing Lorecall": {
         "School": "Divination",
@@ -39950,7 +39997,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "Ice Darts"
     },
-    "Devil S Ego": {
+    "Devil's Ego": {
         "School": "Transmutation",
         "Subschool": null,
         "Description": [
@@ -39975,7 +40022,7 @@ var spellsObj = {
         "Duration": " 1 min./level",
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Devil S Ego"
+        "Name": "Devil's Ego"
     },
     "Spark of Life": {
         "School": "Necromancy",
@@ -42605,7 +42652,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Repair Moderate Damage"
     },
-    "Nature S Favor": {
+    "Nature's Favor": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -42630,7 +42677,7 @@ var spellsObj = {
         "Duration": " 1 min/level",
         "Desc": null,
         "Saving Throw": " Will negates (harmless)",
-        "Name": "Nature S Favor"
+        "Name": "Nature's Favor"
     },
     "Otiluke's Freezing Sphere": {
         "School": "Evocation",
@@ -42918,7 +42965,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Heroism, Greater"
     },
-    "Spellcaster S Bane": {
+    "Spellcaster's Bane": {
         "School": "Divination",
         "Subschool": null,
         "Description": [
@@ -42947,7 +42994,7 @@ var spellsObj = {
         "Duration": " 1 round/level",
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Spellcaster S Bane"
+        "Name": "Spellcaster's Bane"
     },
     "Phantom Stag": {
         "School": "Conjuration",
@@ -43662,7 +43709,8 @@ var spellsObj = {
         "Target": " Creature touched",
         "Level": {
             "Cleric": 1,
-            "Destruction": 1
+            "Destruction": 1,
+            "Blackguard": 1
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -43821,7 +43869,7 @@ var spellsObj = {
         "Saving Throw": " Will negates",
         "Name": "Etherealness, Swift"
     },
-    "Raptor S Sight": {
+    "Raptor's Sight": {
         "School": "Transmutation",
         "Subschool": null,
         "Description": [
@@ -43847,7 +43895,7 @@ var spellsObj = {
         "Duration": " 1 hour/level (D)",
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Raptor S Sight"
+        "Name": "Raptor's Sight"
     },
     "Disguise Self": {
         "School": "Illusion",
@@ -45919,7 +45967,7 @@ var spellsObj = {
         "Saving Throw": " Will negates (object)",
         "Name": "Heat Metal"
     },
-    "Bigby S Warding Hand": {
+    "Bigby's Warding Hand": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -45950,7 +45998,7 @@ var spellsObj = {
         "Duration": " 1 round/level (D)",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Bigby S Warding Hand"
+        "Name": "Bigby's Warding Hand"
     },
     "Ice Assassin": {
         "School": "Illusion",
@@ -47239,7 +47287,8 @@ var spellsObj = {
         "Level": {
             "Cleric": 4,
             "Wizard": 4,
-            "Bard": 4
+            "Bard": 4,
+            "Blackguard": 4
         },
         "URL": null,
         "Casting Time": null,
@@ -48456,7 +48505,7 @@ var spellsObj = {
         "Saving Throw": "Will negates (harmless, object)",
         "Name": "Accuracy"
     },
-    "Kelgore S Grave Mist": {
+    "Kelgore's Grave Mist": {
         "School": "Conjuration/Necromancy",
         "Subschool": null,
         "Description": [
@@ -48484,7 +48533,7 @@ var spellsObj = {
         "Duration": " 1 round/level",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Kelgore S Grave Mist"
+        "Name": "Kelgore's Grave Mist"
     },
     "Essence of the Dragon": {
         "School": "Transmutation",
@@ -49297,7 +49346,7 @@ var spellsObj = {
         "Saving Throw": "Will negates; see text",
         "Name": "Force Whip"
     },
-    "Death S Call": {
+    "Death's Call": {
         "School": "Necromancy",
         "Subschool": null,
         "Description": [
@@ -49324,7 +49373,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " Fortitude partial",
-        "Name": "Death S Call"
+        "Name": "Death's Call"
     },
     "Cloak of Hate": {
         "School": "Enchantment",
@@ -50267,7 +50316,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Vigilant Slumber"
     },
-    "City S Might": {
+    "City's Might": {
         "School": "Transmutation",
         "Subschool": null,
         "Description": [
@@ -50294,7 +50343,7 @@ var spellsObj = {
         "Duration": " 1 round/level; see text",
         "Desc": null,
         "Saving Throw": null,
-        "Name": "City S Might"
+        "Name": "City's Might"
     },
     "Denounce": {
         "School": "Enchantment",
@@ -51342,7 +51391,7 @@ var spellsObj = {
         "Saving Throw": " Fortitude partial (object)",
         "Name": "Crumble"
     },
-    "Impede Sun S Brilliance": {
+    "Impede Sun's Brilliance": {
         "School": "Abjuration",
         "Subschool": null,
         "Description": [
@@ -51366,7 +51415,7 @@ var spellsObj = {
         "Duration": " 10 min./level (D)",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Impede Sun S Brilliance"
+        "Name": "Impede Sun's Brilliance"
     },
     "Detect Weaponry": {
         "School": "Divination",
@@ -53136,7 +53185,7 @@ var spellsObj = {
         "Saving Throw": " See text",
         "Name": "Miasma"
     },
-    "Bigby S Tripping Hand": {
+    "Bigby's Tripping Hand": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -53165,7 +53214,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " Reflex negates",
-        "Name": "Bigby S Tripping Hand"
+        "Name": "Bigby's Tripping Hand"
     },
     "Astral Projection": {
         "School": "Necromancy",
@@ -53630,7 +53679,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "Abyssal Army"
     },
-    "Devil S Eye": {
+    "Devil's Eye": {
         "School": "",
         "Subschool": null,
         "Description": [
@@ -53659,7 +53708,7 @@ var spellsObj = {
         "Duration": " 1 minute/level (D)",
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Devil S Eye"
+        "Name": "Devil's Eye"
     },
     "Painful Echoes": {
         "School": "Evocation",
@@ -54403,7 +54452,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Teleport, Greater"
     },
-    "Rary S Arcane Conversion": {
+    "Rary's Arcane Conversion": {
         "School": "Universal",
         "Subschool": null,
         "Description": [
@@ -54431,7 +54480,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": null,
-        "Name": "Rary S Arcane Conversion"
+        "Name": "Rary's Arcane Conversion"
     },
     "Break Enchantment": {
         "School": "Abjuration",
@@ -56942,7 +56991,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "Shivering Touch, Lesser"
     },
-    "Bigby S Striking Fist": {
+    "Bigby's Striking Fist": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -56971,7 +57020,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " Reflex partial",
-        "Name": "Bigby S Striking Fist"
+        "Name": "Bigby's Striking Fist"
     },
     "Silvered Claws": {
         "School": "Transmutation",
@@ -58300,7 +58349,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Mantle of Pure Spite"
     },
-    "Nature S Purity": {
+    "Nature's Purity": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -58326,7 +58375,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Nature S Purity"
+        "Name": "Nature's Purity"
     },
     "Call Marut": {
         "School": "Conjuration",
@@ -58468,7 +58517,8 @@ var spellsObj = {
         ],
         "Target": null,
         "Level": {
-            "Cleric": 3
+            "Cleric": 3,
+            "Blackguard": 3
         },
         "URL": null,
         "Casting Time": null,
@@ -60067,7 +60117,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Open Greater Chakra"
     },
-    "Master S Touch": {
+    "Master's Touch": {
         "School": "Divination",
         "Subschool": null,
         "Description": [
@@ -60093,7 +60143,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " Will negates (harmless)",
-        "Name": "Master S Touch"
+        "Name": "Master's Touch"
     },
     "Necrotic Termination": {
         "School": "Necromancy",
@@ -60680,7 +60730,8 @@ var spellsObj = {
             "Cleric": 4,
             "Luck": 4,
             "Bard": 4,
-            "Druid": 4
+            "Druid": 4,
+            "Blackguard": 4
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -60958,7 +61009,8 @@ var spellsObj = {
         "Target": " Living creature touched",
         "Level": {
             "Cleric": 2,
-            "Death": 2
+            "Death": 2,
+            "Blackguard": 2
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -61565,7 +61617,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "False Peacebond"
     },
-    "Kelgore S Fire Bolt": {
+    "Kelgore's Fire Bolt": {
         "School": "Conjuration/Evocation",
         "Subschool": null,
         "Description": [
@@ -61594,7 +61646,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " Reflex half",
-        "Name": "Kelgore S Fire Bolt"
+        "Name": "Kelgore's Fire Bolt"
     },
     "Dragonskin": {
         "School": "Transmutation",
@@ -63091,7 +63143,7 @@ var spellsObj = {
         "Saving Throw": null,
         "Name": "Magic Circle Against Law"
     },
-    "Bigby S Slapping Hand": {
+    "Bigby's Slapping Hand": {
         "School": "Evocation",
         "Subschool": null,
         "Description": [
@@ -63122,7 +63174,7 @@ var spellsObj = {
         "Duration": " Instantaneous",
         "Desc": null,
         "Saving Throw": " None; see text",
-        "Name": "Bigby S Slapping Hand"
+        "Name": "Bigby's Slapping Hand"
     },
     "Rusted Blade": {
         "School": "Transmutation",
@@ -63659,7 +63711,7 @@ var spellsObj = {
         "Saving Throw": " None",
         "Name": "Permanency"
     },
-    "Otiluke S Impressing Field": {
+    "Otiluke's Impressing Field": {
         "School": "Abjuration",
         "Subschool": null,
         "Description": [
@@ -63686,7 +63738,7 @@ var spellsObj = {
         "Duration": " 10 minutes/level (D)",
         "Desc": null,
         "Saving Throw": " None",
-        "Name": "Otiluke S Impressing Field"
+        "Name": "Otiluke's Impressing Field"
     },
     "Cursed Blade": {
         "School": "Necromancy",
