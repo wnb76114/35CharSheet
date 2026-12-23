@@ -930,6 +930,9 @@
                                                         <td data-bind="if: $data.subChoice[$data.value()]">
                                                             <table data-bind="with: createChoices($data.subChoice[$data.value()],  $parents[2], true, $parent)">
                                                                 <tbody data-bind="foreach: $data">
+                                                                    <tr>
+                                                                        <td data-bind="text: function(){console.log($data)}()"></td>
+                                                                    </tr>
                                                                     <tr data-bind="if: $data.list == 'input' ">
                                                                         <td>
                                                                             <span data-bind="text: $data.label"></span>
@@ -938,7 +941,7 @@
                                                                     </tr>
                                                                     <tr data-bind="if: $data.list != 'input' ">
                                                                         <!-- ko if: $data.list != 'featInput'-->
-                                                                        <td><span data-bind="text: $data.label"></span><select data-bind="options: options, value: $data.value"></select></td>
+                                                                        <td><span data-bind="text: $data.label"></span><select data-bind="options: options, value: $data.value, event: {change: fireFeatChange}, attr: {id: 'test123'}"></select></td>
                                                                         <!-- /ko -->
                                                                         <!-- ko if: $data.list == 'featInput'-->
                                                                         <td data-bind="if: checkSubFeatOptions($parent, $index())">
@@ -1641,7 +1644,8 @@
             'Sorcerer - Imbued Staff': 'Wizard',
             'Druid': 'Druid',
             'Paladin': 'Paladin',
-            'Bard': 'Bard'
+            'Bard': 'Bard',
+            'Assassin': 'Assassin'
         }
         self.getChoiceList = function (list, Class) {
             console.log(Class)
@@ -1785,6 +1789,7 @@
                 } else {
                     var subChoice = null
                 }
+                console.log(subChoice)
                 this.choices = ko.observableArray([])
                 if (data.count == 1) {
                     if (Array.isArray(data.list)) {
@@ -1807,7 +1812,12 @@
                         this.choices.push({ options: options, value: val, label: data.listTitle[li], list: data.list[li], subChoice: subChoice })
                     }
                 }
+                //Ok, the issue has nothing to do with adding the stuff to pull in character special abilities.So it is happening regardless.I think I probably need to change
+                //my structure completely.An easy solution might be to have a specific create choices for subchoice, but I'm not sure. My bet is I'll need to copmletely
+                //restucture the whole thing. Which sucks, but maybe it will make it much less confusing. 
                 console.log(this.choices())
+                console.log(this.choices()[0].value())
+                console.log(self.loadedSubChoices())
                 if (subChoices) {
                     if (self.subChoices().length) {
                         for (subC in self.subChoices()) {
@@ -1815,18 +1825,45 @@
                                 console.log(self.subChoices()[subC])
                                 if (self.subChoices()[subC].choices.length == this.choices().length) {
                                     for (var SC in self.subChoices()[subC].choices) {
+                                        console.log(self.subChoices()[subC].choices[SC])
+                                        console.log(this.choices()[SC].label)
                                         if (self.subChoices()[subC].choices[SC].label != this.choices()[SC].label) {
                                             console.log('Replace')
                                             self.subChoices.remove(sc => sc.specialAbilityID == specialAbility.id)
+                                            var loadedSubChoice = self.loadedSubChoices().find(lsc => lsc.id == specialAbility.id)
+                                            console.log(loadedSubChoice)
+                                            if (loadedSubChoice && loadedSubChoice.check[0] > 0) {
+                                                for (var ssc in loadedSubChoice.data) {
+                                                    this.choices()[ssc].value(loadedSubChoice.data[ssc])
+
+                                                }
+                                                if (loadedSubChoice.check.length == 1) {
+                                                    loadedSubChoice.check -= 1
+                                                }
+                                            }
                                             self.subChoices.push({
                                                 choices: this.choices(),
                                                 specialAbilityID: specialAbility.id
                                             })
+                                        } else {
+                                            console.log(self.subChoices())
+                                            console.log('here')
                                         }
                                     }
                                 } else {
                                     console.log('Remove')
                                     self.subChoices.remove(sc => sc.specialAbilityID == specialAbility.id)
+                                    var loadedSubChoice = self.loadedSubChoices().find(lsc => lsc.id == specialAbility.id)
+                                    console.log(loadedSubChoice)
+                                    if (loadedSubChoice && loadedSubChoice.check[0] > 0) {
+                                        for (var ssc in loadedSubChoice.data) {
+                                            this.choices()[ssc].value(loadedSubChoice.data[ssc])
+
+                                        }
+                                        if (loadedSubChoice.check.length == 1) {
+                                            loadedSubChoice.check -= 1
+                                        }
+                                    }
                                     self.subChoices.push({
                                         choices: this.choices(),
                                         specialAbilityID: specialAbility.id
@@ -1839,12 +1876,34 @@
                         }
                     } else {
                         console.log('Add')
+                        var loadedSubChoice = self.loadedSubChoices().find(lsc => lsc.id == specialAbility.id)
+                        console.log(loadedSubChoice)
+                        if (loadedSubChoice && loadedSubChoice.check[0] > 0) {
+                            for (var ssc in loadedSubChoice.data) {
+                                this.choices()[ssc].value(loadedSubChoice.data[ssc])
+
+                            }
+                            if (loadedSubChoice.check.length == 1) {
+                                loadedSubChoice.check -= 1
+                            }
+                        }
                         self.subChoices.push({
                             choices: this.choices(),
                             specialAbilityID: specialAbility.id
                         })
                     }
                     if (add) {
+                        var loadedSubChoice = self.loadedSubChoices().find(lsc => lsc.id == specialAbility.id)
+                        console.log(loadedSubChoice)
+                        if (loadedSubChoice && loadedSubChoice.check[0] > 0) {
+                            for (var ssc in loadedSubChoice.data) {
+                                this.choices()[ssc].value(loadedSubChoice.data[ssc])
+
+                            }
+                            if (loadedSubChoice.check.length == 1) {
+                                loadedSubChoice.check -= 1
+                            }
+                        }
                         self.subChoices.push({
                             choices: this.choices(),
                             specialAbilityID: specialAbility.id
@@ -1885,7 +1944,9 @@
                 self.casterLevelTrigger() + 1
             );
         };
+        self.loadedSubChoices = ko.observableArray([])
         self.buildExistingClass = function () {
+            
             console.log(config.character_classes)
             for (cl of config.character_classes) {
                 var thisClass = structuredClone(config.tables.Classes.find(cla => cla.id == cl.classFK))
@@ -1995,10 +2056,30 @@
                                 } else {
                                     sp.choices()[spc].value(choice_data.choice_data[spc])
                                 }
+                                if (sp.choices()[spc].subChoice) {
+                                    console.log(sp.choices()[spc].subChoice)
+                                    console.log(choice_data.choice_data)
+                                    console.log(choice_data.choice_data.slice(sp.choice_items.count))
+                                    //I should probably add something here for skill mastery (aka 'input')
+                                    var subObj = {
+                                        id: sp.id,
+                                        data: choice_data.choice_data.slice(sp.choice_items.count)
+                                    }
+
+                                    var arr = []
+                                    for (var i in subObj.data) {
+                                        arr.push(subObj.data.length)
+                                    }
+                                    subObj.check = arr
+                                    self.loadedSubChoices.push(subObj)
+                                }
                             }
                         }
                     }
                 }
+                console.log(self.loadedSubChoices())
+                //Gonna have to load it using create choices.I just have to crack how to get it into the data. The good news is
+                //I dont have to build out the different options, maybe just if it is an input or not...
                 obj.casterLevel = ko.computed(function () {
 
                     self.casterLevelTrigger()
@@ -2037,7 +2118,10 @@
                 //self.classList.push(obj)
                 self.classes.push(obj)
             }
-            console.log(self.subChoices())
+            setTimeout(function () {
+                console.log(self.subChoices())
+            }, 5000)
+            
         }
         if (config.character_classes) {
             self.buildExistingClass()
@@ -2241,9 +2325,27 @@
             return cs
             //return self.getChoiceList(config.tables.Feats.find(ft => ft.Name == grp.choices()[index - 1].value()).choiceItems.list, Class)
         }
+
+        //Ok, very funky stuff going on when changing subtypes - specificallyl feats.I really dont want to have to start again, so I think probably push through
+        //So - figure out why its changing to acrobatic each time I switch and that should hopefully work.I think I basically have to
+        //Soooo it is only happening when the choice before has a sub-choice!!
+        self.selectedFeat = ko.observable()
+        self.fireFeatChange = function (input, event) {
+            console.log(input.options())
+            console.log(event)
+            console.log(event.target.value)
+            console.log(event.target)
+            console.log(document.getElementById(event.target.id).value)
+            if (document.getElementById(event.target.id).value != input.value()) {
+                console.log('aha')
+                document.getElementById(event.target.id).value = input.value()
+            }
+            self.selectedFeat(input.value())
+        }
         self.getSubFeatOptions = function (grp, index, parents) {
             var Class = parents[3]
             console.log(self.subChoices().find(sc => sc.specialAbilityID == parents[2].id))
+            var thisID = self.subChoices().find(sc => sc.specialAbilityID == parents[2].id)
             console.log(parents)
             console.log(index)
             console.log(grp)
@@ -2251,8 +2353,28 @@
             console.log(config.tables.Feats.find(ft => ft.Name == grp[index - 1].value()))
             var data = config.tables.Feats.find(ft => ft.Name == grp[index - 1].value()).choiceItems
             console.log(data)
+
             var cs = self.createChoices(data, Class)
             console.log(cs())
+            for (var c in cs()) {
+                if (thisID) {
+                    console.log(thisID.specialAbilityID)
+                    console.log(self.loadedSubChoices())
+                    var lSC = self.loadedSubChoices().find(lsc => lsc.id == thisID.specialAbilityID)
+                    if (lSC) {
+                        console.log(lSC)
+                        if (lSC && lSC.check[1]) {
+                            cs()[c].value(lSC.data[1][c])
+                        }
+                        console.log('action!!')
+                        lSC.check[0] -= 1
+                        lSC.check[1] -= 1
+                        if (lSC.check[0] == 0 && lSC.check[1] == 0) {
+                            self.loadedSubChoices.remove(lsc => lsc.id == thisID.specialAbilityID)
+                        }
+                    }
+                }
+            }
             grp[index] = cs()
             if (self.subChoices().find(sc => sc.specialAbilityID == parents[2].id)) {
                 self.subChoices().find(sc => sc.specialAbilityID == parents[2].id).choiceData = cs

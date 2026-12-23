@@ -310,7 +310,8 @@ var spellsObj = {
         "Target": " One touched object weighing no more than 10 lb.",
         "Level": {
             "Wizard": 3,
-            "Bard": 3
+            "Bard": 3,
+            "Assassin": 2
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#illusory-script",
         "Casting Time": " 1 minute or longer; see text",
@@ -778,7 +779,8 @@ var spellsObj = {
         "Target": " You or creature touched",
         "Level": {
             "Wizard": 4,
-            "Bard": 4
+            "Bard": 4,
+            "Assassin": 4
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#greater-invisibility",
         "Casting Time": null,
@@ -2040,7 +2042,8 @@ var spellsObj = {
         "Target": "Targets: One Medium or smaller freefalling object or creature/level, no two of which may be more than 20 ft. apart",
         "Level": {
             "Wizard": 1,
-            "Bard": 1
+            "Bard": 1,
+            "Assassin": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#feather-fall",
         "Casting Time": " 1 free action",
@@ -11642,7 +11645,8 @@ var spellsObj = {
         "Target": " One creature or object, up to a 10-ft. cube in size",
         "Level": {
             "Wizard": 2,
-            "Bard": 2
+            "Bard": 2,
+            "Assassin": 3
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#misdirection",
         "Casting Time": " 1 standard action",
@@ -12098,7 +12102,8 @@ var spellsObj = {
             "Ranger": 2,
             "Wizard": 2,
             "Bard": 2,
-            "Druid": 2
+            "Druid": 2,
+            "Assassin": 2
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -14640,7 +14645,8 @@ var spellsObj = {
         "Level": {
             "Cleric": 4,
             "Druid": 3,
-            "Blackguard": 4
+            "Blackguard": 4,
+            "Assassin": 4
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -18099,7 +18105,8 @@ var spellsObj = {
         "Level": {
             "Wizard": 2,
             "Bard": 2,
-            "Trickery": 2
+            "Trickery": 2,
+            "Assassin": 2
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#invisibility",
         "Casting Time": " 1 standard action",
@@ -22086,7 +22093,8 @@ var spellsObj = {
             "Cleric": 1,
             "Wizard": 1,
             "Druid": 1,
-            "Air": 1
+            "Air": 1,
+            "Assassin": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#obscuring-mist",
         "Casting Time": " 1 standard action",
@@ -28118,7 +28126,8 @@ var spellsObj = {
         "Target": null,
         "Level": {
             "Wizard": 0,
-            "Bard": 0
+            "Bard": 0,
+            "Assassin": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#ghost-sound",
         "Casting Time": " 1 standard action",
@@ -28721,7 +28730,8 @@ var spellsObj = {
         "Target": "You.",
         "Level": {
             "Wizard": 2,
-            "Bard": 2
+            "Bard": 2,
+            "Assassin": 2
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#alter-self",
         "Casting Time": " 1 standard action",
@@ -30413,7 +30423,8 @@ var spellsObj = {
         "Level": {
             "Ranger": 4,
             "Wizard": 3,
-            "Trickery": 3
+            "Trickery": 3,
+            "Assassin": 3
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#nondetection",
         "Casting Time": " 1 standard action",
@@ -35589,7 +35600,8 @@ var spellsObj = {
             "Cleric": 2,
             "Wizard": 2,
             "Bard": 2,
-            "Blackguard": 2
+            "Blackguard": 2,
+            "Assassin": 2
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#darkness",
         "Casting Time": " 1 standard action",
@@ -38431,9 +38443,9 @@ var spellsObj = {
         "Subschool": "Figment",
         "Description": [
             "Effect: One illusory figure/level<br>",
-            "This spell creates the illusion of one or more Small or Medium figures of a chosen humanoid race. Each figure is effectively a minor image, and can appear dressed in any way the caster chooses. When the spell is cast, each figure is given a brief set of orders to follow for the spell s duration, such as  walk back and forth along that wall  or  stand by this gate .<br>",
+            "This spell creates the illusion of one or more Small or Medium figures of a chosen humanoid race. Each figure is effectively a minor image, and can appear dressed in any way the caster chooses. When the spell is cast, each figure is given a brief set of orders to follow for the spell s duration, such as walk back and forth along that wall or stand by this gate.<br>",
             "<br>",
-            "The orders can be different for each figure. These instructions can t be changed later. The illusory figures can t speak or react to their surroundings they are typically used to scare off would-be intruders (as the spell s name suggests).<br>",
+            "The orders can be different for each figure. These instructions can't be changed later. The illusory figures can't speak or react to their surroundings they are typically used to scare off would-be intruders (as the spell's name suggests).<br>",
             "<br>",
             "Material Component: A piece of charcoal.<br>"
         ],
@@ -40631,7 +40643,8 @@ var spellsObj = {
         "Target": null,
         "Level": {
             "Wizard": 3,
-            "Bard": 3
+            "Bard": 3,
+            "Assassin": 3
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#deep-slumber",
         "Casting Time": null,
@@ -41481,7 +41494,8 @@ var spellsObj = {
         ],
         "Target": " One living creature",
         "Level": {
-            "Bard": 4
+            "Bard": 4,
+            "Assassin": 4
         },
         "URL": null,
         "Casting Time": " 1 round; see text",
@@ -43822,7 +43836,8 @@ var spellsObj = {
         "Level": {
             "Wizard": 3,
             "Bard": 3,
-            "Knowledge": 3
+            "Knowledge": 3,
+            "Assassin": 4
         },
         "URL": null,
         "Casting Time": " 10 minutes",
@@ -43913,7 +43928,8 @@ var spellsObj = {
         "Level": {
             "Wizard": 1,
             "Bard": 1,
-            "Trickery": 1
+            "Trickery": 1,
+            "Assassin": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#disguise-self",
         "Casting Time": " 1 standard action",
@@ -44656,7 +44672,8 @@ var spellsObj = {
         ],
         "Target": "You.",
         "Level": {
-            "Bard": 3
+            "Bard": 3,
+            "Assassin": 4
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -45380,7 +45397,8 @@ var spellsObj = {
             "Cleric": 0,
             "Wizard": 0,
             "Druid": 0,
-            "Paladin": 1
+            "Paladin": 1,
+            "Assassin": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#detect-poison",
         "Casting Time": " 1 standard action",
@@ -51034,7 +51052,8 @@ var spellsObj = {
         "Target": "Targets: One creature/level touched",
         "Level": {
             "Ranger": 1,
-            "Druid": 1
+            "Druid": 1,
+            "Assassin": 2
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -53467,7 +53486,8 @@ var spellsObj = {
         "Target": " Creature touched",
         "Level": {
             "Wizard": 2,
-            "Druid": 2
+            "Druid": 2,
+            "Assassin": 2
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#spider-climb",
         "Casting Time": " 1 standard action",
@@ -55277,7 +55297,8 @@ var spellsObj = {
         "Level": {
             "Cleric": 3,
             "Wizard": 3,
-            "Evil": 3
+            "Evil": 3,
+            "Assassin": 3
         },
         "URL": null,
         "Casting Time": null,
@@ -55301,7 +55322,8 @@ var spellsObj = {
         ],
         "Target": "You.",
         "Level": {
-            "Wizard": 2
+            "Wizard": 2,
+            "Assassin": 3
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#false-life",
         "Casting Time": " 1 standard action",
@@ -56075,7 +56097,8 @@ var spellsObj = {
         "Level": {
             "Ranger": 1,
             "Wizard": 1,
-            "Druid": 1
+            "Druid": 1,
+            "Assassin": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#jump",
         "Casting Time": " 1 standard action",
@@ -56406,7 +56429,8 @@ var spellsObj = {
         "Level": {
             "Travel": 4,
             "Wizard": 4,
-            "Bard": 4
+            "Bard": 4,
+            "Assassin": 4
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#dimension-door",
         "Casting Time": " 1 standard action",
@@ -58518,7 +58542,8 @@ var spellsObj = {
         "Target": null,
         "Level": {
             "Cleric": 3,
-            "Blackguard": 3
+            "Blackguard": 3,
+            "Assassin": 3
         },
         "URL": null,
         "Casting Time": null,
@@ -58761,7 +58786,8 @@ var spellsObj = {
         "Target": " Creature touched",
         "Level": {
             "Wizard": 2,
-            "Bard": 2
+            "Bard": 2,
+            "Assassin": 2
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -60731,7 +60757,8 @@ var spellsObj = {
             "Luck": 4,
             "Bard": 4,
             "Druid": 4,
-            "Blackguard": 4
+            "Blackguard": 4,
+            "Assassin": 4
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -62401,7 +62428,8 @@ var spellsObj = {
         "Target": null,
         "Level": {
             "Wizard": 4,
-            "Bard": 4
+            "Bard": 4,
+            "Assassin": 4
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#locate-creature",
         "Casting Time": null,
@@ -62734,7 +62762,8 @@ var spellsObj = {
         "Level": {
             "Cleric": 2,
             "Bard": 1,
-            "Paladin": 2
+            "Paladin": 2,
+            "Assassin": 2
         },
         "URL": null,
         "Casting Time": " 1 standard action",
@@ -64972,7 +65001,8 @@ var spellsObj = {
         ],
         "Target": "You.",
         "Level": {
-            "Wizard": 1
+            "Wizard": 1,
+            "Assassin": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#true-strike",
         "Casting Time": " 1 standard action",
@@ -65718,7 +65748,8 @@ var spellsObj = {
         "Target": null,
         "Level": {
             "Wizard": 1,
-            "Bard": 1
+            "Bard": 1,
+            "Assassin": 1
         },
         "URL": "https://srd.dndtools.org/srd/magic/spells/spells/spellsAllCore.html#sleep",
         "Casting Time": " 1 round",
