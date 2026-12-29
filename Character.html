@@ -2098,7 +2098,7 @@
         </div>
         <hr />
         <div>
-            <span>Alter Self: </span><select data-bind="options: races, optionsText: 'name', value: alterSelf, event: {change: alteredSelf}, optionsCaption: 'None'"></select>
+            <span>Alter Self: </span><select data-bind="options: races, optionsText: 'title', value: alterSelf, event: {change: alteredSelf}, optionsCaption: 'None'"></select>
         </div>
         <div>
             <span>Wildshape: </span><select data-bind="options: creatures().filter(typ => self.filterWildShape(typ)), optionsText: 'Name', value: wildShape, event: {change: wildShaped}, optionsCaption: 'None'"></select>
